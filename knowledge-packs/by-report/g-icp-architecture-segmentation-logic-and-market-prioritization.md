@@ -189,7 +189,7 @@ S_DP = (w_P * S_P + w_R * S_R + w_RD * S_RD) * d(t) * C_A
 ```
 
 where w_P, w_R, and w_RD are dimensional weights, d(t) (ranging from 0 to 1) is the temporal decay coefficient, and C_A (ranging from 0 to 1) is the **Confidence Adjustment** factor.
-The Confidence Adjustment factor (`C_A`, bounded to ``) scales down the priority score if the underlying signals are uncorroborated:
+The Confidence Adjustment factor (`C_A`, bounded to `[0, 1]`) scales down the priority score if the underlying signals are uncorroborated:
 
 ```text
 C_A = min(1.0, C(H_p) * gamma_tri)

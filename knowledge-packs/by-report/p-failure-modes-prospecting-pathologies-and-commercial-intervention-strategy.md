@@ -1130,7 +1130,7 @@ This section reviews eight clinical GTM failures, documenting the step-by-step d
 * **Diagnostic Tests**: Account contact schema audit to check for security, finance, and procurement contacts.
 * **Root Cause**: Operations manager champions lacked procurement authority, and legal stakeholders were engaged only at signature stage.
 * **False Remedies Avoided**: Offering late-stage contract price discounts.
-* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage; require security and legal contact mapping before proposal generation.
+* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage 2; require security and legal contact mapping before proposal generation.
 * **Owner**: VP of Enterprise Sales.
 * **Leading Indicators**: Mapped stakeholder count > 3.5 per active opportunity.
 * **Lagging Success Metrics**: Proposal-to-signature cycle duration reduced by 40%.

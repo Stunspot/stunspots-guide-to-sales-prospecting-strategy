@@ -641,7 +641,7 @@ To demonstrate how the performance-intelligence framework operates in practice, 
 * **Handoff & Stage Transitions**: 35 meetings booked, 22 accepted handoffs (R_MH = 63%), converting to 14 validated opportunities (R_HO = 64%).
 * **Economic Inputs & Attribution**: ACV was high ($350,000), but the recurring gross margin was compressed to 62% due to heavy technical implementation and custom Epic integration costs.
 * **Forecast Confidence & Diagnostics**: System flagged this cohort as "Fragile Pipeline" due to long technical integration evaluation windows.
-* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage, which successfully filtered out high-COGS deals early in the sales cycle.
+* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage 2, which successfully filtered out high-COGS deals early in the sales cycle.
 
 ### **3. Public Sector Modernization Campaign (Low Volume with High Institutional Complexity)**
 

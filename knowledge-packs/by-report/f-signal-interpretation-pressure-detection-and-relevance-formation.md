@@ -394,7 +394,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Consolidated entity of four mid-market healthcare SaaS platforms; running three disparate CRM instances and overlapping billing architectures.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The firm is experiencing severe post-acquisition integration pressure, seeking to consolidate overlapping customer databases to capture cost synergies and prevent customer churn.
-  * *Interpretation B (Rejected):* The firm is building a net-new proprietary data platform for product monetization. (Rejected due to simultaneous PE-mandated vendor consolidation and cost-cutting narratives 1).
+  * *Interpretation B (Rejected):* The firm is building a net-new proprietary data platform for product monetization. (Rejected due to simultaneous PE-mandated vendor consolidation and cost-cutting narratives).
 * **Interpretive Confidence:** High (C(Hp) = 0.85); driven by simultaneous executive hiring and localized engineering posts.
 * **Affected Stakeholders:** VP of IT Integration (Problem/Implementation Owner), CFO (Budget Owner), PE Operating Partner (Sponsor).
 * **Buyer-System Implication:** High risk of consensus debt; IT integration leads require a fast, low-code middleware layer to bypass legacy codebase rewrites.
@@ -407,7 +407,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** 12-hospital regional health network; operating on a capital-constrained, margin-defense regime.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The health system is experiencing acute revenue-cycle pressure, specifically suffering from high claim denial rates and delayed reimbursement cycles.
-  * *Interpretation B (Rejected):* The organization is preparing for a complete ERP replacement. (Rejected due to credit downgrade and capital-constrained margin defense posture, which precludes massive CAPEX software overhauls 1).
+  * *Interpretation B (Rejected):* The organization is preparing for a complete ERP replacement. (Rejected due to credit downgrade and capital-constrained margin defense posture, which precludes massive CAPEX software overhauls).
 * **Interpretive Confidence:** High (C(Hp) = 0.78); backed by direct credit reports and targeted director-level hiring.
 * **Affected Stakeholders:** VP of Revenue Cycle (Problem Owner), Chief Financial Officer (Budget Owner), Director of Billing (Implementation).
 * **Buyer-System Implication:** The CFO is highly sensitive to payback compression; any solution must demonstrate immediate cash-flow improvements without long IT implementation timelines.
@@ -433,7 +433,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Mid-market automotive component manufacturer; operating 3 regional assembly plants on a transformation budget regime.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The company is experiencing acute labor-capacity pressure on the warehouse floor, forcing a strategic shift toward automated process execution.
-  * *Interpretation B (Rejected):* The company is executing a routine IT staff replacement. (Rejected due to the concentration of net-new automation roles aligned with executive earnings-call commentary 1).
+  * *Interpretation B (Rejected):* The company is executing a routine IT staff replacement. (Rejected due to the concentration of net-new automation roles aligned with executive earnings-call commentary).
 * **Interpretive Confidence:** High (C(Hp) = 0.81); strong correlation between corporate self-disclosure (earnings call) and labor-market activity.
 * **Affected Stakeholders:** VP of Global Manufacturing (Problem Owner), COO (Budget Owner), Plant Managers (Implementation/Blockers).
 * **Buyer-System Implication:** Plant managers represent potential blockers due to operational disruption fears; the intervention must require zero production-line downtime during deployment.
@@ -446,7 +446,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** High-growth tech firm transitioning from capital abundance to margin defense; under active mandate to reduce SaaS overhead.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The company is facing vendor consolidation pressure, looking to eliminate duplicate communication and collaboration platforms to preserve margin.
-  * *Interpretation B (Rejected):* The company is undergoing a planned dual-platform communication rollout. (Rejected as highly implausible under a margin-defense capital posture 1).
+  * *Interpretation B (Rejected):* The company is undergoing a planned dual-platform communication rollout. (Rejected as highly implausible under a margin-defense capital posture).
 * **Interpretive Confidence:** Moderate-High (C(Hp) = 0.74); high plausibility of cost-reduction motive under margin-defense posture.
 * **Affected Stakeholders:** VP of IT (Problem Owner), CFO (Budget Owner/Veto Node), Chief Information Officer.
 * **Buyer-System Implication:** Any new platform introduction is dead on arrival unless framed as a consolidation vehicle that displaces at least two existing vendor budgets.
@@ -459,7 +459,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Tier-2 commercial bank; operating under strict regulatory oversight and high compliance-mandated spend.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The bank is under regulatory duress to establish end-to-end data lineage to comply with active SEC consent decrees and avoid further penalties.
-  * *Interpretation B (Rejected):* The bank is upgrading its internal analytics tools for business intelligence. (Rejected due to the explicit compliance-related triggers and high-seniority risk hires 1).
+  * *Interpretation B (Rejected):* The bank is upgrading its internal analytics tools for business intelligence. (Rejected due to the explicit compliance-related triggers and high-seniority risk hires).
 * **Interpretive Confidence:** Exceptional (C(Hp) = 0.94); direct alignment of regulatory enforcement and specialized hiring.
 * **Affected Stakeholders:** Chief Compliance Officer (Risk Owner), VP of Enterprise Data Governance (Problem Owner), Chief Data Officer (Budget Owner).
 * **Buyer-System Implication:** The risk owners hold absolute veto authority over any system that does not provide audit-ready proof of security and compliance.
@@ -472,7 +472,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Global freight forwarder; operating on thin margins with an outdated legacy tracking system.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The organization is experiencing acute customer retention pressure due to a lack of real-time supply-chain visibility during transit crises.
-  * *Interpretation B (Rejected):* The firm is undergoing a standard seasonal staffing expansion in analytics. (Rejected due to the high volume of public customer complaints and negative brand impact 1).
+  * *Interpretation B (Rejected):* The firm is undergoing a standard seasonal staffing expansion in analytics. (Rejected due to the high volume of public customer complaints and negative brand impact).
 * **Interpretive Confidence:** Moderate-High (C(Hp) = 0.76); driven by external market conditions and corresponding localized hiring.
 * **Affected Stakeholders:** Head of Global Logistics (Problem Owner), VP Customer Experience (Sponsor), Chief Operating Officer (Budget Owner).
 * **Buyer-System Implication:** The VP of CX is a highly receptive mobilizer, as customer churn directly threatens their department-level metrics.
@@ -485,7 +485,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** 40-year-old family-owned business; historical resistance to cloud technologies; currently under transformation funding.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The new CIO has a direct mandate from the board to transition the company’s legacy on-prem infrastructure to a secure cloud-first environment.
-  * *Interpretation B (Rejected):* The company is executing a routine patch of their legacy on-prem systems. (Rejected due to the explicit external CIO hire and cloud-specific security architectural postings 1).
+  * *Interpretation B (Rejected):* The company is executing a routine patch of their legacy on-prem systems. (Rejected due to the explicit external CIO hire and cloud-specific security architectural postings).
 * **Interpretive Confidence:** High (C(Hp) = 0.83); marked by a pivot in technology leadership and hiring vectors.
 * **Affected Stakeholders:** Chief Information Officer (Budget Owner/Sponsor), Director of IT Infrastructure (Problem/Implementation Owner).
 * **Buyer-System Implication:** The Director of IT may act as a status quo blocker due to legacy skillset inertia; the intervention must provide extensive migration support.
@@ -781,11 +781,11 @@ Applying disciplined epistemic hygiene requires sales strategists to distinguish
 
 The interpretive output of PROSP-F serves as the foundational data layer for subsequent stages of the demand-signal architecture canon:
 
-* **PROSP-G (Prioritization and Account Scoring):** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(Hp)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
-* **PROSP-H and PROSP-I (Buyer Psychology and Stakeholder Navigation):** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
-* **PROSP-J (Procurement Risk and Evaluation Mapping):** PROSP-J will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
-* **PROSP-K (Message Engineering and Narrative Design):** PROSP-K will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
-* **PROSP-M through PROSP-P (Data Continuity, Analytics, Handoffs, and Pathology Diagnosis):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
+* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(H_p)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
+* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics & PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
+* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** PROSP-J will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
+* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-K will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
+* **PROSP-M through PROSP-P (Commercial Data Infrastructure, Epistemic Transfer, Conversion Systems, and Failure Modes):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
 
 ## **18. Field Doctrine — What a Competent Prospector Now Understands**
 

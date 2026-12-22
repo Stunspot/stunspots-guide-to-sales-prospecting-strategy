@@ -1547,7 +1547,7 @@ These gates often run in parallel; delay in one gate can freeze the rest.
 2. **Internal Business Case:** The champion compiles the business case, documenting ROI and pilot success metrics.
 3. **Budget Validation:** Finance validates that the requested capital is available within the active transformation or survival budget.
 4. **Procurement Intake:** The purchase request is formally submitted to procurement, initiating the sourcing workflow.
-5. **Sourcing Classification:** Procurement determines the risk tier of the vendor (Tiers, 2, or 3) based on contract value and data access.
+5. **Sourcing Classification:** Procurement determines the risk tier of the vendor (Tiers 1, 2, or 3) based on contract value and data access.
 6. **Vendor Onboarding:** The vendor submits tax forms, insurance certificates, and banking credentials to the buyer’s vendor master database.
 7. **Security & IT Review:** Information Security and IT evaluate data architecture, encryption, SSO requirements, and identity management.
 8. **Legal Redline Review:** Corporate counsel redlines the vendor's standard contract paper or delivers the buyer's standard templates.
@@ -1820,7 +1820,7 @@ The final phase of the institutional gauntlet extends to specialized oversight f
 
 ### **Finance Governance**
 
-The office of the CFO, acting through financial planning and analysis (FP&A) and accounts payable (AP) controllers, evaluates budget legitimacy and cash flow conservation. Finance gatekeepers monitor spend thresholds: purchases under,000 USD may require only department-head sign-off, whereas agreements exceeding 100,000 USD mandate formal CFO authorization.
+The office of the CFO, acting through financial planning and analysis (FP&A) and accounts payable (AP) controllers, evaluates budget legitimacy and cash flow conservation. Finance gatekeepers monitor spend thresholds: purchases under 25,000 USD may require only department-head sign-off, whereas agreements exceeding 100,000 USD mandate formal CFO authorization.
 Finance also reviews the capitalization treatment of software and implementation services. They seek to align cash outlays with quarterly revenue targets, often delaying PO generation to force the expense into the next financial quarter.
 
 ### **Compliance Defensibility**
@@ -2007,7 +2007,7 @@ vendor management, and implementation readiness advance together
 ### **Example 2: Public-Sector RFP with Incumbent-Shaped Requirements**
 
 * **Account Context:** A state-level Department of Transportation (DOT) seeking a project management platform.
-* **Commercial Approval State:** The Director of IT Operations wants to deploy the software, but public procurement rules mandate a competitive bid for any spend exceeding,000 USD.
+* **Commercial Approval State:** The Director of IT Operations wants to deploy the software, but public procurement rules mandate a competitive bid for any spend exceeding 50,000 USD.
 * **Active Risk Objects:** A customized RFP template containing technical requirements that match the proprietary database schema of the incumbent provider.
 * **Procurement Dynamics:** Procurement enforces a strict "procurement theater" bidding process, allowing only 10 business days for submission and banning all direct communication with technical stakeholders.
 * **Legal Redline Risk:** Level 4 legal redline risk. The state’s administrative code mandates that the vendor must submit to the state’s sole legal jurisdiction and accept standard, non-negotiable public-sector liability terms.
@@ -2492,10 +2492,10 @@ The principles outlined in this report are grounded in structured research acros
 
 The diagnostic architecture established in **PROSP-J** provides the institutional permissioning layer that directly informs subsequent reports in the canon:
 
-* **Bridge to PROSP-K (Message Engineering & Narrative Design):** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. PROSP-K will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
-* **Bridge to PROSP-L (Channel & Sequence Architecture):** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in PROSP-L. Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
-* **Bridge to PROSP-N (AE Handoff & Sales System Continuity):** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in PROSP-N.
-* **Bridge to PROSP-O (Conversion Economics & Funnel Performance):** PROSP-O will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
+* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. PROSP-K will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
+* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in PROSP-L. Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in PROSP-N.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-O will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
 
 ## **20. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -3140,8 +3140,8 @@ To demonstrate these message engineering principles in action, the following eig
 
 ### **6. Regulated Financial Institution with Compliance Urgency and Security Veto Power**
 
-* **Evidence Object**: A fintech processor manages ICT third-party dependencies ahead of DORA and NIS2 regulatory enforcement deadlines.
-* **Interpreted Pressure**: DORA mandates submission of detailed Registers of Information by Q1 2026, with severe penalties for non-compliance.
+* **Evidence Object**: A fintech processor manages ICT third-party dependencies under active DORA (applicable since January 17, 2025) and NIS2 regulatory supervision.
+* **Interpreted Pressure**: DORA requires recurring annual Q1 Register of Information (RoI) submissions to National Competent Authorities (ahead of the annual March 31 European Supervisory Authorities consolidation deadline), with severe supervisory penalties for incomplete ICT dependency mapping.
 * **Buyer-System Context**: Regulated financial services organization with strict compliance standards and active security veto paths.
 * **Role Target**: Chief Information Security Officer (CISO) / Head of Compliance.
 * **Attention Problem**: Overwhelmed by complex regulatory frameworks and daily cybersecurity threat monitoring.
@@ -3149,8 +3149,8 @@ To demonstrate these message engineering principles in action, the following eig
 * **Proof Anchor**: Evolve Security DORA/NIS2 threat-led penetration tests provided documented security evidence for regulatory review.
 * **Risk-Reduction Move**: Walk through pre-configured compliance reports designed specifically to satisfy EU financial supervisors.
 * **Message Architecture**:
-  * *Subject*: Q1 2026 DORA Registers vs. ICT dependency tracking
-  * *Hook*: DORA's upcoming Register of Information deadline requires financial firms to proactively map and verify all third-party ICT dependencies.
+  * *Subject*: Annual Q1 DORA Registers of Information vs. ICT dependency tracking
+  * *Hook*: DORA's recurring annual Q1 Register of Information submission cycle (ahead of the March 31 ESA consolidation deadline) requires financial firms to continuously map and verify all third-party ICT dependencies.
   * *Body*: Lacking documented proof of supply chain risk assessments and threat-led penetration tests exposes firms to significant regulatory scrutiny and potential fines under NIS2 directives.
   * *De-risk*: Our GRC platform provides pre-built risk assessment templates that map directly to DORA's compliance criteria, ensuring audit-ready evidence.
   * *Proof*: Mid-market fintechs deployed compliance modules, satisfying regulatory audit requirements ahead of deadlines.
@@ -3355,11 +3355,11 @@ PROSP-K establishes the foundational message-engineering and narrative design sy
           priority decay, and communication breakdown patterns
 ```
 
-* **To PROSP-L (Channel Strategy & Sequence Architecture)**: PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
-* **To PROSP-M (Data Infrastructure & Stack Integration)**: PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
-* **To PROSP-N (Consensus Preservation & AE Handoff)**: PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
-* **To PROSP-O (Conversion Economics & Narrative Analytics)**: PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
-* **To PROSP-P (Failure Diagnostics & Message Decay)**: PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
+* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
 
 ## **23. Field Doctrine — What a Competent Prospector Now Understands**
 

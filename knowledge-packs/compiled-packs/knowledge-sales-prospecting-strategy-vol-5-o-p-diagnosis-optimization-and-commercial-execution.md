@@ -654,7 +654,7 @@ To demonstrate how the performance-intelligence framework operates in practice, 
 * **Handoff & Stage Transitions**: 35 meetings booked, 22 accepted handoffs (R_MH = 63%), converting to 14 validated opportunities (R_HO = 64%).
 * **Economic Inputs & Attribution**: ACV was high ($350,000), but the recurring gross margin was compressed to 62% due to heavy technical implementation and custom Epic integration costs.
 * **Forecast Confidence & Diagnostics**: System flagged this cohort as "Fragile Pipeline" due to long technical integration evaluation windows.
-* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage, which successfully filtered out high-COGS deals early in the sales cycle.
+* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage 2, which successfully filtered out high-COGS deals early in the sales cycle.
 
 ### **3. Public Sector Modernization Campaign (Low Volume with High Institutional Complexity)**
 
@@ -2369,7 +2369,7 @@ This section reviews eight clinical GTM failures, documenting the step-by-step d
 * **Diagnostic Tests**: Account contact schema audit to check for security, finance, and procurement contacts.
 * **Root Cause**: Operations manager champions lacked procurement authority, and legal stakeholders were engaged only at signature stage.
 * **False Remedies Avoided**: Offering late-stage contract price discounts.
-* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage; require security and legal contact mapping before proposal generation.
+* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage 2; require security and legal contact mapping before proposal generation.
 * **Owner**: VP of Enterprise Sales.
 * **Leading Indicators**: Mapped stakeholder count > 3.5 per active opportunity.
 * **Lagging Success Metrics**: Proposal-to-signature cycle duration reduced by 40%.

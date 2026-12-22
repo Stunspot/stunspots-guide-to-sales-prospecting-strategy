@@ -381,7 +381,7 @@ To pass SMTP-level checks at Google, Yahoo, and Microsoft, sending domains must 
 Outbound sequences must utilize distinct touch types rather than repeated iterations of the same message. Thread continuity should be maintained across subsequent steps (e.g., replying within the same thread to maintain context) while changing the narrative payload.
 
 * **Touch 1: The Diagnostic Brief.** Sets the context, presents the Evidence Object, and establishes the initial pressure thesis.
-* **Touch 2: The Peer Case Study.** Replying to Touch, this step transfers proof by introducing a verified customer outcome matching the target's exact firmographics.
+* **Touch 2: The Peer Case Study.** Replying to Touch 1, this step transfers proof by introducing a verified customer outcome matching the target's exact firmographics.
 * **Touch 3: The Technical/Risk De-escalator.** Focuses on implementation safety, offering SOC2 verification or API integration roadmaps directly to the Risk Owner.
 * **Touch 4: The Mobilizer Enablement Brief.** Delivers a highly structured, internal-narrative one-page asset designed to be forwarded to internal decision-makers.
 
@@ -413,7 +413,7 @@ To navigate these limits without triggering automated bot-detection and spam fil
 
 * **Daily Ceiling:** Keep your total outreach to a maximum of **15 to 20 requests per day**.
 * **Hourly Action Cap:** Accounts must never execute more than 10 connection requests or 20 profile views within a single business hour, introducing randomized delays of 30 to 120 seconds between actions.
-* **SSI (Social Selling Index) Management:** Senders must actively maintain an SSI score above, which acts as an algorithmic trust signal and provides higher volume thresholds and faster recovery from soft-locks.
+* **SSI (Social Selling Index) Management:** Senders must actively maintain an SSI score above 65, which acts as an algorithmic trust signal and provides higher volume thresholds and faster recovery from soft-locks.
 * **Queue Cleanliness:** Teams must run bi-weekly maintenance to withdraw pending invitations that have gone unanswered for more than 14 days, preventing the queue from exceeding the 1,500-invite threshold. Note that withdrawn contacts cannot be re-invited for 21 days.
 
 ### **Profile Warm-up Protocols**
@@ -675,7 +675,7 @@ Under the U.S. **CAN-SPAM Act** (15 U.S.C. § 7701 et seq.), unsolicited commerc
 B2B voice and SMS prospecting in the United States is governed by the **Telephone Consumer Protection Act (TCPA)** (47 U.S.C. § 227), the **FTC Telemarketing Sales Rule (TSR)** (16 CFR Part 310), and state mini-TCPA statutes:
 
 * **Wireless / Mobile Number Restrictions Apply to B2B:** TCPA consent rules for automated telephone dialing systems (ATDS) and artificial or prerecorded voice calls apply to **wireless/mobile numbers regardless of whether the recipient is a B2B executive** (statutory damages of `$500` per violation, trebled to `$1,500` for willful violations). Manual click-to-dial calls without prerecorded voice avoid ATDS restrictions but still require Do-Not-Call (DNC) scrubbing and state-level compliance.
-* **Status of the FCC One-to-One Consent Rule:** On January, 2025, the U.S. Court of Appeals for the Eleventh Circuit unanimously vacated the FCC's 2023 one-to-one lead-generation consent rule in *Insurance Marketing Coalition Ltd. v. FCC* (No. 24-10277). Prior express written consent requirements for autodialed/prerecorded telemarketing, National DNC Registry rules, and state consent laws remain fully enforceable.
+* **Status of the FCC One-to-One Consent Rule:** On January 24, 2025, the U.S. Court of Appeals for the Eleventh Circuit unanimously vacated the FCC's 2023 one-to-one lead-generation consent rule in *Insurance Marketing Coalition Ltd. v. FCC* (No. 24-10277). Prior express written consent requirements for autodialed/prerecorded telemarketing, National DNC Registry rules, and state consent laws remain fully enforceable.
 * **Call Abandonment & Parallel Dialers:** Under the FTC TSR (16 CFR § 310.4(b)(1)(iv)), outbound telemarketing operations using predictive or parallel dialers must keep call abandonment rates at or below **3%** over any 30-day period and connect answered calls to a live representative within **2 seconds** of greeting completion; B2B exemptions under the TSR do **not** shield organizations from TCPA wireless restrictions or state-law enforcement.
 
 #### **CASL (Canada)**
@@ -1287,10 +1287,10 @@ This map classifies and evaluates the structural operational claims detailed in 
 
 PROSP-L functions as the execution architecture for modern outbound, providing the baseline infrastructure for adjacent canon modules:
 
-* **Forward to PROSP-M (Data Infrastructure & Routing Systems):** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers 15). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
-* **Forward to PROSP-N (AE Handoff & Epistemic Transfer):** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
-* **Forward to PROSP-O (Funnel Economics & Performance Analytics):** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
-* **Forward to PROSP-P (Failure-Mode Diagnosis):** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
 
 ## **24. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -1312,7 +1312,7 @@ PROSP-L functions as the execution architecture for modern outbound, providing t
 * Kitterman, Scott (2014). *Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1*, RFC 7208. Internet Engineering Task Force (IETF).
 * Crocker, Dave, Tony Hansen, and Murray S. Kucherawy (2011). *DomainKeys Identified Mail (DKIM) Signatures*, RFC 6376. Internet Engineering Task Force (IETF).
 * Kucherawy, Murray S., and Elizabeth Zwicky (2015). *Domain-based Message Authentication, Reporting, and Conformance (DMARC)*, RFC 7489. Internet Engineering Task Force (IETF).
-* Levine, John (2017). *Signaling One-Click Functionality for List Email Headers*, RFC 8058. Internet Engineering Task Force (IETF).
+* Levine, John, and Tobias Herkula (2017). *Signaling One-Click Functionality for List Email Headers*, RFC 8058. Internet Engineering Task Force (IETF).
 * U.S. Congress (2003). *Controlling the Assault of Non-Solicited Pornography and Marketing Act (CAN-SPAM Act)*, 15 U.S.C. § 7701 et seq., with FTC civil penalty adjustments at 16 CFR § 1.98.
 * U.S. Congress (1991). *Telephone Consumer Protection Act (TCPA)*, 47 U.S.C. § 227.
 * U.S. Court of Appeals for the Eleventh Circuit (2025). *Insurance Marketing Coalition Ltd. v. Federal Communications Commission*, No. 24-10277 (11th Cir. Jan. 24, 2025) (vacating FCC one-to-one consent rule).
@@ -1760,8 +1760,8 @@ campaign enrollment, and manual workarounds.
 To govern this system, GTM organizations must implement a multi-level suppression database:
 
 * **Contact-Level:** Excludes an individual from all outbound steps across all divisions.
-* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict 10).
-* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion 10).
+* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict).
+* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion).
 * **Parent-Account-Level:** Blocks all subsidiary entities under a suppressed holding group.
 * **Campaign-Level:** Temporarily suspends outreach for a specific campaign or target group.
 * **Channel-Level:** Blocks a specific medium (e.g., phone call blocked but email allowed).
@@ -2868,9 +2868,9 @@ These operational rules ensure that no sequence is initiated without a verified,
 
 ## **23. Forward Bridges to Later Reports**
 
-* **To PROSP-N (Sales Handoff & Epistemic Transfer):** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
-* **To PROSP-O (Funnel Economics & Performance Analytics):** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
-* **To PROSP-P (Failure Modes & Intervention Strategies):** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
 
 ## **24. Field Doctrine — What a Competent GTM Operator Now Understands**
 
@@ -4280,11 +4280,11 @@ The principles of the epistemic transfer model vary in their scientific backing,
 
 The epistemic transfer layer established in PROSP-N provides the raw data and operational foundation for downstream pipeline analysis and strategic management:
 
-### **Bridge to PROSP-O (Conversion and Funnel Economics)**
+### **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**
 
 The structured handoff data captured under PROSP-N allows PROSP-O to track conversion rates not just by volume, but by the quality of the transferred context. This supports deeper analysis of how specific evidence classes and message frames affect downstream deal velocity, progression, and win rates.
 
-### **Bridge to PROSP-P (Failure Modes & Pathologies)**
+### **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**
 
 When deals stall or are lost, PROSP-P leverages the preserved epistemic states, assumption registers, and do-not-break notes to execute root-cause analyses. This allows sales leadership to trace downstream deal failures back to specific qualification gaps, unaddressed risks, or communication errors that occurred during the handoff.
 

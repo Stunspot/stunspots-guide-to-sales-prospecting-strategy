@@ -611,8 +611,8 @@ To demonstrate these message engineering principles in action, the following eig
 
 ### **6. Regulated Financial Institution with Compliance Urgency and Security Veto Power**
 
-* **Evidence Object**: A fintech processor manages ICT third-party dependencies ahead of DORA and NIS2 regulatory enforcement deadlines.
-* **Interpreted Pressure**: DORA mandates submission of detailed Registers of Information by Q1 2026, with severe penalties for non-compliance.
+* **Evidence Object**: A fintech processor manages ICT third-party dependencies under active DORA (applicable since January 17, 2025) and NIS2 regulatory supervision.
+* **Interpreted Pressure**: DORA requires recurring annual Q1 Register of Information (RoI) submissions to National Competent Authorities (ahead of the annual March 31 European Supervisory Authorities consolidation deadline), with severe supervisory penalties for incomplete ICT dependency mapping.
 * **Buyer-System Context**: Regulated financial services organization with strict compliance standards and active security veto paths.
 * **Role Target**: Chief Information Security Officer (CISO) / Head of Compliance.
 * **Attention Problem**: Overwhelmed by complex regulatory frameworks and daily cybersecurity threat monitoring.
@@ -620,8 +620,8 @@ To demonstrate these message engineering principles in action, the following eig
 * **Proof Anchor**: Evolve Security DORA/NIS2 threat-led penetration tests provided documented security evidence for regulatory review.
 * **Risk-Reduction Move**: Walk through pre-configured compliance reports designed specifically to satisfy EU financial supervisors.
 * **Message Architecture**:
-  * *Subject*: Q1 2026 DORA Registers vs. ICT dependency tracking
-  * *Hook*: DORA's upcoming Register of Information deadline requires financial firms to proactively map and verify all third-party ICT dependencies.
+  * *Subject*: Annual Q1 DORA Registers of Information vs. ICT dependency tracking
+  * *Hook*: DORA's recurring annual Q1 Register of Information submission cycle (ahead of the March 31 ESA consolidation deadline) requires financial firms to continuously map and verify all third-party ICT dependencies.
   * *Body*: Lacking documented proof of supply chain risk assessments and threat-led penetration tests exposes firms to significant regulatory scrutiny and potential fines under NIS2 directives.
   * *De-risk*: Our GRC platform provides pre-built risk assessment templates that map directly to DORA's compliance criteria, ensuring audit-ready evidence.
   * *Proof*: Mid-market fintechs deployed compliance modules, satisfying regulatory audit requirements ahead of deadlines.
@@ -826,11 +826,11 @@ PROSP-K establishes the foundational message-engineering and narrative design sy
           priority decay, and communication breakdown patterns
 ```
 
-* **To PROSP-L (Channel Strategy & Sequence Architecture)**: PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
-* **To PROSP-M (Data Infrastructure & Stack Integration)**: PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
-* **To PROSP-N (Consensus Preservation & AE Handoff)**: PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
-* **To PROSP-O (Conversion Economics & Narrative Analytics)**: PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
-* **To PROSP-P (Failure Diagnostics & Message Decay)**: PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
+* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
 
 ## **23. Field Doctrine — What a Competent Prospector Now Understands**
 

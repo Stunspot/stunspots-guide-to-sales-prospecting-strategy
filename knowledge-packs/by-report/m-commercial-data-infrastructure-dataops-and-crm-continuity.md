@@ -434,8 +434,8 @@ campaign enrollment, and manual workarounds.
 To govern this system, GTM organizations must implement a multi-level suppression database:
 
 * **Contact-Level:** Excludes an individual from all outbound steps across all divisions.
-* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict 10).
-* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion 10).
+* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict).
+* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion).
 * **Parent-Account-Level:** Blocks all subsidiary entities under a suppressed holding group.
 * **Campaign-Level:** Temporarily suspends outreach for a specific campaign or target group.
 * **Channel-Level:** Blocks a specific medium (e.g., phone call blocked but email allowed).
@@ -1542,9 +1542,9 @@ These operational rules ensure that no sequence is initiated without a verified,
 
 ## **23. Forward Bridges to Later Reports**
 
-* **To PROSP-N (Sales Handoff & Epistemic Transfer):** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
-* **To PROSP-O (Funnel Economics & Performance Analytics):** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
-* **To PROSP-P (Failure Modes & Intervention Strategies):** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
 
 ## **24. Field Doctrine — What a Competent GTM Operator Now Understands**
 

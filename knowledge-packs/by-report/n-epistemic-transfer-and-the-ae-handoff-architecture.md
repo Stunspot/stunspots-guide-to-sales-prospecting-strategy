@@ -1386,11 +1386,11 @@ The principles of the epistemic transfer model vary in their scientific backing,
 
 The epistemic transfer layer established in PROSP-N provides the raw data and operational foundation for downstream pipeline analysis and strategic management:
 
-### **Bridge to PROSP-O (Conversion and Funnel Economics)**
+### **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**
 
 The structured handoff data captured under PROSP-N allows PROSP-O to track conversion rates not just by volume, but by the quality of the transferred context. This supports deeper analysis of how specific evidence classes and message frames affect downstream deal velocity, progression, and win rates.
 
-### **Bridge to PROSP-P (Failure Modes & Pathologies)**
+### **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**
 
 When deals stall or are lost, PROSP-P leverages the preserved epistemic states, assumption registers, and do-not-break notes to execute root-cause analyses. This allows sales leadership to trace downstream deal failures back to specific qualification gaps, unaddressed risks, or communication errors that occurred during the handoff.
 

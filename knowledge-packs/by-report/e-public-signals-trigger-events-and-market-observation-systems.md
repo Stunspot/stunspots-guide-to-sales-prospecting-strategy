@@ -822,9 +822,9 @@ The design of a market observation system must balance the value of incoming sig
 
 This report establishes the observation layer of the demand-signal architecture, defining how public traces of organizational change are captured, normalized, resolved to corporate entities, and stored as structured evidence objects. This operational groundwork directly supports downstream processing and action in subsequent reports:
 
-* **PROSP-F (Pressure Interpretation & Relevance Formulation):** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
-* **PROSP-G (Targeting & Segment Prioritization):** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
-* **PROSP-M (Data Infrastructure & Integration Continuity):** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
+* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
+* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
 
 ## **19. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -849,7 +849,7 @@ This report establishes the observation layer of the demand-signal architecture,
 * U.S. Securities and Exchange Commission (2023). *Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure*, Final Rule, 17 CFR Parts 229, 232, 239, 240, and 249 (Form 8-K Item 1.05).
 * European Parliament and Council of the European Union (2016). *General Data Protection Regulation (GDPR)*, Regulation (EU) 2016/679.
 * California Legislature (2018, amended 2020). *California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA)*, Cal. Civ. Code § 1798.100 et seq.
-* California Privacy Protection Agency (2025). *Biennial Inflation Adjustments to Monetary Thresholds and Civil Penalties under Cal. Civ. Code § 1798.199.95(d)*. Sacramento, CA: CPPA.
+* California Privacy Protection Agency (2025). "Updated Monetary Thresholds in CCPA" (Biennial Inflation Adjustments under Cal. Civ. Code § 1798.199.95(d)). Sacramento, CA: CPPA.
 * U.S. Congress (1998). *Children's Online Privacy Protection Act (COPPA)*, 15 U.S.C. § 6501 et seq., implemented at 16 CFR Part 312 and 16 CFR § 1.98.
 * California Legislature (2025). *Assembly Bill No. 45 (Privacy: Health Care Facilities and Geofencing)*, Chapter 134, Statutes of 2025 (effective January 1, 2026).
 * Kleppmann, Martin (2017). *Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems*. Sebastopol, CA: O'Reilly Media.

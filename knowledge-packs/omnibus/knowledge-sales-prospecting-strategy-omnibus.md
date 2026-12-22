@@ -4154,9 +4154,9 @@ The design of a market observation system must balance the value of incoming sig
 
 This report establishes the observation layer of the demand-signal architecture, defining how public traces of organizational change are captured, normalized, resolved to corporate entities, and stored as structured evidence objects. This operational groundwork directly supports downstream processing and action in subsequent reports:
 
-* **PROSP-F (Pressure Interpretation & Relevance Formulation):** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
-* **PROSP-G (Targeting & Segment Prioritization):** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
-* **PROSP-M (Data Infrastructure & Integration Continuity):** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
+* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
+* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
 
 ## **19. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -4181,7 +4181,7 @@ This report establishes the observation layer of the demand-signal architecture,
 * U.S. Securities and Exchange Commission (2023). *Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure*, Final Rule, 17 CFR Parts 229, 232, 239, 240, and 249 (Form 8-K Item 1.05).
 * European Parliament and Council of the European Union (2016). *General Data Protection Regulation (GDPR)*, Regulation (EU) 2016/679.
 * California Legislature (2018, amended 2020). *California Consumer Privacy Act (CCPA) and California Privacy Rights Act (CPRA)*, Cal. Civ. Code § 1798.100 et seq.
-* California Privacy Protection Agency (2025). *Biennial Inflation Adjustments to Monetary Thresholds and Civil Penalties under Cal. Civ. Code § 1798.199.95(d)*. Sacramento, CA: CPPA.
+* California Privacy Protection Agency (2025). "Updated Monetary Thresholds in CCPA" (Biennial Inflation Adjustments under Cal. Civ. Code § 1798.199.95(d)). Sacramento, CA: CPPA.
 * U.S. Congress (1998). *Children's Online Privacy Protection Act (COPPA)*, 15 U.S.C. § 6501 et seq., implemented at 16 CFR Part 312 and 16 CFR § 1.98.
 * California Legislature (2025). *Assembly Bill No. 45 (Privacy: Health Care Facilities and Geofencing)*, Chapter 134, Statutes of 2025 (effective January 1, 2026).
 * Kleppmann, Martin (2017). *Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems*. Sebastopol, CA: O'Reilly Media.
@@ -4584,7 +4584,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Consolidated entity of four mid-market healthcare SaaS platforms; running three disparate CRM instances and overlapping billing architectures.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The firm is experiencing severe post-acquisition integration pressure, seeking to consolidate overlapping customer databases to capture cost synergies and prevent customer churn.
-  * *Interpretation B (Rejected):* The firm is building a net-new proprietary data platform for product monetization. (Rejected due to simultaneous PE-mandated vendor consolidation and cost-cutting narratives 1).
+  * *Interpretation B (Rejected):* The firm is building a net-new proprietary data platform for product monetization. (Rejected due to simultaneous PE-mandated vendor consolidation and cost-cutting narratives).
 * **Interpretive Confidence:** High (C(Hp) = 0.85); driven by simultaneous executive hiring and localized engineering posts.
 * **Affected Stakeholders:** VP of IT Integration (Problem/Implementation Owner), CFO (Budget Owner), PE Operating Partner (Sponsor).
 * **Buyer-System Implication:** High risk of consensus debt; IT integration leads require a fast, low-code middleware layer to bypass legacy codebase rewrites.
@@ -4597,7 +4597,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** 12-hospital regional health network; operating on a capital-constrained, margin-defense regime.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The health system is experiencing acute revenue-cycle pressure, specifically suffering from high claim denial rates and delayed reimbursement cycles.
-  * *Interpretation B (Rejected):* The organization is preparing for a complete ERP replacement. (Rejected due to credit downgrade and capital-constrained margin defense posture, which precludes massive CAPEX software overhauls 1).
+  * *Interpretation B (Rejected):* The organization is preparing for a complete ERP replacement. (Rejected due to credit downgrade and capital-constrained margin defense posture, which precludes massive CAPEX software overhauls).
 * **Interpretive Confidence:** High (C(Hp) = 0.78); backed by direct credit reports and targeted director-level hiring.
 * **Affected Stakeholders:** VP of Revenue Cycle (Problem Owner), Chief Financial Officer (Budget Owner), Director of Billing (Implementation).
 * **Buyer-System Implication:** The CFO is highly sensitive to payback compression; any solution must demonstrate immediate cash-flow improvements without long IT implementation timelines.
@@ -4623,7 +4623,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Mid-market automotive component manufacturer; operating 3 regional assembly plants on a transformation budget regime.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The company is experiencing acute labor-capacity pressure on the warehouse floor, forcing a strategic shift toward automated process execution.
-  * *Interpretation B (Rejected):* The company is executing a routine IT staff replacement. (Rejected due to the concentration of net-new automation roles aligned with executive earnings-call commentary 1).
+  * *Interpretation B (Rejected):* The company is executing a routine IT staff replacement. (Rejected due to the concentration of net-new automation roles aligned with executive earnings-call commentary).
 * **Interpretive Confidence:** High (C(Hp) = 0.81); strong correlation between corporate self-disclosure (earnings call) and labor-market activity.
 * **Affected Stakeholders:** VP of Global Manufacturing (Problem Owner), COO (Budget Owner), Plant Managers (Implementation/Blockers).
 * **Buyer-System Implication:** Plant managers represent potential blockers due to operational disruption fears; the intervention must require zero production-line downtime during deployment.
@@ -4636,7 +4636,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** High-growth tech firm transitioning from capital abundance to margin defense; under active mandate to reduce SaaS overhead.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The company is facing vendor consolidation pressure, looking to eliminate duplicate communication and collaboration platforms to preserve margin.
-  * *Interpretation B (Rejected):* The company is undergoing a planned dual-platform communication rollout. (Rejected as highly implausible under a margin-defense capital posture 1).
+  * *Interpretation B (Rejected):* The company is undergoing a planned dual-platform communication rollout. (Rejected as highly implausible under a margin-defense capital posture).
 * **Interpretive Confidence:** Moderate-High (C(Hp) = 0.74); high plausibility of cost-reduction motive under margin-defense posture.
 * **Affected Stakeholders:** VP of IT (Problem Owner), CFO (Budget Owner/Veto Node), Chief Information Officer.
 * **Buyer-System Implication:** Any new platform introduction is dead on arrival unless framed as a consolidation vehicle that displaces at least two existing vendor budgets.
@@ -4649,7 +4649,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Tier-2 commercial bank; operating under strict regulatory oversight and high compliance-mandated spend.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The bank is under regulatory duress to establish end-to-end data lineage to comply with active SEC consent decrees and avoid further penalties.
-  * *Interpretation B (Rejected):* The bank is upgrading its internal analytics tools for business intelligence. (Rejected due to the explicit compliance-related triggers and high-seniority risk hires 1).
+  * *Interpretation B (Rejected):* The bank is upgrading its internal analytics tools for business intelligence. (Rejected due to the explicit compliance-related triggers and high-seniority risk hires).
 * **Interpretive Confidence:** Exceptional (C(Hp) = 0.94); direct alignment of regulatory enforcement and specialized hiring.
 * **Affected Stakeholders:** Chief Compliance Officer (Risk Owner), VP of Enterprise Data Governance (Problem Owner), Chief Data Officer (Budget Owner).
 * **Buyer-System Implication:** The risk owners hold absolute veto authority over any system that does not provide audit-ready proof of security and compliance.
@@ -4662,7 +4662,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** Global freight forwarder; operating on thin margins with an outdated legacy tracking system.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The organization is experiencing acute customer retention pressure due to a lack of real-time supply-chain visibility during transit crises.
-  * *Interpretation B (Rejected):* The firm is undergoing a standard seasonal staffing expansion in analytics. (Rejected due to the high volume of public customer complaints and negative brand impact 1).
+  * *Interpretation B (Rejected):* The firm is undergoing a standard seasonal staffing expansion in analytics. (Rejected due to the high volume of public customer complaints and negative brand impact).
 * **Interpretive Confidence:** Moderate-High (C(Hp) = 0.76); driven by external market conditions and corresponding localized hiring.
 * **Affected Stakeholders:** Head of Global Logistics (Problem Owner), VP Customer Experience (Sponsor), Chief Operating Officer (Budget Owner).
 * **Buyer-System Implication:** The VP of CX is a highly receptive mobilizer, as customer churn directly threatens their department-level metrics.
@@ -4675,7 +4675,7 @@ Constructing an account-specific hypothesis requires synthesizing multiple publi
 * **Contextual Baseline:** 40-year-old family-owned business; historical resistance to cloud technologies; currently under transformation funding.
 * **Competing Interpretations:**
   * *Interpretation A (Selected):* The new CIO has a direct mandate from the board to transition the company’s legacy on-prem infrastructure to a secure cloud-first environment.
-  * *Interpretation B (Rejected):* The company is executing a routine patch of their legacy on-prem systems. (Rejected due to the explicit external CIO hire and cloud-specific security architectural postings 1).
+  * *Interpretation B (Rejected):* The company is executing a routine patch of their legacy on-prem systems. (Rejected due to the explicit external CIO hire and cloud-specific security architectural postings).
 * **Interpretive Confidence:** High (C(Hp) = 0.83); marked by a pivot in technology leadership and hiring vectors.
 * **Affected Stakeholders:** Chief Information Officer (Budget Owner/Sponsor), Director of IT Infrastructure (Problem/Implementation Owner).
 * **Buyer-System Implication:** The Director of IT may act as a status quo blocker due to legacy skillset inertia; the intervention must provide extensive migration support.
@@ -4971,11 +4971,11 @@ Applying disciplined epistemic hygiene requires sales strategists to distinguish
 
 The interpretive output of PROSP-F serves as the foundational data layer for subsequent stages of the demand-signal architecture canon:
 
-* **PROSP-G (Prioritization and Account Scoring):** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(Hp)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
-* **PROSP-H and PROSP-I (Buyer Psychology and Stakeholder Navigation):** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
-* **PROSP-J (Procurement Risk and Evaluation Mapping):** PROSP-J will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
-* **PROSP-K (Message Engineering and Narrative Design):** PROSP-K will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
-* **PROSP-M through PROSP-P (Data Continuity, Analytics, Handoffs, and Pathology Diagnosis):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
+* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(H_p)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
+* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics & PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
+* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** PROSP-J will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
+* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-K will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
+* **PROSP-M through PROSP-P (Commercial Data Infrastructure, Epistemic Transfer, Conversion Systems, and Failure Modes):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
 
 ## **18. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -5194,7 +5194,7 @@ S_DP = (w_P * S_P + w_R * S_R + w_RD * S_RD) * d(t) * C_A
 ```
 
 where w_P, w_R, and w_RD are dimensional weights, d(t) (ranging from 0 to 1) is the temporal decay coefficient, and C_A (ranging from 0 to 1) is the **Confidence Adjustment** factor.
-The Confidence Adjustment factor (`C_A`, bounded to ``) scales down the priority score if the underlying signals are uncorroborated:
+The Confidence Adjustment factor (`C_A`, bounded to `[0, 1]`) scales down the priority score if the underlying signals are uncorroborated:
 
 ```text
 C_A = min(1.0, C(H_p) * gamma_tri)
@@ -7246,7 +7246,7 @@ These gates often run in parallel; delay in one gate can freeze the rest.
 2. **Internal Business Case:** The champion compiles the business case, documenting ROI and pilot success metrics.
 3. **Budget Validation:** Finance validates that the requested capital is available within the active transformation or survival budget.
 4. **Procurement Intake:** The purchase request is formally submitted to procurement, initiating the sourcing workflow.
-5. **Sourcing Classification:** Procurement determines the risk tier of the vendor (Tiers, 2, or 3) based on contract value and data access.
+5. **Sourcing Classification:** Procurement determines the risk tier of the vendor (Tiers 1, 2, or 3) based on contract value and data access.
 6. **Vendor Onboarding:** The vendor submits tax forms, insurance certificates, and banking credentials to the buyer’s vendor master database.
 7. **Security & IT Review:** Information Security and IT evaluate data architecture, encryption, SSO requirements, and identity management.
 8. **Legal Redline Review:** Corporate counsel redlines the vendor's standard contract paper or delivers the buyer's standard templates.
@@ -7519,7 +7519,7 @@ The final phase of the institutional gauntlet extends to specialized oversight f
 
 ### **Finance Governance**
 
-The office of the CFO, acting through financial planning and analysis (FP&A) and accounts payable (AP) controllers, evaluates budget legitimacy and cash flow conservation. Finance gatekeepers monitor spend thresholds: purchases under,000 USD may require only department-head sign-off, whereas agreements exceeding 100,000 USD mandate formal CFO authorization.
+The office of the CFO, acting through financial planning and analysis (FP&A) and accounts payable (AP) controllers, evaluates budget legitimacy and cash flow conservation. Finance gatekeepers monitor spend thresholds: purchases under 25,000 USD may require only department-head sign-off, whereas agreements exceeding 100,000 USD mandate formal CFO authorization.
 Finance also reviews the capitalization treatment of software and implementation services. They seek to align cash outlays with quarterly revenue targets, often delaying PO generation to force the expense into the next financial quarter.
 
 ### **Compliance Defensibility**
@@ -7706,7 +7706,7 @@ vendor management, and implementation readiness advance together
 ### **Example 2: Public-Sector RFP with Incumbent-Shaped Requirements**
 
 * **Account Context:** A state-level Department of Transportation (DOT) seeking a project management platform.
-* **Commercial Approval State:** The Director of IT Operations wants to deploy the software, but public procurement rules mandate a competitive bid for any spend exceeding,000 USD.
+* **Commercial Approval State:** The Director of IT Operations wants to deploy the software, but public procurement rules mandate a competitive bid for any spend exceeding 50,000 USD.
 * **Active Risk Objects:** A customized RFP template containing technical requirements that match the proprietary database schema of the incumbent provider.
 * **Procurement Dynamics:** Procurement enforces a strict "procurement theater" bidding process, allowing only 10 business days for submission and banning all direct communication with technical stakeholders.
 * **Legal Redline Risk:** Level 4 legal redline risk. The state’s administrative code mandates that the vendor must submit to the state’s sole legal jurisdiction and accept standard, non-negotiable public-sector liability terms.
@@ -8191,10 +8191,10 @@ The principles outlined in this report are grounded in structured research acros
 
 The diagnostic architecture established in **PROSP-J** provides the institutional permissioning layer that directly informs subsequent reports in the canon:
 
-* **Bridge to PROSP-K (Message Engineering & Narrative Design):** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. PROSP-K will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
-* **Bridge to PROSP-L (Channel & Sequence Architecture):** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in PROSP-L. Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
-* **Bridge to PROSP-N (AE Handoff & Sales System Continuity):** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in PROSP-N.
-* **Bridge to PROSP-O (Conversion Economics & Funnel Performance):** PROSP-O will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
+* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. PROSP-K will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
+* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in PROSP-L. Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in PROSP-N.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-O will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
 
 ## **20. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -8839,8 +8839,8 @@ To demonstrate these message engineering principles in action, the following eig
 
 ### **6. Regulated Financial Institution with Compliance Urgency and Security Veto Power**
 
-* **Evidence Object**: A fintech processor manages ICT third-party dependencies ahead of DORA and NIS2 regulatory enforcement deadlines.
-* **Interpreted Pressure**: DORA mandates submission of detailed Registers of Information by Q1 2026, with severe penalties for non-compliance.
+* **Evidence Object**: A fintech processor manages ICT third-party dependencies under active DORA (applicable since January 17, 2025) and NIS2 regulatory supervision.
+* **Interpreted Pressure**: DORA requires recurring annual Q1 Register of Information (RoI) submissions to National Competent Authorities (ahead of the annual March 31 European Supervisory Authorities consolidation deadline), with severe supervisory penalties for incomplete ICT dependency mapping.
 * **Buyer-System Context**: Regulated financial services organization with strict compliance standards and active security veto paths.
 * **Role Target**: Chief Information Security Officer (CISO) / Head of Compliance.
 * **Attention Problem**: Overwhelmed by complex regulatory frameworks and daily cybersecurity threat monitoring.
@@ -8848,8 +8848,8 @@ To demonstrate these message engineering principles in action, the following eig
 * **Proof Anchor**: Evolve Security DORA/NIS2 threat-led penetration tests provided documented security evidence for regulatory review.
 * **Risk-Reduction Move**: Walk through pre-configured compliance reports designed specifically to satisfy EU financial supervisors.
 * **Message Architecture**:
-  * *Subject*: Q1 2026 DORA Registers vs. ICT dependency tracking
-  * *Hook*: DORA's upcoming Register of Information deadline requires financial firms to proactively map and verify all third-party ICT dependencies.
+  * *Subject*: Annual Q1 DORA Registers of Information vs. ICT dependency tracking
+  * *Hook*: DORA's recurring annual Q1 Register of Information submission cycle (ahead of the March 31 ESA consolidation deadline) requires financial firms to continuously map and verify all third-party ICT dependencies.
   * *Body*: Lacking documented proof of supply chain risk assessments and threat-led penetration tests exposes firms to significant regulatory scrutiny and potential fines under NIS2 directives.
   * *De-risk*: Our GRC platform provides pre-built risk assessment templates that map directly to DORA's compliance criteria, ensuring audit-ready evidence.
   * *Proof*: Mid-market fintechs deployed compliance modules, satisfying regulatory audit requirements ahead of deadlines.
@@ -9054,11 +9054,11 @@ PROSP-K establishes the foundational message-engineering and narrative design sy
           priority decay, and communication breakdown patterns
 ```
 
-* **To PROSP-L (Channel Strategy & Sequence Architecture)**: PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
-* **To PROSP-M (Data Infrastructure & Stack Integration)**: PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
-* **To PROSP-N (Consensus Preservation & AE Handoff)**: PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
-* **To PROSP-O (Conversion Economics & Narrative Analytics)**: PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
-* **To PROSP-P (Failure Diagnostics & Message Decay)**: PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
+* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
 
 ## **23. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -9459,7 +9459,7 @@ To pass SMTP-level checks at Google, Yahoo, and Microsoft, sending domains must 
 Outbound sequences must utilize distinct touch types rather than repeated iterations of the same message. Thread continuity should be maintained across subsequent steps (e.g., replying within the same thread to maintain context) while changing the narrative payload.
 
 * **Touch 1: The Diagnostic Brief.** Sets the context, presents the Evidence Object, and establishes the initial pressure thesis.
-* **Touch 2: The Peer Case Study.** Replying to Touch, this step transfers proof by introducing a verified customer outcome matching the target's exact firmographics.
+* **Touch 2: The Peer Case Study.** Replying to Touch 1, this step transfers proof by introducing a verified customer outcome matching the target's exact firmographics.
 * **Touch 3: The Technical/Risk De-escalator.** Focuses on implementation safety, offering SOC2 verification or API integration roadmaps directly to the Risk Owner.
 * **Touch 4: The Mobilizer Enablement Brief.** Delivers a highly structured, internal-narrative one-page asset designed to be forwarded to internal decision-makers.
 
@@ -9491,7 +9491,7 @@ To navigate these limits without triggering automated bot-detection and spam fil
 
 * **Daily Ceiling:** Keep your total outreach to a maximum of **15 to 20 requests per day**.
 * **Hourly Action Cap:** Accounts must never execute more than 10 connection requests or 20 profile views within a single business hour, introducing randomized delays of 30 to 120 seconds between actions.
-* **SSI (Social Selling Index) Management:** Senders must actively maintain an SSI score above, which acts as an algorithmic trust signal and provides higher volume thresholds and faster recovery from soft-locks.
+* **SSI (Social Selling Index) Management:** Senders must actively maintain an SSI score above 65, which acts as an algorithmic trust signal and provides higher volume thresholds and faster recovery from soft-locks.
 * **Queue Cleanliness:** Teams must run bi-weekly maintenance to withdraw pending invitations that have gone unanswered for more than 14 days, preventing the queue from exceeding the 1,500-invite threshold. Note that withdrawn contacts cannot be re-invited for 21 days.
 
 ### **Profile Warm-up Protocols**
@@ -9753,7 +9753,7 @@ Under the U.S. **CAN-SPAM Act** (15 U.S.C. § 7701 et seq.), unsolicited commerc
 B2B voice and SMS prospecting in the United States is governed by the **Telephone Consumer Protection Act (TCPA)** (47 U.S.C. § 227), the **FTC Telemarketing Sales Rule (TSR)** (16 CFR Part 310), and state mini-TCPA statutes:
 
 * **Wireless / Mobile Number Restrictions Apply to B2B:** TCPA consent rules for automated telephone dialing systems (ATDS) and artificial or prerecorded voice calls apply to **wireless/mobile numbers regardless of whether the recipient is a B2B executive** (statutory damages of `$500` per violation, trebled to `$1,500` for willful violations). Manual click-to-dial calls without prerecorded voice avoid ATDS restrictions but still require Do-Not-Call (DNC) scrubbing and state-level compliance.
-* **Status of the FCC One-to-One Consent Rule:** On January, 2025, the U.S. Court of Appeals for the Eleventh Circuit unanimously vacated the FCC's 2023 one-to-one lead-generation consent rule in *Insurance Marketing Coalition Ltd. v. FCC* (No. 24-10277). Prior express written consent requirements for autodialed/prerecorded telemarketing, National DNC Registry rules, and state consent laws remain fully enforceable.
+* **Status of the FCC One-to-One Consent Rule:** On January 24, 2025, the U.S. Court of Appeals for the Eleventh Circuit unanimously vacated the FCC's 2023 one-to-one lead-generation consent rule in *Insurance Marketing Coalition Ltd. v. FCC* (No. 24-10277). Prior express written consent requirements for autodialed/prerecorded telemarketing, National DNC Registry rules, and state consent laws remain fully enforceable.
 * **Call Abandonment & Parallel Dialers:** Under the FTC TSR (16 CFR § 310.4(b)(1)(iv)), outbound telemarketing operations using predictive or parallel dialers must keep call abandonment rates at or below **3%** over any 30-day period and connect answered calls to a live representative within **2 seconds** of greeting completion; B2B exemptions under the TSR do **not** shield organizations from TCPA wireless restrictions or state-law enforcement.
 
 #### **CASL (Canada)**
@@ -10365,10 +10365,10 @@ This map classifies and evaluates the structural operational claims detailed in 
 
 PROSP-L functions as the execution architecture for modern outbound, providing the baseline infrastructure for adjacent canon modules:
 
-* **Forward to PROSP-M (Data Infrastructure & Routing Systems):** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers 15). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
-* **Forward to PROSP-N (AE Handoff & Epistemic Transfer):** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
-* **Forward to PROSP-O (Funnel Economics & Performance Analytics):** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
-* **Forward to PROSP-P (Failure-Mode Diagnosis):** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
+* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
 
 ## **24. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -10390,7 +10390,7 @@ PROSP-L functions as the execution architecture for modern outbound, providing t
 * Kitterman, Scott (2014). *Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1*, RFC 7208. Internet Engineering Task Force (IETF).
 * Crocker, Dave, Tony Hansen, and Murray S. Kucherawy (2011). *DomainKeys Identified Mail (DKIM) Signatures*, RFC 6376. Internet Engineering Task Force (IETF).
 * Kucherawy, Murray S., and Elizabeth Zwicky (2015). *Domain-based Message Authentication, Reporting, and Conformance (DMARC)*, RFC 7489. Internet Engineering Task Force (IETF).
-* Levine, John (2017). *Signaling One-Click Functionality for List Email Headers*, RFC 8058. Internet Engineering Task Force (IETF).
+* Levine, John, and Tobias Herkula (2017). *Signaling One-Click Functionality for List Email Headers*, RFC 8058. Internet Engineering Task Force (IETF).
 * U.S. Congress (2003). *Controlling the Assault of Non-Solicited Pornography and Marketing Act (CAN-SPAM Act)*, 15 U.S.C. § 7701 et seq., with FTC civil penalty adjustments at 16 CFR § 1.98.
 * U.S. Congress (1991). *Telephone Consumer Protection Act (TCPA)*, 47 U.S.C. § 227.
 * U.S. Court of Appeals for the Eleventh Circuit (2025). *Insurance Marketing Coalition Ltd. v. Federal Communications Commission*, No. 24-10277 (11th Cir. Jan. 24, 2025) (vacating FCC one-to-one consent rule).
@@ -10838,8 +10838,8 @@ campaign enrollment, and manual workarounds.
 To govern this system, GTM organizations must implement a multi-level suppression database:
 
 * **Contact-Level:** Excludes an individual from all outbound steps across all divisions.
-* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict 10).
-* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion 10).
+* **Account-Level:** Blocks outreach to an entire company (e.g., active customer, partner conflict).
+* **Domain-Level:** Blocks all addresses under a specific domain (e.g., competitor exclusion).
 * **Parent-Account-Level:** Blocks all subsidiary entities under a suppressed holding group.
 * **Campaign-Level:** Temporarily suspends outreach for a specific campaign or target group.
 * **Channel-Level:** Blocks a specific medium (e.g., phone call blocked but email allowed).
@@ -11946,9 +11946,9 @@ These operational rules ensure that no sequence is initiated without a verified,
 
 ## **23. Forward Bridges to Later Reports**
 
-* **To PROSP-N (Sales Handoff & Epistemic Transfer):** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
-* **To PROSP-O (Funnel Economics & Performance Analytics):** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
-* **To PROSP-P (Failure Modes & Intervention Strategies):** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
+* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
+* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
+* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
 
 ## **24. Field Doctrine — What a Competent GTM Operator Now Understands**
 
@@ -13358,11 +13358,11 @@ The principles of the epistemic transfer model vary in their scientific backing,
 
 The epistemic transfer layer established in PROSP-N provides the raw data and operational foundation for downstream pipeline analysis and strategic management:
 
-### **Bridge to PROSP-O (Conversion and Funnel Economics)**
+### **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**
 
 The structured handoff data captured under PROSP-N allows PROSP-O to track conversion rates not just by volume, but by the quality of the transferred context. This supports deeper analysis of how specific evidence classes and message frames affect downstream deal velocity, progression, and win rates.
 
-### **Bridge to PROSP-P (Failure Modes & Pathologies)**
+### **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**
 
 When deals stall or are lost, PROSP-P leverages the preserved epistemic states, assumption registers, and do-not-break notes to execute root-cause analyses. This allows sales leadership to trace downstream deal failures back to specific qualification gaps, unaddressed risks, or communication errors that occurred during the handoff.
 
@@ -14039,7 +14039,7 @@ To demonstrate how the performance-intelligence framework operates in practice, 
 * **Handoff & Stage Transitions**: 35 meetings booked, 22 accepted handoffs (R_MH = 63%), converting to 14 validated opportunities (R_HO = 64%).
 * **Economic Inputs & Attribution**: ACV was high ($350,000), but the recurring gross margin was compressed to 62% due to heavy technical implementation and custom Epic integration costs.
 * **Forecast Confidence & Diagnostics**: System flagged this cohort as "Fragile Pipeline" due to long technical integration evaluation windows.
-* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage, which successfully filtered out high-COGS deals early in the sales cycle.
+* **Learning-Loop Decision**: Because the post-sales implementation cost significantly impacted overall margins, the GTM team updated the qualification gates. A new requirement was added: prospects must provide technical architecture access before an opportunity can progress past Stage 2, which successfully filtered out high-COGS deals early in the sales cycle.
 
 ### **3. Public Sector Modernization Campaign (Low Volume with High Institutional Complexity)**
 
@@ -15754,7 +15754,7 @@ This section reviews eight clinical GTM failures, documenting the step-by-step d
 * **Diagnostic Tests**: Account contact schema audit to check for security, finance, and procurement contacts.
 * **Root Cause**: Operations manager champions lacked procurement authority, and legal stakeholders were engaged only at signature stage.
 * **False Remedies Avoided**: Offering late-stage contract price discounts.
-* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage; require security and legal contact mapping before proposal generation.
+* **Intervention Plan**: Implement mandatory MEDDPICC Paper Process tracking at Stage 2; require security and legal contact mapping before proposal generation.
 * **Owner**: VP of Enterprise Sales.
 * **Leading Indicators**: Mapped stakeholder count > 3.5 per active opportunity.
 * **Lagging Success Metrics**: Proposal-to-signature cycle duration reduced by 40%.
