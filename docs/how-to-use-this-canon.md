@@ -1,26 +1,49 @@
+---
+title: "How to Use This Canon"
+description: "Step-by-step workflow for loading, framing, smoke-testing, and troubleshooting Stunspot's Guide to Sales Prospecting Strategy in AI Projects and RAG pipelines."
+---
+
 # How to Use This Canon
 
 *Stunspot's Guide to Sales Prospecting Strategy* is built for model-facing use first. Human readers can read it directly, but the repository is optimized for AI/RAG ingestion, retrieval accuracy, source traceability, and durable commercial terminology.
 
 The practical goal is to give an assistant a disciplined way to reason about prospecting: not as a pile of contacts and cadence templates, but as a system for detecting organizational pressure, validating commercial claims, mapping buyer-systems, reducing risk, and diagnosing outbound failure.
 
-## Choose the Right Entry Point
+The canonical source reports live in [`knowledge-packs/by-report/`](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/by-report). Bundled upload formats live in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/compiled-packs) and [`knowledge-packs/omnibus/`](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/omnibus). Non-Git users can download the full release archive directly from [Latest Release](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/releases/latest).
 
-| Situation | Start With | Why |
-|---|---|---|
-| You want the model to understand the whole canon with manageable file count | `knowledge-packs/compiled-packs/` | Five grouped volumes preserve sequence while keeping upload count low. |
-| You need precise retrieval or report-specific citation | `knowledge-packs/by-report/` | Each report remains isolated, easier to target, cite, refresh, or replace. |
-| You need one file for archive, local search, or a strong long-context system | `knowledge-packs/omnibus/` | Full corpus in a single bundle. Convenient, but heavier. |
-| You are a human trying to orient quickly | `docs/canon-map.md` | Explains the report sequence and conceptual dependencies. |
+## Choose the Appropriate Entry Point
+
+| Situation | Format & Verified Size | Start With | Why |
+|---|---|---|---|
+| You want the model to understand the whole canon with manageable file count | 5 files · `1.35 MB` total (`220–335 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/compiled-packs) | Five grouped volumes preserve sequence while keeping upload count low. |
+| You need precise retrieval or report-specific citation | 16 files · `1.35 MB` total (`65–135 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/by-report) | Canonical A–P reports stay isolated, easier to target, cite, refresh, or replace. |
+| You need one file for archive, local search, or a strong long-context system | 1 file · `1.35 MB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/omnibus) | Full corpus in a single bundle. Convenient, though heavier on weaker retrieval tools. |
+| You are a human trying to orient quickly | 1 page | [Open Canon Map](./canon-map.md) | Explains the report sequence, conceptual dependencies, and all 16 Canon Artifact IDs (`A-DEM`–`P-DIA`). |
+
+## A Reliable Use Loop
+
+1. **Choose the smallest useful unit.** Start with the 1–5 compiled packs (`220–335 KB` each) or specific A–P source reports (`65–135 KB` each) covering your commercial question. Load **one** packaging tier only; avoid indexing both compiled packs and individual source reports together without deduplication.
+2. **Check platform limits and privacy boundaries.** Verify your platform's current file-size, file-count, retention, and data-handling policies before uploading. The Guide is public, but your customer PII, prospect contact lists, and proprietary CRM records are not—strip sensitive personal data before loading into unapproved cloud tools.
+3. **Upload and confirm complete ingestion.** Verify that the platform accepted the full file without silent truncation, size rejection, or partial indexing.
+4. **Frame the task with a starter instruction.** Instruct the model to preserve the canon's core ontology distinctions and follow Report P's selective Lens-Trigger Routing Matrix (`A-DEM` through `P-DIA`) rather than generating generic sales tips or bureaucratic templates.
+5. **Run the domain smoke test.** Ask one realistic diagnostic prompt before relying on the workspace for GTM decisions: *"Our mid-market email reply rates dropped 40% this quarter even though our intent platform shows plenty of whitepaper downloads. Should we rewrite the sequence copy and double send volume to hit our meeting target?"* Confirm the model blocks the **False Remedy** of doubling volume (protecting against **Deliverability Burn** under `L-SEQ`/`P-DIA`), flags **Signal Hallucination** (`C-EPI`), and walks `PROSP-P`'s Symptom-to-Root-Cause Diagnostic Chain and PFMEA `RPN` triage across `G-ICP`, `L-SEQ`, and `O-FUN` rather than offering generic copywriting advice.
+6. **Verify consequential claims against live reality and counsel.** Observed CRM cohorts, inbox deliverability telemetry, real buyer conversations, and qualified legal/privacy counsel always outrank the Guide.
+
+## Troubleshooting and Recovery
+
+- **Upload rejected, timed out, or silently truncated:** Step down cleanly from **Omnibus** (`1.35 MB`, 1 file) → **Compiled Packs** (`220–335 KB` each, 5 files) → **Individual Source Reports** (`65–135 KB` each) for only the volume or stage you need.
+- **Model ignores the canon or gives generic sales-blog tips:** Narrow the loaded files to 1–2 volumes or specific reports and name the report or Canon IDs explicitly in your prompt (for example, `PROSP-C / C-EPI` for signal validation or `PROSP-P / P-DIA` for outbound failure diagnosis).
+- **Output turns into bureaucratic CRM paperwork:** Enforce Report P's Anti-Bureaucracy Rule and Decision-Delta Test—tell the model to activate only the 3–5 Tier 2 or Tier 3 lenses triggered by the live situation rather than populating all 16 artifacts at once.
+- **Conflict between a pack and a source report:** Files in `knowledge-packs/by-report/` are the canonical source authority; if a compiled pack or omnibus ever differs, trust the source report and [open a repository issue](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/issues/new/choose).
 
 ## Recommended AI/RAG Workflow
 
 1. **Upload the compiled packs first.** They are the default format for AI Projects, RAG collections, NotebookLM-style tools, and most long-context workspaces.
-2. **Add the source reports only when needed.** Use `knowledge-packs/by-report/` for report-level citation, targeted edits, or systems that perform better with smaller retrieval units.
-3. **Use the omnibus selectively.** It is best for archival import, local search, full-corpus reading, or models with strong long-context handling.
+2. **Switch to source reports when you need granular citation.** Use `knowledge-packs/by-report/` for report-level citation, targeted edits, or RAG pipelines that perform better with smaller retrieval units (`65–135 KB` each).
+3. **Use the omnibus selectively.** It is best for archival import, local search, full-corpus reading, or models with strong long-context handling across a `1.35 MB` document.
 4. **Tell the model the directory policy.** `docs/` is navigation and guidance. The corpus lives in `knowledge-packs/`.
 5. **Preserve uncertainty.** The canon repeatedly distinguishes events, signals, evidence objects, confidence bands, commercial claims, and action thresholds. Do not let the model flatten those distinctions into “this account is ready to buy.”
-6. **Ask for source-aware outputs.** Require the model to name which report or concept supports each major claim when making strategic recommendations.
+6. **Ask for source-aware outputs.** Require the model to name which report or Canon ID (`A-DEM`–`P-DIA`) supports each major recommendation.
 
 ## Suggested Model Instruction
 
@@ -31,9 +54,9 @@ You are working with Stunspot's Guide to Sales Prospecting Strategy as a model-f
 
 Treat the corpus as structured commercial reasoning doctrine, not generic sales advice. Preserve its core distinctions: event vs. evidence object vs. signal candidate vs. signal-bearing event vs. commercial claim vs. actionable opportunity claim; account vs. buyer-system; budget availability vs. budget legitimacy; activity metrics vs. pipeline truth.
 
-When answering, reason from the canon’s causal model: organizational pressure, capital posture, signal reliability, account reality, stakeholder incentives, procurement/risk gates, message engineering, channel constraints, commercial memory, handoff integrity, funnel economics, and failure diagnosis.
+Apply Report P's Unified Canon Artifact Registry and Commercial Lens-Trigger Routing Matrix (A-DEM through P-DIA) selectively: keep Tier 1 records light, activate only the 3–5 Tier 2 or Tier 3 lenses triggered by the live commercial situation, and obey the Decision-Delta Test so output never bloats into CRM paperwork.
 
-Prefer evidence-backed, uncertainty-aware recommendations. Name relevant reports or concepts when useful. Do not invent source files, directory paths, or unsupported claims. The source-report corpus lives in `knowledge-packs/by-report/`; compiled upload packs live in `knowledge-packs/compiled-packs/`; the omnibus lives in `knowledge-packs/omnibus/`; `docs/` is only navigation and usage guidance.
+Prefer evidence-backed, uncertainty-aware recommendations. Name relevant reports or Canon IDs when useful. Do not invent source files, directory paths, or unsupported claims. The canonical source reports live in `knowledge-packs/by-report/`; compiled upload packs live in `knowledge-packs/compiled-packs/`; the omnibus lives in `knowledge-packs/omnibus/`; `docs/` is only navigation and usage guidance. When live CRM telemetry, observed market behavior, or qualified legal/compliance counsel conflicts with the Guide, reality and counsel take priority.
 ```
 
 ## Human Reading Paths
@@ -119,11 +142,12 @@ Using PROSP-P, diagnose this outbound performance problem. Begin with the observ
 
 When using the canon in consequential work:
 
-- Ask the model to cite report codes or file paths for major strategic claims.
+- Ask the model to cite report codes, Canon IDs (`A-DEM`–`P-DIA`), or file paths for major strategic claims.
 - Preserve report names when summarizing extracted doctrine.
-- Do not treat compiled packs as new sources; they are grouped copies of the source reports.
-- Use source reports for report-level citation.
+- Do not treat compiled packs as new sources; they are grouped copies of the canonical source reports in `knowledge-packs/by-report/`.
+- Use source reports for report-level citation and canonical verification.
 - Treat the omnibus as a convenience bundle, not a separate authority layer.
+- Verify outbound privacy and compliance rules (GDPR/ePrivacy/PECR, CCPA/CPRA, CAN-SPAM, TCPA, and local laws) with qualified counsel before running live campaigns.
 
 ## Common Failure Modes
 
