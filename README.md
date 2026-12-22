@@ -6,8 +6,9 @@
 
 **A model-facing canon for demand-signal architecture, buyer-system mapping, and AI/RAG prospecting reasoning.**
 
-![Status](https://img.shields.io/badge/status-canon_release_v1-darkgreen)
+![Status](https://img.shields.io/badge/status-canon_v1.1-darkgreen)
 ![Source Reports](https://img.shields.io/badge/source_reports-16-blue)
+![Canon Artifacts](https://img.shields.io/badge/canon_artifacts-16-teal)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-5-blueviolet)
 ![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-darkgrey)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21039256.svg)](https://doi.org/10.5281/zenodo.21039256)
@@ -26,20 +27,20 @@ The canon’s central premise is simple:
 
 This repository is therefore less a “sales tips” library than a structured reasoning substrate for demand-signal architecture: how markets create pressure, how organizations translate pressure into priority, how external traces become evidence, how buyer-systems form, how messages earn attention, how outbound operations preserve memory, and how GTM teams diagnose failure without mistaking activity for truth.
 
-Use it as reference material.  
-Use it as RAG substrate.  
-Use it as project knowledge.  
+Use it as reference material.
+Use it as RAG substrate.
+Use it as project knowledge.
 Use it as doctrine for AI agents, sales strategists, outbound analysts, revenue operators, and GTM builders working on evidence-backed prospecting systems.
 
 Part of the Stunspot’s Guide to… Advanced Knowledge Base Library
-Browse the full library: 
-[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](stunspot.com/#guides)
+Browse the full library:
+[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
 
 ---
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual spine.
+- [Canon Map](./docs/canon-map.md) — the report sequence, conceptual spine, and 16 operational Canon Artifact IDs (`A-DEM` through `P-DIA`).
 - [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical workflows for humans, AI Projects, RAG, and long-context systems.
 - [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use and why.
 - [Status](./STATUS.md) — release maturity, contents, and limitations.
@@ -49,11 +50,12 @@ Browse the full library:
 
 ## Corpus Shape
 
-- **16 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **16 source reports** (`A`–`P`) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **16 unified operational Canon Artifact IDs** (`A-DEM` through `P-DIA`), defined in each owning report and unified in Report P's Registry and Lens-Trigger Routing Matrix
 - **5 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **1 complete omnibus** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
-`docs/` contains navigation, GitHub Pages scaffolding, and usage guidance. It is not the source-report corpus. Individual reports live only in `knowledge-packs/by-report/`; compiled upload bundles live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
+`docs/` contains navigation, GitHub Pages scaffolding, brand assets, and usage guidance. It is not the source-report corpus. Individual reports live only in `knowledge-packs/by-report/`; compiled upload bundles live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
 
 There is no `docs/reports/` directory.
 
@@ -63,16 +65,16 @@ There is no `docs/reports/` directory.
 
 The canon runs from report **A** through **P**, moving from commercial reality to execution diagnostics:
 
-- organizational demand formation, institutional pressure, and budget legitimacy
-- macro-financial constraints, capital discipline, and post-zero-rate sales reality
-- signal interpretation, evidence hierarchy, commercial epistemology, and confidence calibration
-- account reality models, buyer-system mapping, stakeholder cartography, and political navigation
-- public signal systems, trigger events, ICP architecture, and market prioritization
-- buyer psychology, decision economics, procurement risk, and approval friction
-- message engineering, attention economics, narrative framing, and safe next actions
-- prospecting systems, channel strategy, sequence architecture, and outbound operations
-- commercial data infrastructure, CRM continuity, RAG memory, and AE handoff design
-- funnel economics, conversion analytics, failure modes, prospecting pathologies, and intervention strategy
+- organizational demand formation, institutional pressure, and budget legitimacy (`A-DEM`)
+- macro-financial constraints, capital discipline, hurdle-rate wedges, and post-zero-rate sales reality (`B-CAP`)
+- signal interpretation, evidence hierarchy, commercial epistemology, and confidence calibration (`C-EPI`)
+- account reality models, buyer-system mapping, stakeholder cartography, and political navigation (`D-BUY`, `I-POL`)
+- public signal systems, trigger events, pressure interpretation, ICP architecture, and dynamic prioritization (`E-OBS`, `F-PRS`, `G-ICP`)
+- buyer psychology, decision economics, indecision risk, procurement risk, and approval friction (`H-PSY`, `J-PRG`)
+- message engineering, attention economics, narrative framing, and safe next actions (`K-MSG`)
+- prospecting systems, channel strategy, sequence architecture, and outbound compliance (`L-SEQ`)
+- commercial data infrastructure, CRM continuity, RAG memory, and AE handoff design (`M-DAT`, `N-HND`)
+- funnel economics, conversion analytics, failure modes, prospecting pathologies, and unified intervention routing (`O-FUN`, `P-DIA`)
 
 The recurring doctrine is that the commercial state of an account is hidden. A model or practitioner must infer it from evidence, preserve uncertainty, test competing hypotheses, and select actions only when confidence clears the economic threshold of the intended motion.
 
@@ -120,51 +122,60 @@ That little ontology guardrail prevents a remarkable amount of revenue theater. 
 
 ```text
 .
-├── README.md
-├── LICENSE.md
-├── CITATION.cff
+├── .editorconfig
+├── .gitattributes
+├── .gitignore
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   ├── pull_request_template.md
+│   └── workflows/
+│       └── line-ending-policy.yml
 ├── CHANGELOG.md
+├── CITATION.cff
+├── CONTRIBUTING.md
+├── LICENSE.md
 ├── MANIFEST.md
+├── README.md
+├── SECURITY.md
 ├── STATUS.md
+├── SUPPORT.md
 ├── manifest.json
-├── COPY_CONTEXT.md
 ├── docs/
-│   ├── index.md
-│   ├── canon-map.md
-│   ├── how-to-use-this-canon.md
-│   ├── knowledge-packs.md
 │   ├── _config.yml
 │   ├── _layouts/
 │   │   └── default.html
-│   └── assets/
-│       ├── brand/
-│       │   └── coldwire-bg.jpg
-│       └── css/
-│           └── style.css
+│   ├── assets/
+│   │   ├── brand/
+│   │   └── css/
+│   │       └── style.css
+│   ├── canon-map.md
+│   ├── how-to-use-this-canon.md
+│   ├── index.md
+│   └── knowledge-packs.md
 └── knowledge-packs/
+    ├── README.md
     ├── by-report/
-    │   └── 16 individual source reports
+    │   └── 16 individual source reports (A–P)
     ├── compiled-packs/
-    │   └── 5 grouped upload packs
+    │   └── 5 grouped upload packs (Vol. 1–Vol. 5)
     └── omnibus/
-        └── 1 whole-corpus bundle
+        └── 1 complete omnibus bundle (A–P)
 ```
-
-Image references for future hero and social assets are intentionally retained even when the image files have not been created yet.
 
 ---
 
 ## Release Metadata
 
-Version: **1.0**  
-Released: **2026-06-28**  
-License: **Creative Commons Attribution 4.0 International**
+Version: **1.1**
+Released: **2026-12-22**
+License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+DOI: **https://doi.org/10.5281/zenodo.21039256**
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy  
+GitHub: https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy
 Pages: https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/
 
 ---
 
 ## Disclaimer
 
-This repository is a knowledge corpus for research, education, design, strategy, and AI/RAG use. It is not legal, financial, or professional sales advice. High-impact claims, strategic decisions, compliance interpretations, and revenue forecasts should be verified against current primary sources and local business context before use.
+This repository is a knowledge corpus for research, education, design, strategy, and AI/RAG use. It is not legal, financial, regulatory-compliance, or professional sales advice. High-impact claims, strategic decisions, outbound compliance interpretations, and revenue forecasts should be verified against current primary sources, qualified legal counsel, and local business context before use.

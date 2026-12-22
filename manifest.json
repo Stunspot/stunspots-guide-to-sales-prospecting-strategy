@@ -2,28 +2,50 @@
   "canon": {
     "title": "Stunspot's Guide to Sales Prospecting Strategy",
     "slug": "sales-prospecting-strategy",
-    "version": "1.0",
-    "date_released": "2026-06-28",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "doi": "10.5281/zenodo.21039256",
     "repository": "https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy",
     "pages": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
     "license": "Creative Commons Attribution 4.0 International",
+    "license_spdx": "CC-BY-4.0",
     "author": "Sam Walker",
     "affiliation": "Collaborative Dynamics"
   },
   "directory_policy": {
-    "docs": "Navigation and usage guidance.",
-    "knowledge-packs/by-report": "Individual canonical source reports.",
-    "knowledge-packs/compiled-packs": "Grouped upload packs.",
-    "knowledge-packs/omnibus": "Whole-corpus bundle."
+    "docs": "Navigation, brand assets, and usage guidance.",
+    "knowledge-packs/by-report": "Individual canonical source reports (Reports A\u2013P).",
+    "knowledge-packs/compiled-packs": "Grouped upload packs (Vol. 1\u2013Vol. 5) compiled verbatim from by-report/.",
+    "knowledge-packs/omnibus": "Complete whole-corpus omnibus compiled verbatim from by-report/."
   },
   "counts": {
     "source_reports": 16,
+    "canon_artifacts": 16,
     "compiled_packs": 5,
     "omnibus_files": 1
   },
+  "canon_artifact_ids": [
+    "A-DEM",
+    "B-CAP",
+    "C-EPI",
+    "D-BUY",
+    "E-OBS",
+    "F-PRS",
+    "G-ICP",
+    "H-PSY",
+    "I-POL",
+    "J-PRG",
+    "K-MSG",
+    "L-SEQ",
+    "M-DAT",
+    "N-HND",
+    "O-FUN",
+    "P-DIA"
+  ],
   "source_authority_notes": [
-    "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Source reports in knowledge-packs/by-report/ are the canonical individual units.",
+    "All 16 operational Canon Artifact IDs (A-DEM through P-DIA) are defined in their owning reports and unified in Report P's Registry and Lens-Trigger Routing Matrix.",
+    "Compiled packs and omnibus files are deterministic verbatim convenience formats.",
+    "MANIFEST.md preserves the complete tracked repository file inventory and source-to-output mappings."
   ]
 }
