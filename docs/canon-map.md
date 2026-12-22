@@ -1,3 +1,8 @@
+---
+title: "Canon Map"
+description: "Five-volume report sequence (A–P) and unified Canon Artifact IDs (A-DEM through P-DIA) for Stunspot's Guide to Sales Prospecting Strategy."
+---
+
 # Canon Map — Stunspot's Guide to Sales Prospecting Strategy
 
 This canon maps B2B prospecting as a commercial reasoning system: market pressure becomes institutional demand only when evidence, priority, budget legitimacy, buyer-system capacity, risk mitigation, and execution discipline align.

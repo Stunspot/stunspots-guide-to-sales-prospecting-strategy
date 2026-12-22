@@ -37,7 +37,7 @@ The repository is human-readable, but it is primarily intended to be consumed by
 
 ## Complete Tracked Repository File Inventory (100% Coverage)
 
-Every tracked file in this repository (`git ls-files`) is listed below:
+Every tracked file in this repository (`git ls-files`) is listed in this inventory:
 
 - `.editorconfig`
 - `.gitattributes`
