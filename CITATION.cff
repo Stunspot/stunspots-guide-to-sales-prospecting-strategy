@@ -7,8 +7,8 @@ authors:
     given-names: "Sam"
     alias: "stunspot"
     affiliation: "Collaborative Dynamics"
-version: "1.0"
-date-released: "2026-06-28"
+version: "1.1"
+date-released: "2026-12-22"
 license: "CC-BY-4.0"
 doi: "10.5281/zenodo.21039256"
 identifiers:
@@ -16,7 +16,7 @@ identifiers:
     value: "10.5281/zenodo.21039256"
 url: "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/"
 repository-code: "https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy"
-abstract: "A model-facing knowledge canon for sales prospecting strategy, demand-signal architecture, buyer-system mapping, evidence discipline, outbound operations, CRM/RAG continuity, and GTM failure diagnosis."
+abstract: "A model-facing knowledge canon for sales prospecting strategy, demand-signal architecture, buyer-system mapping, evidence discipline, outbound operations, CRM/RAG continuity, and GTM failure diagnosis, unified across 16 source reports and 16 operational Canon Artifact IDs (A-DEM through P-DIA)."
 keywords:
   - "sales-prospecting"
   - "demand-signal-architecture"
