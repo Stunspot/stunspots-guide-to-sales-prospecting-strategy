@@ -1,8 +1,44 @@
+---
+type: Reference
+title: "I. Stakeholder Cartography, Consensus Formation, and Political Navigation"
+description: "Multi-threading, informal networks, mobilizers, blockers, Consensus Debt, and political feasibility."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - stakeholder
+  - cartography
+  - consensus
+  - formation
+  - i-pol
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-h-psy
+    resource: "/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md"
+    title: "H. Buyer Psychology, Decision Economics, and Behavioral Dynamics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-POL"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 3 (H–K): Buyer Navigation, Commercial Influence, and Risk Mitigation"
+---
 # I. Stakeholder Cartography, Consensus Formation, and Political Navigation
 
 ## **Executive Orientation — Why Enterprise Buying Is Coalition Formation Under Risk**
 
-Complex B2B procurement is not a linear exercise in personal persuasion. It is the systematic assembly of an internal coalition within an unseen, highly risk-averse political system. As established in PROSP-H, individual buyers operate under intense status preservation constraints and loss aversion, prioritizing the containment of their personal blame surface before optimizing corporate utility. When these individual psychological defenses aggregate, they transform into buyer-system politics. The commercial practitioner must transition from analyzing isolated stakeholder psychology to navigating systemic organizational behavior.
+Complex B2B procurement is not a linear exercise in personal persuasion. It is the systematic assembly of an internal coalition within an unseen, highly risk-averse political system. As established in [PROSP-H](./h-buyer-psychology-decision-economics-and-behavioral-dynamics.md), individual buyers operate under intense status preservation constraints and loss aversion, prioritizing the containment of their personal blame surface before optimizing corporate utility. When these individual psychological defenses aggregate, they transform into buyer-system politics. The commercial practitioner must transition from analyzing isolated stakeholder psychology to navigating systemic organizational behavior.
 Decisions of significant enterprise consequence do not advance because a single executive develops an affinity for a product. They advance when a critical mass of relevant power nodes either actively supports, conditionally tolerates, or deliberately declines to block the proposed initiative. Consensus in B2B environments does not mean collective enthusiasm. It is the precise political state in which a buyer-system has accumulated sufficient cross-functional alignment, career protection, objective evidence weight, and distributed risk to let the decision bypass status quo gravity.
 The movement of an initiative through the buyer-system is governed by a precise political chain:
 
@@ -782,13 +818,13 @@ The structural claims made throughout this report are grounded in a combination 
 
 The stakeholder cartography and consensus mechanics detailed in PROSP-I lay the structural foundation for adjacent reports in the canon:
 
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** Navigating the formal evaluation structures of procurement, legal, compliance, CISO audits, and financial governance. PROSP-I provides the informal alignment and coalition dynamics that must survive these formal gates.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** Transforming the portable internal narratives identified in PROSP-I into role-specific verbal, visual, and written messaging modules.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Constructing multi-threaded, multi-channel outbound sequences mapped directly to the trust and advice networks identified in PROSP-I.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Persisting stakeholder graph topologies, mobilizer validations, and Consensus Debt registers inside governed CRM and RAG data models.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** Transferring stakeholder cartography, informal influence paths, and open alignment gaps cleanly from SDR prospecting into AE discovery without losing coalition context.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** Establishing quantitative metrics to measure multi-threaded stakeholder coverage, stage velocity, forecast confidence, and pipeline health.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnosing and repairing Single-Threading Pathology, Fake Champion Dependence, and Consensus Debt Accumulation when late-stage vetoes stall active deals.
+* **[PROSP-J](./j-buyer-risk-mitigation-and-the-procurement-gauntlet.md) — Buyer Risk Mitigation & The Procurement Gauntlet:** Navigating the formal evaluation structures of procurement, legal, compliance, CISO audits, and financial governance. PROSP-I provides the informal alignment and coalition dynamics that must survive these formal gates.
+* **[PROSP-K](./k-message-engineering-narrative-design-and-attention-economics.md) — Message Engineering, Narrative Design, and Attention Economics:** Transforming the portable internal narratives identified in PROSP-I into role-specific verbal, visual, and written messaging modules.
+* **[PROSP-L](./l-prospecting-systems-channel-strategy-and-sequence-architecture.md) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Constructing multi-threaded, multi-channel outbound sequences mapped directly to the trust and advice networks identified in PROSP-I.
+* **[PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Persisting stakeholder graph topologies, mobilizer validations, and Consensus Debt registers inside governed CRM and RAG data models.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** Transferring stakeholder cartography, informal influence paths, and open alignment gaps cleanly from SDR prospecting into AE discovery without losing coalition context.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics:** Establishing quantitative metrics to measure multi-threaded stakeholder coverage, stage velocity, forecast confidence, and pipeline health.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnosing and repairing Single-Threading Pathology, Fake Champion Dependence, and Consensus Debt Accumulation when late-stage vetoes stall active deals.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 

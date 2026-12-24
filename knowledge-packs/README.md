@@ -1,16 +1,18 @@
 # Knowledge Packs — Stunspot's Guide to Sales Prospecting Strategy
 
+> **Version:** `v1.2` (`2026-12-24`) · **OKF v0.3 bundle root:** [`by-report/`](./by-report/index.md) (`16` reports: `14` `Reference`, `2` `Playbook`, plus [`index.md`](./by-report/index.md) and [`log.md`](./by-report/log.md)). Load **one** tier (`by-report/`, `compiled-packs/`, or `omnibus/`) per workspace.
+
 ## Recommended Default
 
 Use the compiled packs unless you have a specific reason not to.
 
 ## Pack Types
 
-| Pack | Files | Best Use |
-|---|---:|---|
-| Source reports (`A`–`P`) | 16 | Precise retrieval, selective upload, citation, editing. |
-| Compiled packs (`Vol. 1`–`Vol. 5`) | 5 | Recommended default: grouped coverage with lower file count. |
-| Complete Omnibus (`A`–`P`) | 1 | One-file import, local archive, or strong long-context/RAG systems. |
+| Pack | Files | Total Size | Best Use |
+|---|---:|---:|---|
+| Source reports (`A`–`P`, OKF v0.3) | 16 (+ `index.md`, `log.md`) | 1.41 MB | Precise retrieval, selective upload, citation, editing. |
+| Compiled packs (`Vol. 1`–`Vol. 5`) | 5 | 1.39 MB | Recommended default: grouped coverage with lower file count. |
+| Complete Omnibus (`A`–`P`) | 1 | 1.39 MB | One-file import, local archive, or strong long-context/RAG systems. |
 
 ## Source Reports
 
@@ -42,3 +44,8 @@ Use the compiled packs unless you have a specific reason not to.
 ## Omnibus
 
 - [Complete Omnibus (A–P)](./omnibus/knowledge-sales-prospecting-strategy-omnibus.md)
+
+## OKF v0.3 Bundle
+
+- [OKF v0.3 Bundle Index (`index.md`)](./by-report/index.md)
+- [OKF Bundle Update Log (`log.md`)](./by-report/log.md)

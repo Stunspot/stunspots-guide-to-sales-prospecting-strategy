@@ -1,9 +1,51 @@
+---
+type: Reference
+title: "D. Account Reality Models and Buyer-System Mapping"
+description: "Why accounts do not buy; buyer-systems do. Maps authority, influence, budget, risk, approval, and veto paths."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - account
+  - reality
+  - buyer-system
+  - mapping
+  - d-buy
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-dem
+    resource: "/a-market-systems-organizational-change-and-demand-formation.md"
+    title: "A. Market Systems, Organizational Change, and Demand Formation"
+  - id: canon-b-cap
+    resource: "/b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md"
+    title: "B. Macro-Financial Constraints & Zero-Rate Arbitrage Decay"
+  - id: canon-c-epi
+    resource: "/c-signal-evidence-and-commercial-epistemology.md"
+    title: "C. Signal, Evidence, and Commercial Epistemology"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-BUY"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 1 (A–D): Foundations of Commercial Reality and Signal"
+---
 # D. Account Reality Models and Buyer-System Mapping
 
 ## **Executive Orientation — Why Account Reality Determines Commercial Motion**
 
 The fundamental limitation of contemporary go-to-market systems is the misattribution of agency. Enterprise sales organizations routinely treat the corporate account as a singular, rational purchasing agent. This ontological error results in high deal mortality, extended sales cycles, and systemic forecasting errors. In reality, corporate accounts do not make buying decisions; buyer-systems do. While an account is merely a legal and firmographic profile, a buyer-system is a localized, political, role-based, and incentive-laden decision network that forms dynamically around a specific commercial problem, pressure domain, and proposed intervention.
-This foundational report establishes the Account Reality Model, completing the diagnostic stack developed in previous canon reports. Where PROSP-A established that institutional demand is an emergent organizational state requiring recognized pressure, validated priority, and political feasibility; where PROSP-B demonstrated that macro-financial constraints and capital regimes dictate what an organization is structurally allowed to want; and where PROSP-C provided the commercial epistemology to reconstruct hidden corporate states from noisy external evidence; PROSP-D maps the buying environment itself.
+This foundational report establishes the Account Reality Model, completing the diagnostic stack developed in previous canon reports. Where [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) established that institutional demand is an emergent organizational state requiring recognized pressure, validated priority, and political feasibility; where [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) demonstrated that macro-financial constraints and capital regimes dictate what an organization is structurally allowed to want; and where [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md) provided the commercial epistemology to reconstruct hidden corporate states from noisy external evidence; PROSP-D maps the buying environment itself.
 Even when external signals indicate severe institutional pressure, compatible capital postures, and validated commercial relevance, outbound initiatives fail when they map the target account incorrectly. An unmapped risk owner, a misunderstood budget route, an invisible political threat, or an unaddressed role-level threat can neutralize otherwise valid demand.
 This report develops the central claim: **Opportunity is not pressure plus budget alone. Opportunity is pressure plus budget moving through a buyer-system capable of action.** To navigate this, the practitioner must transition from firmographic profiling to rigorous, evidence-backed stakeholder cartography.
 
@@ -900,7 +942,7 @@ Buyer-system structures, budget pathways, and veto mechanics differ systematical
 
 ## **Mapping Evidence and Confidence**
 
-Practitioners must trace how specific, observable evidence objects support or restrict claims about an account's hidden buyer-system. Aligned with PROSP-C's epistemic model, the GTM system must map the diagnostic limits of each evidence source:
+Practitioners must trace how specific, observable evidence objects support or restrict claims about an account's hidden buyer-system. Aligned with [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)'s epistemic model, the GTM system must map the diagnostic limits of each evidence source:
 
 | Evidence Object | Supported Account-Map Claims | Explicit Confidence Limits | Unsupported Account-Map Claims |
 | :---- | :---- | :---- | :---- |
@@ -999,41 +1041,41 @@ CAPITAL POSTURE: Margin Defense; Centralized CFO Cost Controls
 
 This section defines the thirty-five canonical primitives introduced in this report, linking them to their downstream operational utility:
 
-1. **Account Reality Model:** A structured representation of the formal authority, informal influence, role incentives, decision pathways, veto gates, budget routes, risk ownership, and political constraints that determine whether institutional demand can become a purchase. *Operationalizes:* PROSP-A’s demand-state formation.
-2. **Buyer-System:** The localized network of roles, functions, authorities, incentives, risks, and decision pathways that forms around a commercial problem. *Operationalizes:* PROSP-A’s Active Demand.
-3. **Decision Ecosystem:** The broader organizational environment in which multiple buyer-systems can exist across departments, business units, geographies, and initiatives. *Operationalizes:* PROSP-A’s Latent Demand.
-4. **Formal Authority:** Visible decision power derived from title, reporting line, budget ownership, signing authority, committee membership, or governance role. *Operationalizes:* PROSP-B’s CFO Governance.
-5. **Informal Influence:** Practical decision power derived from trust, expertise, tenure, political capital, founder access, implementation control, or internal reputation. *Operationalizes:* PROSP-A’s Political Feasibility.
-6. **Power Node:** A person, committee, function, or role cluster capable of accelerating, redirecting, blocking, or legitimizing a decision. *Operationalizes:* PROSP-A’s Priority.
-7. **Influence Path:** The route through which informal or formal influence travels across the organization. *Operationalizes:* PROSP-C’s Inference Chain.
-8. **Decision Pathway:** The sequence by which a buying decision moves from problem recognition to resolution. *Operationalizes:* PROSP-A’s Urgency.
-9. **Approval Pathway:** The formal sequence of sign-offs required to authorize purchase, implementation, or contract execution. *Operationalizes:* PROSP-B’s Budget Governance.
-10. **Budget Pathway:** The route by which funding is requested, justified, approved, released, and controlled. *Operationalizes:* PROSP-B’s Funding Constraint.
-11. **Veto Pathway:** The set of roles, committees, policies, or risk owners capable of preventing the purchase. *Operationalizes:* PROSP-C’s Disconfirmation.
-12. **Problem Owner:** The role or function accountable for the operational pain or business tension. *Operationalizes:* PROSP-A’s Business Tension.
-13. **Budget Owner:** The role or function controlling legitimate funding. *Operationalizes:* PROSP-B’s Budget Legitimacy Threshold.
-14. **Risk Owner:** The role or function accountable for legal, security, financial, operational, reputational, or compliance exposure. *Operationalizes:* PROSP-B’s CFO Governance.
-15. **Implementation Owner:** The role or function accountable for deploying, integrating, administering, or maintaining the solution. *Operationalizes:* PROSP-A’s Change Capacity.
-16. **Economic Buyer:** The actor with authority to approve or sponsor economic commitment. *Operationalizes:* PROSP-B’s Capital Allocation Mandate.
-17. **Executive Sponsor:** The senior actor who attaches strategic legitimacy and political cover to the initiative. *Operationalizes:* PROSP-A’s Executive Mandate.
-18. **Mobilizer:** An internal actor capable of moving the organization toward change by building consensus, reframing the problem, and carrying the case across functions. *Operationalizes:* PROSP-A’s Change Capacity.
-19. **Champion:** An internal supporter who prefers the vendor or solution and may advocate for it, with influence varying by authority and credibility. *Operationalizes:* PROSP-C’s Evidence Weight.
-20. **Internal Seller:** The actor who must persuade other stakeholders inside the account after vendor interaction. *Operationalizes:* PROSP-A’s Political Feasibility.
-21. **Blocker:** An actor whose incentives, fears, authority, or preferences obstruct progress. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-22. **Veto Actor:** An actor or function with sufficient formal or practical power to stop the buying motion. *Operationalizes:* PROSP-C’s Disconfirmation.
-23. **Gatekeeper:** An actor or function controlling access, process, compliance, documentation, procurement, security review, or legal review. *Operationalizes:* PROSP-B’s Procurement and Contract Governance.
-24. **Technical Evaluator:** The actor or group assessing feasibility, compatibility, security, architecture, implementation, or operational fit. *Operationalizes:* PROSP-C’s Alternative Hypothesis.
-25. **Procurement Controller:** The function enforcing sourcing rules, pricing pressure, preferred-vendor policy, contract structure, and approval workflow. *Operationalizes:* PROSP-B’s CFO Governance.
-26. **Consensus Carrier:** The actor who translates the case for change across stakeholder groups and stabilizes internal alignment. *Operationalizes:* PROSP-A’s Change Capacity.
-27. **Role-Level Threat:** The perceived loss of status, authority, discretion, budget, identity, headcount, or control created by a proposed change. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-28. **Stakeholder Incentive:** The reward, risk, political interest, metric, or career outcome shaping a stakeholder’s behavior. *Operationalizes:* PROSP-A’s Priority.
-29. **Hidden Buying Center:** The real influence network surrounding a purchase, including actors not visible in formal discovery or CRM records. *Operationalizes:* PROSP-C’s Hidden Commercial State.
-30. **Decision Friction:** Any structural, political, procedural, technical, financial, or psychological force slowing buying motion. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-31. **Authority Gap:** The mismatch between a supportive contact’s enthusiasm and their actual ability to secure budget, consensus, or approval. *Operationalizes:* PROSP-B’s Budget Legitimacy.
-32. **Consensus Debt:** Accumulated unresolved stakeholder disagreement that eventually slows, stalls, or collapses the buying motion. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-33. **Political Cover:** The protection, legitimacy, and sponsorship needed for stakeholders to support change without excessive career risk. *Operationalizes:* PROSP-A’s Political Feasibility.
-34. **Internal Narrative:** The account’s own explanation of why the change matters, why now, why this path, and why the risks are acceptable. *Operationalizes:* PROSP-C’s Commercial Claim.
-35. **Account Map Confidence:** The confidence level assigned to the current model of the buyer-system based on evidence quality, source proximity, and validation. *Operationalizes:* PROSP-C’s Confidence Band.
+1. **Account Reality Model:** A structured representation of the formal authority, informal influence, role incentives, decision pathways, veto gates, budget routes, risk ownership, and political constraints that determine whether institutional demand can become a purchase. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s demand-state formation.
+2. **Buyer-System:** The localized network of roles, functions, authorities, incentives, risks, and decision pathways that forms around a commercial problem. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Active Demand.
+3. **Decision Ecosystem:** The broader organizational environment in which multiple buyer-systems can exist across departments, business units, geographies, and initiatives. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Latent Demand.
+4. **Formal Authority:** Visible decision power derived from title, reporting line, budget ownership, signing authority, committee membership, or governance role. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s CFO Governance.
+5. **Informal Influence:** Practical decision power derived from trust, expertise, tenure, political capital, founder access, implementation control, or internal reputation. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Political Feasibility.
+6. **Power Node:** A person, committee, function, or role cluster capable of accelerating, redirecting, blocking, or legitimizing a decision. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Priority.
+7. **Influence Path:** The route through which informal or formal influence travels across the organization. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Inference Chain.
+8. **Decision Pathway:** The sequence by which a buying decision moves from problem recognition to resolution. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Urgency.
+9. **Approval Pathway:** The formal sequence of sign-offs required to authorize purchase, implementation, or contract execution. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Budget Governance.
+10. **Budget Pathway:** The route by which funding is requested, justified, approved, released, and controlled. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Funding Constraint.
+11. **Veto Pathway:** The set of roles, committees, policies, or risk owners capable of preventing the purchase. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Disconfirmation.
+12. **Problem Owner:** The role or function accountable for the operational pain or business tension. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Business Tension.
+13. **Budget Owner:** The role or function controlling legitimate funding. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Budget Legitimacy Threshold.
+14. **Risk Owner:** The role or function accountable for legal, security, financial, operational, reputational, or compliance exposure. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s CFO Governance.
+15. **Implementation Owner:** The role or function accountable for deploying, integrating, administering, or maintaining the solution. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Change Capacity.
+16. **Economic Buyer:** The actor with authority to approve or sponsor economic commitment. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Capital Allocation Mandate.
+17. **Executive Sponsor:** The senior actor who attaches strategic legitimacy and political cover to the initiative. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Executive Mandate.
+18. **Mobilizer:** An internal actor capable of moving the organization toward change by building consensus, reframing the problem, and carrying the case across functions. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Change Capacity.
+19. **Champion:** An internal supporter who prefers the vendor or solution and may advocate for it, with influence varying by authority and credibility. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Evidence Weight.
+20. **Internal Seller:** The actor who must persuade other stakeholders inside the account after vendor interaction. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Political Feasibility.
+21. **Blocker:** An actor whose incentives, fears, authority, or preferences obstruct progress. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Status Quo Gravity.
+22. **Veto Actor:** An actor or function with sufficient formal or practical power to stop the buying motion. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Disconfirmation.
+23. **Gatekeeper:** An actor or function controlling access, process, compliance, documentation, procurement, security review, or legal review. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Procurement and Contract Governance.
+24. **Technical Evaluator:** The actor or group assessing feasibility, compatibility, security, architecture, implementation, or operational fit. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Alternative Hypothesis.
+25. **Procurement Controller:** The function enforcing sourcing rules, pricing pressure, preferred-vendor policy, contract structure, and approval workflow. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s CFO Governance.
+26. **Consensus Carrier:** The actor who translates the case for change across stakeholder groups and stabilizes internal alignment. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Change Capacity.
+27. **Role-Level Threat:** The perceived loss of status, authority, discretion, budget, identity, headcount, or control created by a proposed change. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Status Quo Gravity.
+28. **Stakeholder Incentive:** The reward, risk, political interest, metric, or career outcome shaping a stakeholder’s behavior. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Priority.
+29. **Hidden Buying Center:** The real influence network surrounding a purchase, including actors not visible in formal discovery or CRM records. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Hidden Commercial State.
+30. **Decision Friction:** Any structural, political, procedural, technical, financial, or psychological force slowing buying motion. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Status Quo Gravity.
+31. **Authority Gap:** The mismatch between a supportive contact’s enthusiasm and their actual ability to secure budget, consensus, or approval. *Operationalizes:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)’s Budget Legitimacy.
+32. **Consensus Debt:** Accumulated unresolved stakeholder disagreement that eventually slows, stalls, or collapses the buying motion. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Status Quo Gravity.
+33. **Political Cover:** The protection, legitimacy, and sponsorship needed for stakeholders to support change without excessive career risk. *Operationalizes:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)’s Political Feasibility.
+34. **Internal Narrative:** The account’s own explanation of why the change matters, why now, why this path, and why the risks are acceptable. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Commercial Claim.
+35. **Account Map Confidence:** The confidence level assigned to the current model of the buyer-system based on evidence quality, source proximity, and validation. *Operationalizes:* [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)’s Confidence Band.
 
 ## **Evidence and Confidence Map**
 
@@ -1078,15 +1120,15 @@ To operationalize PROSP-D inside CRM, RAG, and RevOps pipelines without losing i
 
 PROSP-D establishes the cartographical foundation for subsequent reports in the canon:
 
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems:** Connects buyer-system models to external public event monitoring, turning raw events into targeted account maps.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** Bridges the gap between raw signal detection and localized stakeholder pain points.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Details how to prioritize target accounts based on their estimated buyer-system readiness.
-* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics:** Explores how stakeholder incentive models influence individual buyer behavior.
-* **PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Explores tactics for resolving Consensus Debt and securing broad buy-in.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating final security, compliance, and legal gates.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** Delivers playbooks for writing tailored copy for specific stakeholder roles.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** Implements software structures to automate the transfer of account maps.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses and remediates broken opportunities, resolving stalled pathways.
+* **[PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) — Public Signals, Trigger Events, and Market Observation Systems:** Connects buyer-system models to external public event monitoring, turning raw events into targeted account maps.
+* **[PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) — Signal Interpretation, Pressure Detection, and Relevance Formation:** Bridges the gap between raw signal detection and localized stakeholder pain points.
+* **[PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) — ICP Architecture, Segmentation Logic, and Market Prioritization:** Details how to prioritize target accounts based on their estimated buyer-system readiness.
+* **[PROSP-H](./h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) — Buyer Psychology, Decision Economics, and Behavioral Dynamics:** Explores how stakeholder incentive models influence individual buyer behavior.
+* **[PROSP-I](./i-stakeholder-cartography-consensus-formation-and-political-navigation.md) — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Explores tactics for resolving Consensus Debt and securing broad buy-in.
+* **[PROSP-J](./j-buyer-risk-mitigation-and-the-procurement-gauntlet.md) — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating final security, compliance, and legal gates.
+* **[PROSP-K](./k-message-engineering-narrative-design-and-attention-economics.md) — Message Engineering, Narrative Design, and Attention Economics:** Delivers playbooks for writing tailored copy for specific stakeholder roles.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** Implements software structures to automate the transfer of account maps.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses and remediates broken opportunities, resolving stalled pathways.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 

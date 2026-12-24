@@ -2,21 +2,23 @@
   "canon": {
     "title": "Stunspot's Guide to Sales Prospecting Strategy",
     "slug": "sales-prospecting-strategy",
-    "version": "1.1",
-    "date_released": "2026-12-22",
+    "version": "1.2",
+    "date_released": "2026-12-24",
     "doi": "10.5281/zenodo.21039256",
     "repository": "https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy",
     "pages": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
     "license": "Creative Commons Attribution 4.0 International",
     "license_spdx": "CC-BY-4.0",
     "author": "Sam Walker",
-    "affiliation": "Collaborative Dynamics"
+    "affiliation": "Collaborative Dynamics",
+    "spdx_license": "CC-BY-4.0"
   },
   "directory_policy": {
     "docs": "Navigation, brand assets, and usage guidance.",
-    "knowledge-packs/by-report": "Individual canonical source reports (Reports A\u2013P).",
-    "knowledge-packs/compiled-packs": "Grouped upload packs (Vol. 1\u2013Vol. 5) compiled verbatim from by-report/.",
-    "knowledge-packs/omnibus": "Complete whole-corpus omnibus compiled verbatim from by-report/."
+    "knowledge-packs/by-report": "Canonical individual source reports and OKF v0.3 knowledge bundle root (index.md, log.md, reports).",
+    "knowledge-packs/compiled-packs": "Grouped upload packs (Vol. 1–Vol. 5) compiled verbatim from by-report/.",
+    "knowledge-packs/omnibus": "Complete whole-corpus omnibus compiled verbatim from by-report/.",
+    "scripts": "Deterministic pack compilation and parity/OKF verification tooling."
   },
   "counts": {
     "source_reports": 16,
@@ -47,5 +49,22 @@
     "All 16 operational Canon Artifact IDs (A-DEM through P-DIA) are defined in their owning reports and unified in Report P's Registry and Lens-Trigger Routing Matrix.",
     "Compiled packs and omnibus files are deterministic verbatim convenience formats.",
     "MANIFEST.md preserves the complete tracked repository file inventory and source-to-output mappings."
-  ]
+  ],
+  "okf": {
+    "spec_version": "0.3",
+    "bundle_root": "knowledge-packs/by-report",
+    "index_file": "knowledge-packs/by-report/index.md",
+    "log_file": "knowledge-packs/by-report/log.md",
+    "concept_count": 16,
+    "concept_types": [
+      "Reference",
+      "Playbook"
+    ],
+    "reference_count": 14,
+    "playbook_count": 2,
+    "excluded_derived_paths": [
+      "knowledge-packs/compiled-packs",
+      "knowledge-packs/omnibus"
+    ]
+  }
 }

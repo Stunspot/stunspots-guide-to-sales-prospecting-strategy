@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "M. Commercial Data Infrastructure, DataOps, and CRM Continuity"
+description: "Commercial memory: data hygiene, canonical CRM schemas, jurisdictional consent/suppression, and RAG continuity."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - commercial
+  - data
+  - infrastructure
+  - dataops
+  - m-dat
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-l-seq
+    resource: "/l-prospecting-systems-channel-strategy-and-sequence-architecture.md"
+    title: "L. Prospecting Systems, Channel Strategy, and Sequence Architecture"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-artifact-id: "M-DAT"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 4 (L–N): Pipeline Systems, Outbound Operations, and Epistemic Transfer"
+---
 # M. Commercial Data Infrastructure, DataOps, and CRM Continuity
 
 ## **1. Executive Orientation — Why Commercial Data Is the Revenue System’s Memory**
@@ -1542,9 +1578,9 @@ These operational rules ensure that no sequence is initiated without a verified,
 
 ## **23. Forward Bridges to Later Reports**
 
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. [PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
 
 ## **24. Field Doctrine — What a Competent GTM Operator Now Understands**
 

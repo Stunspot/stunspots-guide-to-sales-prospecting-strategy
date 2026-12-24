@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "G. ICP Architecture, Segmentation Logic, and Market Prioritization"
+description: "Dynamic ICP design, exclusionary fit gates, opportunity economics (ECV), exclusion discipline, and market prioritization."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - icp
+  - architecture
+  - segmentation
+  - logic
+  - g-icp
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-f-prs
+    resource: "/f-signal-interpretation-pressure-detection-and-relevance-formation.md"
+    title: "F. Signal Interpretation, Pressure Detection, and Relevance Formation"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-ICP"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 2 (E–G): Demand Signal Intelligence and Opportunity Discovery"
+---
 # G. ICP Architecture, Segmentation Logic, and Market Prioritization
 
 ## **1. Executive Orientation — Why Prioritization Determines Pipeline Quality**
@@ -178,9 +214,9 @@ Every parameter in the fit model must be mapped to verifiable data fields, such 
 
 Dynamic priority is determined by combining three distinct vectors: Pressure, Relevance, and Readiness.
 
-* **Pressure Score (S_P)**: Measures the intensity, specificity, proximity, and urgency of organizational strain. It uses inputs from PROSP-F’s Pressure Interpretation Records, evaluating whether the target's operating environment is actively degrading performance or compliance.
-* **Relevance Score (S_R)**: Evaluates the alignment between the target's diagnosed pressure and the vendor’s product capabilities. It uses PROSP-F’s Relevance Thesis Records to verify that the vendor can deliver a highly contextualized, credible intervention.
-* **Readiness Score (S_RD)**: Assesses whether the buyer-system has the authority, budget pathway, and consensus capacity to act. It uses PROSP-D decision-ecosystem mapping to verify that key stakeholders (problem, budget, and risk owners) are identifiable and capable of executing a change.
+* **Pressure Score (S_P)**: Measures the intensity, specificity, proximity, and urgency of organizational strain. It uses inputs from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)’s Pressure Interpretation Records, evaluating whether the target's operating environment is actively degrading performance or compliance.
+* **Relevance Score (S_R)**: Evaluates the alignment between the target's diagnosed pressure and the vendor’s product capabilities. It uses [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)’s Relevance Thesis Records to verify that the vendor can deliver a highly contextualized, credible intervention.
+* **Readiness Score (S_RD)**: Assesses whether the buyer-system has the authority, budget pathway, and consensus capacity to act. It uses [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md) decision-ecosystem mapping to verify that key stakeholders (problem, budget, and risk owners) are identifiable and capable of executing a change.
 
 Let S_DP represent the **Dynamic Priority Score**. It is calculated as follows:
 
@@ -195,7 +231,7 @@ The Confidence Adjustment factor (`C_A`, bounded to `[0, 1]`) scales down the pr
 C_A = min(1.0, C(H_p) * gamma_tri)
 ```
 
-Where `C(H_p)` is the interpretive confidence of the pressure hypothesis imported from PROSP-F (which already incorporates the `(1 - sigma_amb)` ambiguity penalty, avoiding double-penalization) and `gamma_tri` is the multi-source triangulation multiplier (e.g., `0.75` for single-source observation, `1.00` for dual-source corroboration, up to `1.15` for three or more independent corroborating families, capped at `C_A <= 1.0`).
+Where `C(H_p)` is the interpretive confidence of the pressure hypothesis imported from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) (which already incorporates the `(1 - sigma_amb)` ambiguity penalty, avoiding double-penalization) and `gamma_tri` is the multi-source triangulation multiplier (e.g., `0.75` for single-source observation, `1.00` for dual-source corroboration, up to `1.15` for three or more independent corroborating families, capped at `C_A <= 1.0`).
 If an account shows intense pressure but has a readiness score of zero (e.g., the budget pathway is blocked, or there is an unmanageable veto actor in the buying committee), the Dynamic Priority Score is heavily penalized, preventing the GTM system from initiating high-touch outbound plays prematurely.
 
 ## **8. Opportunity Economics**
@@ -576,42 +612,42 @@ Standard forecasting models rely on subjective sales stages and rep-reported opp
 
 The dynamic prioritization architecture introduces 36 operational primitives designed to align target selection with commercial execution:
 
-1. **ICP Architecture**: The layered optimization model assessing target accounts across structural, pressure, capital, readiness, timing, and economic dimensions. (Governs: *Account Reality Model* from PROSP-D).
-2. **Static Fit**: The structural compatibility of an account, calculated using slow-moving firmographic, technographic, and regulatory traits. (Governs: *Observation Surface* from PROSP-E).
-3. **Dynamic Priority**: The real-time action-worthiness of an account based on transient market signals, environmental pressures, and organizational events. (Governs: *Signal Interpretation* from PROSP-F).
+1. **ICP Architecture**: The layered optimization model assessing target accounts across structural, pressure, capital, readiness, timing, and economic dimensions. (Governs: *Account Reality Model* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+2. **Static Fit**: The structural compatibility of an account, calculated using slow-moving firmographic, technographic, and regulatory traits. (Governs: *Observation Surface* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+3. **Dynamic Priority**: The real-time action-worthiness of an account based on transient market signals, environmental pressures, and organizational events. (Governs: *Signal Interpretation* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
 4. **Pursuit Eligibility**: The binary gatekeeper assessing whether an account clears basic compliance, legal, and operational requirements. (Governs: *Eligibility Screen* in GTM workflow).
-5. **Segment Logic**: The strategic criteria and rules used to classify accounts into distinct operational cohorts based on shared buying behaviors. (Governs: *Market Observation System* from PROSP-E).
-6. **Segment Thesis**: The operational blueprint detailing why a segment is viable and exactly how the GTM system will target it. (Governs: *Relevance Thesis* from PROSP-F).
-7. **Market Segment**: A broad classification of target organizations based on macro-economic, vertical, or regulatory parameters. (Governs: *Environmental Pressure* from PROSP-A).
-8. **Account Segment**: A distinct cohort of target accounts that share common structural and technographic traits. (Governs: *Entity Resolution* from PROSP-E).
-9. **Priority Segment**: A dynamically calculated cohort of target accounts experiencing identical environmental pressures. (Governs: *Pressure Cluster* from PROSP-F).
-10. **Fit Score**: Let S_F represent the numerical compatibility rating of an account, reflecting its structural alignment with the ICP. (Governs: *Account Matching* from PROSP-E).
-11. **Pressure Score**: Let S_P represent the severity, specificity, and urgency of the operational strain experienced by an account. (Governs: *Pressure Intensity* from PROSP-F).
-12. **Relevance Score**: Let S_R represent the alignment between an account's diagnosed pressure and the vendor's product capabilities. (Governs: *Intervention Fit* from PROSP-F).
-13. **Readiness Score**: Let S_RD represent the structural capacity and pathway of the target's buying committee to act. (Governs: *Buyer-System* from PROSP-D).
-14. **Economic Score**: The expected commercial value rating of an opportunity, assessing expected contract yield against cost-to-serve. (Governs: *Budget Availability* from PROSP-A).
-15. **Confidence Adjustment**: Let C_A represent the mathematical scaling factor used to adjust priority scores based on signal quality and triangulation. (Governs: *Interpretive Confidence* from PROSP-F).
-16. **Opportunity Economics**: The financial evaluation framework assessing Expected Commercial Value against cost-to-win and cost-to-serve. (Governs: *Capital Posture* from PROSP-B).
-17. **Effort Allocation**: The resource allocation model determining the level of human and technical capital to deploy against an account. (Governs: *Signal Routing* from PROSP-E).
-18. **Strategic Exclusion**: The proactive practice of disqualifying accounts that appear viable but cannot produce profitable revenue. (Governs: *Disconfirmation* from PROSP-C).
-19. **Suppression Rule**: The automated CRM rules used to pause active marketing and sales outreach to an account. (Governs: *Evidence Preservation* from PROSP-C).
-20. **Watchlist Logic**: The automated tracking rules used to monitor high-value, highly compatible accounts that currently lack active triggers. (Governs: *Observation Queue* from PROSP-E).
-21. **Disqualification Logic**: The criteria and automated rules used to remove an account from active targeting lists permanently or temporarily. (Governs: *False Positive* detection from PROSP-C).
-22. **Pursuit Threshold**: The minimum fit and priority score required to authorize human sales outreach. (Governs: *Action Threshold* from PROSP-C).
-23. **Account Tier**: The operational classification dictating resource allocation, research depth, and outreach SLA. (Governs: *Decision Ecosystem* from PROSP-D).
-24. **Priority State**: The dynamic targeting status of an account (e.g., Strategic_Pursuit, Watchlist, Suppressed). (Governs: *Hidden Commercial State* from PROSP-C).
-25. **Priority Decay**: Let d(t) represent the mathematical decay model applied to dynamic priority scores as signals age. (Governs: *Evidence Freshness* from PROSP-E).
-26. **Implementation Burden**: Let C_IB represent the complexity and engineering overhead required to successfully onboard a customer. (Governs: *Implementation Owner* from PROSP-D).
-27. **Sales-Cycle Cost**: Let C_SC represent the fully loaded commercial cost required to secure a purchase decision. (Governs: *Decision Pathway* from PROSP-D).
-28. **Support Burden**: Let C_SB represent the post-sale engineering and support overhead required to service a customer. (Governs: *Role-Level Threat* from PROSP-D).
-29. **Expansion Potential**: Let P_E represent the probability and potential value of seat, usage, or cross-sell scaling within an account. (Governs: *Active Demand* from PROSP-A).
-30. **Retention Probability**: Let P_R represent the statistical likelihood that an account will renew its contract over the target horizon. (Governs: *Status Quo Gravity* from PROSP-A).
-31. **Strategic Account Value**: Let SAV represent the intangible strategic value of securing a specific logo. (Governs: *Commercial Relevance* from PROSP-A).
-32. **Territory Yield**: Let Y_T represent the expected commercial return from applying sales effort against a defined territory or segment. (Governs: *Market Force* from PROSP-A).
-33. **Segment Saturation**: Let S_sat represent the competitive density and outreach crowding within a target segment. (Governs: *Alternative Hypothesis* from PROSP-C).
+5. **Segment Logic**: The strategic criteria and rules used to classify accounts into distinct operational cohorts based on shared buying behaviors. (Governs: *Market Observation System* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+6. **Segment Thesis**: The operational blueprint detailing why a segment is viable and exactly how the GTM system will target it. (Governs: *Relevance Thesis* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
+7. **Market Segment**: A broad classification of target organizations based on macro-economic, vertical, or regulatory parameters. (Governs: *Environmental Pressure* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+8. **Account Segment**: A distinct cohort of target accounts that share common structural and technographic traits. (Governs: *Entity Resolution* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+9. **Priority Segment**: A dynamically calculated cohort of target accounts experiencing identical environmental pressures. (Governs: *Pressure Cluster* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
+10. **Fit Score**: Let S_F represent the numerical compatibility rating of an account, reflecting its structural alignment with the ICP. (Governs: *Account Matching* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+11. **Pressure Score**: Let S_P represent the severity, specificity, and urgency of the operational strain experienced by an account. (Governs: *Pressure Intensity* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
+12. **Relevance Score**: Let S_R represent the alignment between an account's diagnosed pressure and the vendor's product capabilities. (Governs: *Intervention Fit* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
+13. **Readiness Score**: Let S_RD represent the structural capacity and pathway of the target's buying committee to act. (Governs: *Buyer-System* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+14. **Economic Score**: The expected commercial value rating of an opportunity, assessing expected contract yield against cost-to-serve. (Governs: *Budget Availability* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+15. **Confidence Adjustment**: Let C_A represent the mathematical scaling factor used to adjust priority scores based on signal quality and triangulation. (Governs: *Interpretive Confidence* from [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)).
+16. **Opportunity Economics**: The financial evaluation framework assessing Expected Commercial Value against cost-to-win and cost-to-serve. (Governs: *Capital Posture* from [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)).
+17. **Effort Allocation**: The resource allocation model determining the level of human and technical capital to deploy against an account. (Governs: *Signal Routing* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+18. **Strategic Exclusion**: The proactive practice of disqualifying accounts that appear viable but cannot produce profitable revenue. (Governs: *Disconfirmation* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
+19. **Suppression Rule**: The automated CRM rules used to pause active marketing and sales outreach to an account. (Governs: *Evidence Preservation* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
+20. **Watchlist Logic**: The automated tracking rules used to monitor high-value, highly compatible accounts that currently lack active triggers. (Governs: *Observation Queue* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+21. **Disqualification Logic**: The criteria and automated rules used to remove an account from active targeting lists permanently or temporarily. (Governs: *False Positive* detection from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
+22. **Pursuit Threshold**: The minimum fit and priority score required to authorize human sales outreach. (Governs: *Action Threshold* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
+23. **Account Tier**: The operational classification dictating resource allocation, research depth, and outreach SLA. (Governs: *Decision Ecosystem* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+24. **Priority State**: The dynamic targeting status of an account (e.g., Strategic_Pursuit, Watchlist, Suppressed). (Governs: *Hidden Commercial State* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
+25. **Priority Decay**: Let d(t) represent the mathematical decay model applied to dynamic priority scores as signals age. (Governs: *Evidence Freshness* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+26. **Implementation Burden**: Let C_IB represent the complexity and engineering overhead required to successfully onboard a customer. (Governs: *Implementation Owner* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+27. **Sales-Cycle Cost**: Let C_SC represent the fully loaded commercial cost required to secure a purchase decision. (Governs: *Decision Pathway* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+28. **Support Burden**: Let C_SB represent the post-sale engineering and support overhead required to service a customer. (Governs: *Role-Level Threat* from [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md)).
+29. **Expansion Potential**: Let P_E represent the probability and potential value of seat, usage, or cross-sell scaling within an account. (Governs: *Active Demand* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+30. **Retention Probability**: Let P_R represent the statistical likelihood that an account will renew its contract over the target horizon. (Governs: *Status Quo Gravity* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+31. **Strategic Account Value**: Let SAV represent the intangible strategic value of securing a specific logo. (Governs: *Commercial Relevance* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+32. **Territory Yield**: Let Y_T represent the expected commercial return from applying sales effort against a defined territory or segment. (Governs: *Market Force* from [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md)).
+33. **Segment Saturation**: Let S_sat represent the competitive density and outreach crowding within a target segment. (Governs: *Alternative Hypothesis* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
 34. **Coverage Model**: The resource allocation strategy defining human and automated coverage across target accounts. (Governs: *SDR Sequencing* and *AE Assignment*).
-35. **Routing Rule**: The automated CRM rules used to assign an account to a specific sales, marketing, or partner pathway. (Governs: *Signal Routing* from PROSP-E).
-36. **Targeting Thesis**: The logical, evidence-backed argument justifying the allocation of sales and marketing capacity to an account. (Governs: *Commercial Claim* from PROSP-C).
+35. **Routing Rule**: The automated CRM rules used to assign an account to a specific sales, marketing, or partner pathway. (Governs: *Signal Routing* from [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md)).
+36. **Targeting Thesis**: The logical, evidence-backed argument justifying the allocation of sales and marketing capacity to an account. (Governs: *Commercial Claim* from [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md)).
 
 ## **18. Evidence and Confidence Map**
 
@@ -670,12 +706,12 @@ This spectrum of certainty, along with its operational implications, is detailed
 
 The dynamic prioritization architecture established in PROSP-G provides the targeting and allocation layer that downstream reports rely on for execution:
 
-* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics**: Translates the diagnosed pressure domains and dynamic priority states into a psychological blueprint, mapping how stakeholders within the buyer-system defend the status quo.
-* **PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation**: Leverages the readiness score and account maps to design multi-threaded navigation paths, guiding sales teams on how to manage veto actors and build internal consensus.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet**: Uses structural fit and opportunity economics data to prepare for procurement pathways, pre-empting security reviews and compliance friction before active selling begins.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics**: Converts the relevance thesis and dynamic trigger context into personalized email copy and sales playbooks.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture**: Converts the target tiers and routing rules into multi-channel campaigns, orchestrating physical, digital, and human touchpoints.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**: Uses Expected Commercial Value (ECV) and Territory Yield (Y_T) calculations to analyze conversion metrics, evaluate rep productivity, and optimize overall GTM efficiency.
+* **[PROSP-H](./h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) — Buyer Psychology, Decision Economics, and Behavioral Dynamics**: Translates the diagnosed pressure domains and dynamic priority states into a psychological blueprint, mapping how stakeholders within the buyer-system defend the status quo.
+* **[PROSP-I](./i-stakeholder-cartography-consensus-formation-and-political-navigation.md) — Stakeholder Cartography, Consensus Formation, and Political Navigation**: Leverages the readiness score and account maps to design multi-threaded navigation paths, guiding sales teams on how to manage veto actors and build internal consensus.
+* **[PROSP-J](./j-buyer-risk-mitigation-and-the-procurement-gauntlet.md) — Buyer Risk Mitigation & The Procurement Gauntlet**: Uses structural fit and opportunity economics data to prepare for procurement pathways, pre-empting security reviews and compliance friction before active selling begins.
+* **[PROSP-K](./k-message-engineering-narrative-design-and-attention-economics.md) — Message Engineering, Narrative Design, and Attention Economics**: Converts the relevance thesis and dynamic trigger context into personalized email copy and sales playbooks.
+* **[PROSP-L](./l-prospecting-systems-channel-strategy-and-sequence-architecture.md) — Prospecting Systems, Channel Strategy, and Sequence Architecture**: Converts the target tiers and routing rules into multi-channel campaigns, orchestrating physical, digital, and human touchpoints.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics**: Uses Expected Commercial Value (ECV) and Territory Yield (Y_T) calculations to analyze conversion metrics, evaluate rep productivity, and optimize overall GTM efficiency.
 
 ## **20. Field Doctrine — What a Competent Prospector Now Understands**
 

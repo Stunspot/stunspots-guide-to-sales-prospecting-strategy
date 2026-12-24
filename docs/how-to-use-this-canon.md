@@ -15,14 +15,14 @@ The canonical source reports live in [`knowledge-packs/by-report/`](https://gith
 
 | Situation | Format & Verified Size | Start With | Why |
 |---|---|---|---|
-| You want the model to understand the whole canon with manageable file count | 5 files · `1.35 MB` total (`220–335 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/compiled-packs) | Five grouped volumes preserve sequence while keeping upload count low. |
-| You need precise retrieval or report-specific citation | 16 files · `1.35 MB` total (`65–135 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/by-report) | Canonical A–P reports stay isolated, easier to target, cite, refresh, or replace. |
-| You need one file for archive, local search, or a strong long-context system | 1 file · `1.35 MB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/omnibus) | Full corpus in a single bundle. Convenient, though heavier on weaker retrieval tools. |
+| You want the model to understand the whole canon with manageable file count | 5 files · `1.39 MB` total (`232–344 KB` each) | [Open compiled packs](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/compiled-packs) | Five grouped volumes preserve sequence while keeping upload count low. |
+| You need precise retrieval or report-specific citation | 16 files · `1.39 MB` total (`69–149 KB` each) | [Open source reports](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/by-report) | Canonical A–P reports stay isolated, easier to target, cite, refresh, or replace. |
+| You need one file for archive, local search, or a strong long-context system | 1 file · `1.39 MB` | [Open omnibus](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/tree/main/knowledge-packs/omnibus) | Full corpus in a single bundle. Convenient, though heavier on weaker retrieval tools. |
 | You are a human trying to orient quickly | 1 page | [Open Canon Map](./canon-map.md) | Explains the report sequence, conceptual dependencies, and all 16 Canon Artifact IDs (`A-DEM`–`P-DIA`). |
 
 ## A Reliable Use Loop
 
-1. **Choose the smallest useful unit.** Start with the 1–5 compiled packs (`220–335 KB` each) or specific A–P source reports (`65–135 KB` each) covering your commercial question. Load **one** packaging tier only; avoid indexing both compiled packs and individual source reports together without deduplication.
+1. **Choose the smallest useful unit.** Start with the 1–5 compiled packs (`232–344 KB` each) or specific A–P source reports (`69–149 KB` each) covering your commercial question. Load **one** packaging tier only; avoid indexing both compiled packs and individual source reports together without deduplication.
 2. **Check platform limits and privacy boundaries.** Verify your platform's current file-size, file-count, retention, and data-handling policies before uploading. The Guide is public, but your customer PII, prospect contact lists, and proprietary CRM records are not—strip sensitive personal data before loading into unapproved cloud tools.
 3. **Upload and confirm complete ingestion.** Verify that the platform accepted the full file without silent truncation, size rejection, or partial indexing.
 4. **Frame the task with a starter instruction.** Instruct the model to preserve the canon's core ontology distinctions and follow Report P's selective Lens-Trigger Routing Matrix (`A-DEM` through `P-DIA`) rather than generating generic sales tips or bureaucratic templates.
@@ -31,7 +31,7 @@ The canonical source reports live in [`knowledge-packs/by-report/`](https://gith
 
 ## Troubleshooting and Recovery
 
-- **Upload rejected, timed out, or silently truncated:** Step down cleanly from **Omnibus** (`1.35 MB`, 1 file) → **Compiled Packs** (`220–335 KB` each, 5 files) → **Individual Source Reports** (`65–135 KB` each) for only the volume or stage you need.
+- **Upload rejected, timed out, or silently truncated:** Step down cleanly from **Omnibus** (`1.39 MB`, 1 file) → **Compiled Packs** (`232–344 KB` each, 5 files) → **Individual Source Reports** (`69–149 KB` each) for only the volume or stage you need.
 - **Model ignores the canon or gives generic sales-blog tips:** Narrow the loaded files to 1–2 volumes or specific reports and name the report or Canon IDs explicitly in your prompt (for example, `PROSP-C / C-EPI` for signal validation or `PROSP-P / P-DIA` for outbound failure diagnosis).
 - **Output turns into bureaucratic CRM paperwork:** Enforce Report P's Anti-Bureaucracy Rule and Decision-Delta Test—tell the model to activate only the 3–5 Tier 2 or Tier 3 lenses triggered by the live situation rather than populating all 16 artifacts at once.
 - **Conflict between a pack and a source report:** Files in `knowledge-packs/by-report/` are the canonical source authority; if a compiled pack or omnibus ever differs, trust the source report and [open a repository issue](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/issues/new/choose).
@@ -39,8 +39,8 @@ The canonical source reports live in [`knowledge-packs/by-report/`](https://gith
 ## Recommended AI/RAG Workflow
 
 1. **Upload the compiled packs first.** They are the default format for AI Projects, RAG collections, NotebookLM-style tools, and most long-context workspaces.
-2. **Switch to source reports when you need granular citation.** Use `knowledge-packs/by-report/` for report-level citation, targeted edits, or RAG pipelines that perform better with smaller retrieval units (`65–135 KB` each).
-3. **Use the omnibus selectively.** It is best for archival import, local search, full-corpus reading, or models with strong long-context handling across a `1.35 MB` document.
+2. **Switch to source reports when you need granular citation.** Use `knowledge-packs/by-report/` for report-level citation, targeted edits, or RAG pipelines that perform better with smaller retrieval units (`69–149 KB` each).
+3. **Use the omnibus selectively.** It is best for archival import, local search, full-corpus reading, or models with strong long-context handling across a `1.39 MB` document.
 4. **Tell the model the directory policy.** `docs/` is navigation and guidance. The corpus lives in `knowledge-packs/`.
 5. **Preserve uncertainty.** The canon repeatedly distinguishes events, signals, evidence objects, confidence bands, commercial claims, and action thresholds. Do not let the model flatten those distinctions into “this account is ready to buy.”
 6. **Ask for source-aware outputs.** Require the model to name which report or Canon ID (`A-DEM`–`P-DIA`) supports each major recommendation.
