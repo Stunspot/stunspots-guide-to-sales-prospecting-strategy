@@ -1,8 +1,8 @@
 # Manifest — Stunspot's Guide to Sales Prospecting Strategy
 
-Generated: 2026-12-22T00:00:00+00:00
-Version: 1.1
-Release date: 2026-12-22
+Generated: 2026-12-24T23:15:00Z
+Version: 1.2
+Release date: 2026-12-24
 License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 Repository: https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy
 Pages: https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/
@@ -127,3 +127,9 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 ## Complete Omnibus
 
 - **Complete Omnibus (A–P)** → `knowledge-packs/omnibus/knowledge-sales-prospecting-strategy-omnibus.md` (includes all 16 source reports A–P verbatim across Volumes 1–5)
+
+## OKF v0.3 Bundle Metadata & Build Tooling (`v1.2`)
+
+- `knowledge-packs/by-report/index.md` — OKF v0.3 bundle root metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and catalog (`5 KB`)
+- `knowledge-packs/by-report/log.md` — OKF chronological update log (`1 KB`, no frontmatter)
+- `scripts/build_and_verify.py` — deterministic pack compiler and parity/OKF verifier (`--build` / `--check`)

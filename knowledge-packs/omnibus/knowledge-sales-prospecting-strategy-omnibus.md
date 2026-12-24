@@ -1,10 +1,6 @@
 # Stunspot's Guide to Sales Prospecting Strategy — Complete Omnibus (A–P)
 
-> **Version:** v1.1 (2026-12-22) | **Author:** Sam Walker (stunspot), Collaborative Dynamics | **License:** CC BY 4.0 | **DOI:** `10.5281/zenodo.21039256`
->
-> Complete sixteen-report canon (*Reports A through P*, unified across 16 operational Canon Artifact IDs `A-DEM` through `P-DIA`) compiled verbatim from `knowledge-packs/by-report/`.
-
-**Contents**
+> **Version:** v1.2 (2026-12-24) | **Author:** Sam Walker (stunspot), Collaborative Dynamics | **License:** CC BY 4.0
 
 **Volume 1 (A–D) — Foundations of Commercial Reality and Signal**
 
@@ -514,28 +510,28 @@ To optimize for Retrieval-Augmented Generation (RAG) ingestion and semantic pars
 
 | Canonical Primitive | Formal Definition | RAG Metadata & Interoperability |
 | :---- | :---- | :---- |
-| **Market Force** | An external, objective environmental condition (macroeconomic, regulatory, competitive, technological, or demographic) that alters the operating parameters of an entire industry sector. | Namespace: Force_External Inherited by: PROSP-B, PROSP-E |
-| **Environmental Pressure** | The physical transmission of an objective Market Force across an individual organization’s boundary, changing its resource volatility or operational throughput. | Namespace: Pressure_Boundary Inherited by: PROSP-C, PROSP-F |
-| **Institutional Pressure** | Environmental pressure that has escalated to strategic significance, registering as a material threat to the organization's historic performance levels. | Namespace: Pressure_Strategic Inherited by: PROSP-D, PROSP-F |
-| **Business Tension** | A formalized, quantified gap between an organization’s current operational state and its required strategic state. | Namespace: Tension_Operational Inherited by: PROSP-D, PROSP-G |
-| **Pain** | Localized, subjective friction, workflow inefficiency, or psychological stress experienced by individual operators or departments. | Namespace: Friction_Subjective Inherited by: PROSP-F, PROSP-G |
-| **Inert Pain** | Localized operational pain that is tolerated indefinitely because it is cushioned by organizational slack and has not been translated into an executive metric. | Namespace: Friction_Inert Inherited by: PROSP-C, PROSP-F |
-| **Priority** | A recognized Business Tension that has successfully competed against alternative projects to secure formal executive attention and resource allocation. | Namespace: Priority_Active Inherited by: PROSP-D, PROSP-G |
-| **Urgency** | The calculated, compounding financial or strategic cost of delaying the resolution of a prioritized business tension. | Namespace: Metric_Temporal_Cost Inherited by: PROSP-C, PROSP-F |
-| **Executive Mandate** | Top-down administrative authority officially attached to resolving a Priority or executing a strategic change within the firm. | Namespace: Authority_TopDown Inherited by: PROSP-D, PROSP-E |
-| **Initiative Ownership** | Operational accountability and formal resource authority assigned to a specific role, committee, or business unit to execute a Prioritized transition. | Namespace: Accountability_Operational Inherited by: PROSP-D, PROSP-F |
-| **Budget Availability** | The general existence of capital or operating funds within an organization's broad financial reserves. | Namespace: Capital_Available Inherited by: PROSP-B, PROSP-C |
-| **Budget Legitimacy** | The formal, CFO-validated authorization to deploy specific capital for a prioritized initiative under an approved investment rationale. | Namespace: Capital_Validated Inherited by: PROSP-B, PROSP-G |
-| **Political Feasibility** | The capacity of an organization's internal buying center to align competing stakeholder interests and resolve role-level threats. | Namespace: Alignment_Political Inherited by: PROSP-D, PROSP-F |
-| **Change Capacity** | The available managerial, technical, and cognitive bandwidth of an organization to absorb transition-related operational disruption. | Namespace: Capacity_Transitional Inherited by: PROSP-D, PROSP-G |
-| **Status Quo Gravity** | The systemic, structural inertia of an organization, encompassing legacy operational habits, contract lock-ins, and individual risk-aversion. | Namespace: Inertia_Systemic Inherited by: PROSP-C, PROSP-D |
-| **Latent Demand** | An institutional state where deep environmental pressure and operational pain exist, but the firm has not yet formalized the tension or initialized search. | Namespace: Demand_Latent Inherited by: PROSP-C, PROSP-F |
-| **Active Demand** | An institutional state where pressure, priority, initiative ownership, budget legitimacy, and search behavior have successfully converged. | Namespace: Demand_Active Inherited by: PROSP-C, PROSP-E |
-| **Demand Creation** | The strategic process of engaging out-of-market accounts to make latent environmental pressure legible, urgent, and aligned with a specific Category Entry Point. | Namespace: GTM_Creation Inherited by: PROSP-F, PROSP-G |
-| **Demand Capture** | The tactical process of identifying, engaging, and converting in-market buying groups who are already executing search and comparison behaviors. | Namespace: GTM_Capture Inherited by: PROSP-E, PROSP-G |
-| **Trigger Event** | An objective, observable occurrence within an account's environment (funding, hiring, restructurings) that may indicate changing conditions. | Namespace: Event_Raw_Observable Inherited by: PROSP-E, PROSP-F |
-| **Signal-Bearing Event** | A highly validated, clustered sequence of observable occurrences that provides high-confidence proof of organizational pressure, priority, or buying motion. | Namespace: Event_Signal_Cluster Inherited by: PROSP-C, PROSP-E |
-| **Commercial Relevance** | The precise alignment between a vendor's distinct operational intervention and the target organization's active pressure points and budget constraints. | Namespace: Fit_Strategic Inherited by: PROSP-F, PROSP-G |
+| **Market Force** | An external, objective environmental condition (macroeconomic, regulatory, competitive, technological, or demographic) that alters the operating parameters of an entire industry sector. | Namespace: Force_External Inherited by: [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) |
+| **Environmental Pressure** | The physical transmission of an objective Market Force across an individual organization’s boundary, changing its resource volatility or operational throughput. | Namespace: Pressure_Boundary Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Institutional Pressure** | Environmental pressure that has escalated to strategic significance, registering as a material threat to the organization's historic performance levels. | Namespace: Pressure_Strategic Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Business Tension** | A formalized, quantified gap between an organization’s current operational state and its required strategic state. | Namespace: Tension_Operational Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Pain** | Localized, subjective friction, workflow inefficiency, or psychological stress experienced by individual operators or departments. | Namespace: Friction_Subjective Inherited by: [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Inert Pain** | Localized operational pain that is tolerated indefinitely because it is cushioned by organizational slack and has not been translated into an executive metric. | Namespace: Friction_Inert Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Priority** | A recognized Business Tension that has successfully competed against alternative projects to secure formal executive attention and resource allocation. | Namespace: Priority_Active Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Urgency** | The calculated, compounding financial or strategic cost of delaying the resolution of a prioritized business tension. | Namespace: Metric_Temporal_Cost Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Executive Mandate** | Top-down administrative authority officially attached to resolving a Priority or executing a strategic change within the firm. | Namespace: Authority_TopDown Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) |
+| **Initiative Ownership** | Operational accountability and formal resource authority assigned to a specific role, committee, or business unit to execute a Prioritized transition. | Namespace: Accountability_Operational Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Budget Availability** | The general existence of capital or operating funds within an organization's broad financial reserves. | Namespace: Capital_Available Inherited by: [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay), [PROSP-C](#c-signal-evidence-and-commercial-epistemology) |
+| **Budget Legitimacy** | The formal, CFO-validated authorization to deploy specific capital for a prioritized initiative under an approved investment rationale. | Namespace: Capital_Validated Inherited by: [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Political Feasibility** | The capacity of an organization's internal buying center to align competing stakeholder interests and resolve role-level threats. | Namespace: Alignment_Political Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Change Capacity** | The available managerial, technical, and cognitive bandwidth of an organization to absorb transition-related operational disruption. | Namespace: Capacity_Transitional Inherited by: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Status Quo Gravity** | The systemic, structural inertia of an organization, encompassing legacy operational habits, contract lock-ins, and individual risk-aversion. | Namespace: Inertia_Systemic Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) |
+| **Latent Demand** | An institutional state where deep environmental pressure and operational pain exist, but the firm has not yet formalized the tension or initialized search. | Namespace: Demand_Latent Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Active Demand** | An institutional state where pressure, priority, initiative ownership, budget legitimacy, and search behavior have successfully converged. | Namespace: Demand_Active Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) |
+| **Demand Creation** | The strategic process of engaging out-of-market accounts to make latent environmental pressure legible, urgent, and aligned with a specific Category Entry Point. | Namespace: GTM_Creation Inherited by: [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Demand Capture** | The tactical process of identifying, engaging, and converting in-market buying groups who are already executing search and comparison behaviors. | Namespace: GTM_Capture Inherited by: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
+| **Trigger Event** | An objective, observable occurrence within an account's environment (funding, hiring, restructurings) that may indicate changing conditions. | Namespace: Event_Raw_Observable Inherited by: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) |
+| **Signal-Bearing Event** | A highly validated, clustered sequence of observable occurrences that provides high-confidence proof of organizational pressure, priority, or buying motion. | Namespace: Event_Signal_Cluster Inherited by: [PROSP-C](#c-signal-evidence-and-commercial-epistemology), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) |
+| **Commercial Relevance** | The precise alignment between a vendor's distinct operational intervention and the target organization's active pressure points and budget constraints. | Namespace: Fit_Strategic Inherited by: [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) |
 
 ## **13. Evidence and Confidence Map**
 
@@ -582,12 +578,12 @@ To make PROSP-A's demand-formation ontology directly executable inside CRM, RAG,
 
 This foundation report provides the conceptual and ontological substrate for the subsequent manuals within the **Prospecting Strategy & Demand-Signal Architecture Canon**:
 
-* **PROSP-B — Macro-Financial Constraints & Zero-Rate Arbitrage Decay**: This manual will analyze how the structural transition away from zero-rate environments (ZIRP) alters corporate balance sheets, compresses SaaS amortization expectations, and redefines how CFOs govern discretionary software expenditures.
-* **PROSP-C — Signal, Evidence, and Commercial Epistemology**: This manual will formalize the computational logic required to ingest, clean, and interpret unstructured data streams, moving from raw events to captured, clustered, and verified signal-bearing events.
-* **PROSP-D — Account Reality Models and Buyer-System Mapping**: This manual will operationalize the structural mapping of complex buying centers, providing playbooks to navigate role-identity threat, identify functional influencers, and establish multi-threaded strategic consensus.
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems**: This manual will construct the technical architectures required to monitor, scrape, and filter public data repositories (regulatory filings, hiring platforms, API updates) for observable institutional changes.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation**: This manual will detail the copywriting and message-engineering protocols required to translate detected operational pressures into high-conversion outreach copy aligned with specific Category Entry Points.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization**: This manual will detail the mathematical optimization models required to weight, score, and prioritize accounts based on dynamic, pressure-bearing attributes.
+* **[PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) — Macro-Financial Constraints & Zero-Rate Arbitrage Decay**: This manual will analyze how the structural transition away from zero-rate environments (ZIRP) alters corporate balance sheets, compresses SaaS amortization expectations, and redefines how CFOs govern discretionary software expenditures.
+* **[PROSP-C](#c-signal-evidence-and-commercial-epistemology) — Signal, Evidence, and Commercial Epistemology**: This manual will formalize the computational logic required to ingest, clean, and interpret unstructured data streams, moving from raw events to captured, clustered, and verified signal-bearing events.
+* **[PROSP-D](#d-account-reality-models-and-buyer-system-mapping) — Account Reality Models and Buyer-System Mapping**: This manual will operationalize the structural mapping of complex buying centers, providing playbooks to navigate role-identity threat, identify functional influencers, and establish multi-threaded strategic consensus.
+* **[PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) — Public Signals, Trigger Events, and Market Observation Systems**: This manual will construct the technical architectures required to monitor, scrape, and filter public data repositories (regulatory filings, hiring platforms, API updates) for observable institutional changes.
+* **[PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) — Signal Interpretation, Pressure Detection, and Relevance Formation**: This manual will detail the copywriting and message-engineering protocols required to translate detected operational pressures into high-conversion outreach copy aligned with specific Category Entry Points.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization**: This manual will detail the mathematical optimization models required to weight, score, and prioritize accounts based on dynamic, pressure-bearing attributes.
 
 ## **15. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -625,8 +621,8 @@ This foundation report provides the conceptual and ontological substrate for the
 
 ## **Executive Orientation — Why Capital Regime Determines Demand**
 
-Outbound prospecting and go-to-market strategies consistently fail when they treat corporate entities as transactional contact databases or evaluate target buyers as isolated psychological units. To build a predictable pipeline, commercial organizations must model the firm as an adaptive open system designed to preserve internal equilibrium and resist the friction of operational change. In the foundational ontology established in PROSP-A, demand is not a localized, spontaneous desire for a product; it is an institutional state that only forms when systemic external or internal pressure is recognized, owned, prioritized, allocated legitimate capital, and deemed politically survivable by the dominant corporate coalition.
-While PROSP-A outlined how environmental and institutional pressures are sensed and translated into business tension through localized filters, PROSP-B introduces the financial layer that governs the viability of these processes. Corporate buying behavior does not occur in a vacuum; it is strictly governed by the prevailing capital regime—defined as the availability, cost, timing, governance, and strategic expectations attached to money. Capital conditions function as a primary element of an organization's operating reality. The availability of capital determines the structural boundaries of what an organization is permitted to want, what projects secure funding, and which apparent opportunities are left to wither under capital discipline.
+Outbound prospecting and go-to-market strategies consistently fail when they treat corporate entities as transactional contact databases or evaluate target buyers as isolated psychological units. To build a predictable pipeline, commercial organizations must model the firm as an adaptive open system designed to preserve internal equilibrium and resist the friction of operational change. In the foundational ontology established in [PROSP-A](#a-market-systems-organizational-change-and-demand-formation), demand is not a localized, spontaneous desire for a product; it is an institutional state that only forms when systemic external or internal pressure is recognized, owned, prioritized, allocated legitimate capital, and deemed politically survivable by the dominant corporate coalition.
+While [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) outlined how environmental and institutional pressures are sensed and translated into business tension through localized filters, PROSP-B introduces the financial layer that governs the viability of these processes. Corporate buying behavior does not occur in a vacuum; it is strictly governed by the prevailing capital regime—defined as the availability, cost, timing, governance, and strategic expectations attached to money. Capital conditions function as a primary element of an organization's operating reality. The availability of capital determines the structural boundaries of what an organization is permitted to want, what projects secure funding, and which apparent opportunities are left to wither under capital discipline.
 When capital is abundant and cheap, organizations expand their operational boundaries, tolerate extensive software sprawl, decentralize spending authority, and underwrite highly speculative growth narratives. Conversely, when capital is expensive and disciplined, organizations compress their operating horizons, centralize purchasing power under the Chief Financial Officer (CFO), mandate vendor consolidation, and enforce strict margin defense. In a capital-constrained or distressed environment, even severe operational pain remains inert unless it can be translated into a direct solution for cash preservation, debt service, mandated compliance, or immediate cost extraction. Therefore, the central doctrine of this text is absolute: the capital regime determines what an organization is allowed to want. For the commercial strategist, understanding how macro-financial conditions become account-level commercial constraints is the difference between identifying authentic active demand and pursuing commercial mirages.
 
 ## **The Capital-Regime Model**
@@ -774,7 +770,7 @@ requires mathematically defensible cost extraction, risk mitigation, or
 margin protection.
 ```
 
-This transition alters the core mechanics of the PROSP-A demand formation model. Under capital abundance, the micro-political friction of buying is buffered by organizational slack and excess capital; a minor business tension can easily secure funding if aligned with a growth or innovation narrative. Under capital-efficiency logic, the status quo gravity hardens, and the budget legitimacy threshold is raised to a punitive standard. To secure approval, a business tension must be translated into direct, mathematically defensible solutions for cost extraction, risk mitigation, or immediate margin protection. Speculative category adoption and optionality are rejected; spend is authorized only when the cost of maintaining the status quo structurally threatens the firm's margin, liquidity, or compliance posture.
+This transition alters the core mechanics of the [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) demand formation model. Under capital abundance, the micro-political friction of buying is buffered by organizational slack and excess capital; a minor business tension can easily secure funding if aligned with a growth or innovation narrative. Under capital-efficiency logic, the status quo gravity hardens, and the budget legitimacy threshold is raised to a punitive standard. To secure approval, a business tension must be translated into direct, mathematically defensible solutions for cost extraction, risk mitigation, or immediate margin protection. Speculative category adoption and optionality are rejected; spend is authorized only when the cost of maintaining the status quo structurally threatens the firm's margin, liquidity, or compliance posture.
 
 ## **Macro-Financial Pressure Transmission Mechanisms**
 
@@ -1155,41 +1151,41 @@ TRADITIONAL QUALIFICATION VS. FINANCIAL CAPITAL POSTURE QUALIFICATION
 To maintain ontological integrity and support semantic parsing within go-to-market memory systems, this report defines several canonical financial primitives.
 
 * **Capital Regime:** The prevailing macroeconomic environment shaping organizational access to money, cost of capital, investor expectations, and spending discipline.
-  * *Modifies:* PROSP-A Market Force.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Market Force.
 * **Capital Posture:** An account-level financial operating state describing how the organization currently treats spend, risk, liquidity, investment, and efficiency.
-  * *Modifies:* PROSP-A Institutional Pressure.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Institutional Pressure.
 * **Zero-Rate Arbitrage:** The organizational and commercial behaviors made viable by abundant low-cost capital, including growth-at-all-costs metrics, decentralized vendor sprawl, and structural organizational slack.
-  * *Modifies:* PROSP-A Status Quo Gravity.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Status Quo Gravity.
 * **Arbitrage Decay:** The breakdown of those behaviors as capital costs rise, funding becomes selective, valuations compress, and investors demand cash-flow discipline.
-  * *Modifies:* PROSP-A Environmental Pressure.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Environmental Pressure.
 * **Funding Constraint:** A limitation on new capital, refinancing, credit access, runway, or investment appetite.
-  * *Modifies:* PROSP-A Business Tension.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Business Tension.
 * **Capital Allocation Mandate:** Executive or board-level instruction governing which categories of spend are legitimate.
-  * *Modifies:* PROSP-A Executive Mandate.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Executive Mandate.
 * **CFO Governance:** The degree to which finance centralizes, scrutinizes, delays, approves, or vetoes expenditure.
-  * *Modifies:* PROSP-A Political Feasibility.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Political Feasibility.
 * **Budget Legitimacy Threshold:** The evidentiary and strategic standard a project must satisfy before funding becomes politically and financially acceptable.
-  * *Modifies:* PROSP-A Budget Legitimacy.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Budget Legitimacy.
 * **Payback Compression:** The shortening of acceptable ROI timelines under capital discipline.
-  * *Modifies:* PROSP-A Commercial Relevance.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Commercial Relevance.
 * **Hurdle Rate:** The minimum return or strategic justification required for a project to compete successfully for capital.
-  * *Modifies:* PROSP-A Priority.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Priority.
 * **Runway Pressure:** The urgency created by limited cash duration, especially in venture-backed or cash-consuming firms.
-  * *Modifies:* PROSP-A Business Tension.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Business Tension.
 * **Debt-Service Pressure:** The operating constraint created by interest payments, covenant obligations, refinancing risk, or leveraged ownership structures.
-  * *Modifies:* PROSP-A Institutional Pressure.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Institutional Pressure.
 * **Margin Defense:** The strategic priority of protecting or expanding profitability through cost control, automation, pricing discipline, or vendor consolidation.
-  * *Modifies:* PROSP-A Priority.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Priority.
 * **Vendor Consolidation Mandate:** The drive to reduce software, supplier, platform, or service fragmentation to lower cost and governance complexity.
-  * *Modifies:* PROSP-A Priority.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Priority.
 * **Discretionary Spend Suppression:** The organizational reduction of purchases that lack survival, compliance, revenue, margin, or strategic-risk justification.
-  * *Modifies:* PROSP-A Status Quo Gravity.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Status Quo Gravity.
 * **Compliance-Mandated Spend:** Expenditure authorized because regulatory, legal, security, audit, or contractual pressure creates non-discretionary necessity.
-  * *Modifies:* PROSP-A Budget Legitimacy.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Budget Legitimacy.
 * **Transformation Budget:** Capital reserved for strategic modernization, automation, migration, consolidation, or operating-model change.
-  * *Modifies:* PROSP-A Budget Availability.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Budget Availability.
 * **Survival Budget:** Capital allocated only to activities required to preserve solvency, license to operate, customer retention, covenant compliance, or business continuity.
-  * *Modifies:* PROSP-A Budget Availability.
+  * *Modifies:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) Budget Availability.
 
 ## **Evidence and Confidence Map**
 
@@ -1233,13 +1229,13 @@ Every account evaluated under PROSP-B must carry a machine-readable **`B-CAP`** 
 
 The financial and ontological foundations established in PROSP-B prepare the commercial strategist for the operational execution detailed in the subsequent modules of this canon.
 
-* **PROSP-C — Signal, Evidence, and Commercial Epistemology:** This report will leverage the financial diagnostics of PROSP-B to construct a formal theory of evidence, defining how a prospector separates high-signal financial indicators from noisy market folklore.
-* **PROSP-D — Account Reality Models and Buyer-System Mapping:** PROSP-D will translate the Capital Posture Topologies defined here into structural "buyer-system maps," tracing how different financial pressures dictate the alignment and veto power of specific roles within the buying center.
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems:** This report will provide the technical blueprints for constructing automated observation engines that track the public corporate signals (filings, ratings, transcripts) discussed in PROSP-B.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** PROSP-F will establish the linguistic and messaging templates required to translate detected financial pressures (such as debt-service tension or margin compression) into highly targeted, hyper-relevant outbound copy.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** This module will integrate the financial primitives (WACC, Hurdle Rates, Capital Posture) into programmatic database queries to structure enterprise-grade go-to-market segmentation.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-O will model the economic impact of capital-regime shifts on conversion rates, contract values, and pipeline velocity across the enterprise GTM funnel.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This closing report will diagnose the failure modes that occur when sales organizations ignore macro-financial realities, providing intervention strategies for pipelines stalled by CFO governance vetoes.
+* **[PROSP-C](#c-signal-evidence-and-commercial-epistemology) — Signal, Evidence, and Commercial Epistemology:** This report will leverage the financial diagnostics of PROSP-B to construct a formal theory of evidence, defining how a prospector separates high-signal financial indicators from noisy market folklore.
+* **[PROSP-D](#d-account-reality-models-and-buyer-system-mapping) — Account Reality Models and Buyer-System Mapping:** [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) will translate the Capital Posture Topologies defined here into structural "buyer-system maps," tracing how different financial pressures dictate the alignment and veto power of specific roles within the buying center.
+* **[PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) — Public Signals, Trigger Events, and Market Observation Systems:** This report will provide the technical blueprints for constructing automated observation engines that track the public corporate signals (filings, ratings, transcripts) discussed in PROSP-B.
+* **[PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) — Signal Interpretation, Pressure Detection, and Relevance Formation:** [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) will establish the linguistic and messaging templates required to translate detected financial pressures (such as debt-service tension or margin compression) into highly targeted, hyper-relevant outbound copy.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization:** This module will integrate the financial primitives (WACC, Hurdle Rates, Capital Posture) into programmatic database queries to structure enterprise-grade go-to-market segmentation.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) will model the economic impact of capital-regime shifts on conversion rates, contract values, and pipeline velocity across the enterprise GTM funnel.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This closing report will diagnose the failure modes that occur when sales organizations ignore macro-financial realities, providing intervention strategies for pipelines stalled by CFO governance vetoes.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -1279,8 +1275,8 @@ The structural divergence between high-performing and failing go-to-market archi
 In this landscape of hidden-state reasoning, the central challenge is distinguishing genuine commercial opportunity from noise when observing only fragments of an organization's internal reality. The solution lies in a rigorous commercial epistemology that treats prospecting not as a sequence of opportunistic actions, but as a discipline of forming justified commercial beliefs under uncertainty.
 This report establishes the epistemic operating system of prospecting. It inherits and extends the foundational primitives of the commercial canon:
 
-* **PROSP-A (Market Systems, Organizational Change, and Demand Formation)**, which establishes that demand is an institutional state formed only when environmental and institutional pressures are recognized, prioritized, funded, politically protected, and mapped to a plausible path of execution.
-* **PROSP-B (Macro-Financial Constraints & Zero-Rate Arbitrage Decay)**, which establishes that the capital regime dictates what an organization is permitted to want. Priorities must survive CFO-led financial governance, heightened hurdle rates, and compressed payback requirements.
+* **[PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Market Systems, Organizational Change, and Demand Formation)**, which establishes that demand is an institutional state formed only when environmental and institutional pressures are recognized, prioritized, funded, politically protected, and mapped to a plausible path of execution.
+* **[PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Macro-Financial Constraints & Zero-Rate Arbitrage Decay)**, which establishes that the capital regime dictates what an organization is permitted to want. Priorities must survive CFO-led financial governance, heightened hurdle rates, and compressed payback requirements.
 
 Under the current macro regime, characterized by margin defense, spend suppression, and widespread vendor consolidation mandates, arbitrary software purchases are blocked. The average enterprise now manages 305 applications, but 61% of organizations have been forced to cut active projects due to unplanned software cost increases, leading 68% of tech leaders to plan vendor consolidation efforts.
 The commercial reality of an account is a hidden state. Internal priorities, political alignments, budget legitimacy thresholds, and change capacities cannot be directly observed from the outside. Instead, GTM systems must reconstruct these internal states from external traces: regulatory filings, public procurement databases, job postings, technographic changes, first-party web behavior, and third-party intent data.
@@ -2103,37 +2099,37 @@ By structuring CRM data in this manner, the GTM platform ensures that internal g
 
 To ensure structural durability and logical consistency across all foundational reports, the following epistemic primitives are formally defined:
 
-* **Commercial Epistemology:** The systematic discipline of forming justified commercial beliefs regarding an account's hidden states using incomplete, noisy, and time-sensitive external evidence. *Inherited By:* All subsequent reports. *Governs:* PROSP-A (Latent Demand, Active Demand).
-* **Observable Event:** A discrete, uninterpreted fact or occurrence visible from public, private, behavioral, or financial data streams. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Trigger Event).
-* **Evidence Object:** An observable event that has been structurally captured, timestamped, validated, and cataloged with source attribution. *Inherited By:* PROSP-M. *Governs:* PROSP-A (Signal-Bearing Event).
-* **Signal Candidate:** An evidence object that exhibits potential structural alignment with a hidden commercial state but has not been analyzed against context or base rates. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Commercial Relevance).
-* **Signal-Bearing Evidence:** Enriched evidence that actively changes the probability distribution of a commercially relevant hidden state. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Pain, Business Tension).
-* **Hidden Commercial State:** A commercially relevant condition inside an account—such as priority formation, executive alignment, or budget legitimacy—that cannot be directly observed but can be inferred probabilistically. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Priority, Initiative Ownership).
-* **Inference Chain:** The explicit, documented reasoning path connecting a raw observation to an inferred hidden state and a commercial claim. *Inherited By:* PROSP-N. *Governs:* PROSP-A (Status Quo Gravity).
-* **Commercial Claim:** A structured assertion regarding an account's active pressure, priority, budget, or buying motion. *Inherited By:* PROSP-N. *Governs:* PROSP-A (Active Demand).
-* **Claim Strength:** The logically warranted force of a commercial claim given the quality, proximity, and independence of its supporting evidence. *Inherited By:* PROSP-O. *Governs:* PROSP-A (Political Feasibility).
-* **Confidence Band:** The qualitative calibration tier (Low, Moderate, High, Very High) assigned to a commercial claim. *Inherited By:* PROSP-O. *Governs:* PROSP-B (Hurdle Rate).
-* **Evidence Weight:** The relative strength assigned to an evidence object based on source reliability, proximity, and recency. *Inherited By:* PROSP-M. *Governs:* PROSP-B (CFO Governance).
-* **Source Reliability:** The historical accuracy, authority, and verifiability of a specific reporting channel. *Inherited By:* PROSP-E. *Governs:* PROSP-B (CFO Governance).
-* **Source Proximity:** The direct distance of the reporting channel to the core buying system or decision-making unit. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Executive Mandate).
-* **Evidence Independence:** The degree to which separate evidence objects arise from entirely separate operational activities or causal pathways. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Change Capacity).
-* **Triangulation:** The programmatic process of increasing confidence in a hidden state by combining independent, multi-source evidence objects. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Active Demand).
-* **Corroboration:** Additional, supporting evidence that aligns with a primary hypothesis through compatible mechanisms. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Recognized Tension).
-* **Disconfirmation:** The systematic search for evidence that actively weakens, conflicts with, or falsifies a primary commercial hypothesis. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Status Quo Gravity).
-* **Alternative Hypothesis:** A competing, non-buying explanation that can logically account for the exact same observed events. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Inert Pain).
-* **Base Rate:** The normal, historical frequency of an event or behavior within a designated sector, role, or account profile. *Inherited By:* PROSP-G. *Governs:* PROSP-B (Capital Regime).
-* **False Positive:** Treating an event as a buying signal when the inferred commercial state is entirely absent. *Inherited By:* PROSP-P. *Governs:* PROSP-B (Discretionary Spend Suppression).
-* **False Negative:** Failing to detect or underprioritizing a genuine commercial priority or buying motion. *Inherited By:* PROSP-P. *Governs:* PROSP-A (Active Demand).
-* **Causal Mechanism:** The logical, operational process connecting an observed event to an internal organizational state. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Environmental Pressure).
-* **Correlation Trap:** The error of treating simple association or temporal proximity as causal evidence of a buying state. *Inherited By:* PROSP-P. *Governs:* PROSP-B (Zero-Rate Arbitrage).
-* **Proxy Signal:** An indirect, observable metric that stands in for a harder-to-observe hidden commercial state. *Inherited By:* PROSP-E. *Governs:* PROSP-B (Capital Posture).
-* **Leading Indicator:** Evidence that tends to appear before a commercial state or buying priority becomes fully formed. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Priority Formation).
-* **Lagging Indicator:** Evidence that appears after an internal decision or buying motion has already been initiated or executed. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Active Buying Motion).
-* **Stale Signal:** Enriched evidence whose predictive value has degraded below the action threshold due to time passage. *Inherited By:* PROSP-M. *Governs:* PROSP-B (Arbitrage Decay).
-* **Signal Cluster:** A structured set of independent evidence objects whose combined convergence supports a stronger inference than any single event. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Demand Creation).
-* **Action Threshold:** The minimum confidence rating required to justify the economic cost of a specific GTM outreach action. *Inherited By:* PROSP-O. *Governs:* PROSP-B (Payback Compression).
-* **Epistemic Hygiene:** Disciplined GTM practices that actively preserve uncertainty, separate raw observations from inferences, and prevent unsupported claims. *Inherited By:* PROSP-N. *Governs:* PROSP-M (CRM Continuity).
-* **Evidence Preservation:** The practice of recording and retaining structured evidence objects, source metadata, and confidence parameters in the system of record. *Inherited By:* PROSP-M. *Governs:* PROSP-M (CRM Note Structure).
+* **Commercial Epistemology:** The systematic discipline of forming justified commercial beliefs regarding an account's hidden states using incomplete, noisy, and time-sensitive external evidence. *Inherited By:* All subsequent reports. *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Latent Demand, Active Demand).
+* **Observable Event:** A discrete, uninterpreted fact or occurrence visible from public, private, behavioral, or financial data streams. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Trigger Event).
+* **Evidence Object:** An observable event that has been structurally captured, timestamped, validated, and cataloged with source attribution. *Inherited By:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Signal-Bearing Event).
+* **Signal Candidate:** An evidence object that exhibits potential structural alignment with a hidden commercial state but has not been analyzed against context or base rates. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Commercial Relevance).
+* **Signal-Bearing Evidence:** Enriched evidence that actively changes the probability distribution of a commercially relevant hidden state. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Pain, Business Tension).
+* **Hidden Commercial State:** A commercially relevant condition inside an account—such as priority formation, executive alignment, or budget legitimacy—that cannot be directly observed but can be inferred probabilistically. *Inherited By:* [PROSP-D](#d-account-reality-models-and-buyer-system-mapping). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Priority, Initiative Ownership).
+* **Inference Chain:** The explicit, documented reasoning path connecting a raw observation to an inferred hidden state and a commercial claim. *Inherited By:* [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Status Quo Gravity).
+* **Commercial Claim:** A structured assertion regarding an account's active pressure, priority, budget, or buying motion. *Inherited By:* [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Active Demand).
+* **Claim Strength:** The logically warranted force of a commercial claim given the quality, proximity, and independence of its supporting evidence. *Inherited By:* [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Political Feasibility).
+* **Confidence Band:** The qualitative calibration tier (Low, Moderate, High, Very High) assigned to a commercial claim. *Inherited By:* [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Hurdle Rate).
+* **Evidence Weight:** The relative strength assigned to an evidence object based on source reliability, proximity, and recency. *Inherited By:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (CFO Governance).
+* **Source Reliability:** The historical accuracy, authority, and verifiability of a specific reporting channel. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (CFO Governance).
+* **Source Proximity:** The direct distance of the reporting channel to the core buying system or decision-making unit. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Executive Mandate).
+* **Evidence Independence:** The degree to which separate evidence objects arise from entirely separate operational activities or causal pathways. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Change Capacity).
+* **Triangulation:** The programmatic process of increasing confidence in a hidden state by combining independent, multi-source evidence objects. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Active Demand).
+* **Corroboration:** Additional, supporting evidence that aligns with a primary hypothesis through compatible mechanisms. *Inherited By:* [PROSP-D](#d-account-reality-models-and-buyer-system-mapping). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Recognized Tension).
+* **Disconfirmation:** The systematic search for evidence that actively weakens, conflicts with, or falsifies a primary commercial hypothesis. *Inherited By:* [PROSP-D](#d-account-reality-models-and-buyer-system-mapping). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Status Quo Gravity).
+* **Alternative Hypothesis:** A competing, non-buying explanation that can logically account for the exact same observed events. *Inherited By:* [PROSP-D](#d-account-reality-models-and-buyer-system-mapping). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Inert Pain).
+* **Base Rate:** The normal, historical frequency of an event or behavior within a designated sector, role, or account profile. *Inherited By:* [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Capital Regime).
+* **False Positive:** Treating an event as a buying signal when the inferred commercial state is entirely absent. *Inherited By:* [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Discretionary Spend Suppression).
+* **False Negative:** Failing to detect or underprioritizing a genuine commercial priority or buying motion. *Inherited By:* [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Active Demand).
+* **Causal Mechanism:** The logical, operational process connecting an observed event to an internal organizational state. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Environmental Pressure).
+* **Correlation Trap:** The error of treating simple association or temporal proximity as causal evidence of a buying state. *Inherited By:* [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Zero-Rate Arbitrage).
+* **Proxy Signal:** An indirect, observable metric that stands in for a harder-to-observe hidden commercial state. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Capital Posture).
+* **Leading Indicator:** Evidence that tends to appear before a commercial state or buying priority becomes fully formed. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Priority Formation).
+* **Lagging Indicator:** Evidence that appears after an internal decision or buying motion has already been initiated or executed. *Inherited By:* [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Active Buying Motion).
+* **Stale Signal:** Enriched evidence whose predictive value has degraded below the action threshold due to time passage. *Inherited By:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Arbitrage Decay).
+* **Signal Cluster:** A structured set of independent evidence objects whose combined convergence supports a stronger inference than any single event. *Inherited By:* [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation). *Governs:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Demand Creation).
+* **Action Threshold:** The minimum confidence rating required to justify the economic cost of a specific GTM outreach action. *Inherited By:* [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics). *Governs:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Payback Compression).
+* **Epistemic Hygiene:** Disciplined GTM practices that actively preserve uncertainty, separate raw observations from inferences, and prevent unsupported claims. *Inherited By:* [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture). *Governs:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (CRM Continuity).
+* **Evidence Preservation:** The practice of recording and retaining structured evidence objects, source metadata, and confidence parameters in the system of record. *Inherited By:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity). *Governs:* [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (CRM Note Structure).
 
 ## **Evidence and Confidence Map**
 
@@ -2152,14 +2148,14 @@ The table below maps the primary GTM claims, their supporting evidence, calibrat
 
 The epistemic engine established in **PROSP-C** provides the reasoning infrastructure for the subsequent operational manuals in this canon:
 
-* **PROSP-D — Account Reality Models and Buyer-System Mapping:** This report will translate inferred hidden commercial states into detailed internal org-charts, political node maps, and cross-functional buyer-committee matrices.
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems:** This manual will detail the technical data engineering workflows, API connections, and scraper architectures required to capture Level 1 Raw Observations at scale.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** This report will focus on the linguistic analysis of earnings calls, corporate filings, and executive interviews to detect early-stage priorities.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** This document will show GTM leaders how to build dynamic, signal-aware Ideal Customer Profiles that automatically shift based on macro capital posture changes.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** This manual will provide the complete database schemas, data pipeline designs, and identity resolution parameters required to implement automated signal triangulation.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** This report will establish the formal communication protocols, verification processes, and software interfaces required to transition validated claims from SDR to AE.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** This manual will map GTM conversion metrics across the calibrated confidence bands and analyze the ROI of GTM execution.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This document will analyze failure modes such as correlation traps, uncalibrated confidence cascades, and CRM database rot.
+* **[PROSP-D](#d-account-reality-models-and-buyer-system-mapping) — Account Reality Models and Buyer-System Mapping:** This report will translate inferred hidden commercial states into detailed internal org-charts, political node maps, and cross-functional buyer-committee matrices.
+* **[PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) — Public Signals, Trigger Events, and Market Observation Systems:** This manual will detail the technical data engineering workflows, API connections, and scraper architectures required to capture Level 1 Raw Observations at scale.
+* **[PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) — Signal Interpretation, Pressure Detection, and Relevance Formation:** This report will focus on the linguistic analysis of earnings calls, corporate filings, and executive interviews to detect early-stage priorities.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization:** This document will show GTM leaders how to build dynamic, signal-aware Ideal Customer Profiles that automatically shift based on macro capital posture changes.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** This manual will provide the complete database schemas, data pipeline designs, and identity resolution parameters required to implement automated signal triangulation.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** This report will establish the formal communication protocols, verification processes, and software interfaces required to transition validated claims from SDR to AE.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** This manual will map GTM conversion metrics across the calibrated confidence bands and analyze the ROI of GTM execution.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This document will analyze failure modes such as correlation traps, uncalibrated confidence cascades, and CRM database rot.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -2195,7 +2191,7 @@ The epistemic engine established in **PROSP-C** provides the reasoning infrastru
 ## **Executive Orientation — Why Account Reality Determines Commercial Motion**
 
 The fundamental limitation of contemporary go-to-market systems is the misattribution of agency. Enterprise sales organizations routinely treat the corporate account as a singular, rational purchasing agent. This ontological error results in high deal mortality, extended sales cycles, and systemic forecasting errors. In reality, corporate accounts do not make buying decisions; buyer-systems do. While an account is merely a legal and firmographic profile, a buyer-system is a localized, political, role-based, and incentive-laden decision network that forms dynamically around a specific commercial problem, pressure domain, and proposed intervention.
-This foundational report establishes the Account Reality Model, completing the diagnostic stack developed in previous canon reports. Where PROSP-A established that institutional demand is an emergent organizational state requiring recognized pressure, validated priority, and political feasibility; where PROSP-B demonstrated that macro-financial constraints and capital regimes dictate what an organization is structurally allowed to want; and where PROSP-C provided the commercial epistemology to reconstruct hidden corporate states from noisy external evidence; PROSP-D maps the buying environment itself.
+This foundational report establishes the Account Reality Model, completing the diagnostic stack developed in previous canon reports. Where [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) established that institutional demand is an emergent organizational state requiring recognized pressure, validated priority, and political feasibility; where [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) demonstrated that macro-financial constraints and capital regimes dictate what an organization is structurally allowed to want; and where [PROSP-C](#c-signal-evidence-and-commercial-epistemology) provided the commercial epistemology to reconstruct hidden corporate states from noisy external evidence; PROSP-D maps the buying environment itself.
 Even when external signals indicate severe institutional pressure, compatible capital postures, and validated commercial relevance, outbound initiatives fail when they map the target account incorrectly. An unmapped risk owner, a misunderstood budget route, an invisible political threat, or an unaddressed role-level threat can neutralize otherwise valid demand.
 This report develops the central claim: **Opportunity is not pressure plus budget alone. Opportunity is pressure plus budget moving through a buyer-system capable of action.** To navigate this, the practitioner must transition from firmographic profiling to rigorous, evidence-backed stakeholder cartography.
 
@@ -3092,7 +3088,7 @@ Buyer-system structures, budget pathways, and veto mechanics differ systematical
 
 ## **Mapping Evidence and Confidence**
 
-Practitioners must trace how specific, observable evidence objects support or restrict claims about an account's hidden buyer-system. Aligned with PROSP-C's epistemic model, the GTM system must map the diagnostic limits of each evidence source:
+Practitioners must trace how specific, observable evidence objects support or restrict claims about an account's hidden buyer-system. Aligned with [PROSP-C](#c-signal-evidence-and-commercial-epistemology)'s epistemic model, the GTM system must map the diagnostic limits of each evidence source:
 
 | Evidence Object | Supported Account-Map Claims | Explicit Confidence Limits | Unsupported Account-Map Claims |
 | :---- | :---- | :---- | :---- |
@@ -3191,41 +3187,41 @@ CAPITAL POSTURE: Margin Defense; Centralized CFO Cost Controls
 
 This section defines the thirty-five canonical primitives introduced in this report, linking them to their downstream operational utility:
 
-1. **Account Reality Model:** A structured representation of the formal authority, informal influence, role incentives, decision pathways, veto gates, budget routes, risk ownership, and political constraints that determine whether institutional demand can become a purchase. *Operationalizes:* PROSP-A’s demand-state formation.
-2. **Buyer-System:** The localized network of roles, functions, authorities, incentives, risks, and decision pathways that forms around a commercial problem. *Operationalizes:* PROSP-A’s Active Demand.
-3. **Decision Ecosystem:** The broader organizational environment in which multiple buyer-systems can exist across departments, business units, geographies, and initiatives. *Operationalizes:* PROSP-A’s Latent Demand.
-4. **Formal Authority:** Visible decision power derived from title, reporting line, budget ownership, signing authority, committee membership, or governance role. *Operationalizes:* PROSP-B’s CFO Governance.
-5. **Informal Influence:** Practical decision power derived from trust, expertise, tenure, political capital, founder access, implementation control, or internal reputation. *Operationalizes:* PROSP-A’s Political Feasibility.
-6. **Power Node:** A person, committee, function, or role cluster capable of accelerating, redirecting, blocking, or legitimizing a decision. *Operationalizes:* PROSP-A’s Priority.
-7. **Influence Path:** The route through which informal or formal influence travels across the organization. *Operationalizes:* PROSP-C’s Inference Chain.
-8. **Decision Pathway:** The sequence by which a buying decision moves from problem recognition to resolution. *Operationalizes:* PROSP-A’s Urgency.
-9. **Approval Pathway:** The formal sequence of sign-offs required to authorize purchase, implementation, or contract execution. *Operationalizes:* PROSP-B’s Budget Governance.
-10. **Budget Pathway:** The route by which funding is requested, justified, approved, released, and controlled. *Operationalizes:* PROSP-B’s Funding Constraint.
-11. **Veto Pathway:** The set of roles, committees, policies, or risk owners capable of preventing the purchase. *Operationalizes:* PROSP-C’s Disconfirmation.
-12. **Problem Owner:** The role or function accountable for the operational pain or business tension. *Operationalizes:* PROSP-A’s Business Tension.
-13. **Budget Owner:** The role or function controlling legitimate funding. *Operationalizes:* PROSP-B’s Budget Legitimacy Threshold.
-14. **Risk Owner:** The role or function accountable for legal, security, financial, operational, reputational, or compliance exposure. *Operationalizes:* PROSP-B’s CFO Governance.
-15. **Implementation Owner:** The role or function accountable for deploying, integrating, administering, or maintaining the solution. *Operationalizes:* PROSP-A’s Change Capacity.
-16. **Economic Buyer:** The actor with authority to approve or sponsor economic commitment. *Operationalizes:* PROSP-B’s Capital Allocation Mandate.
-17. **Executive Sponsor:** The senior actor who attaches strategic legitimacy and political cover to the initiative. *Operationalizes:* PROSP-A’s Executive Mandate.
-18. **Mobilizer:** An internal actor capable of moving the organization toward change by building consensus, reframing the problem, and carrying the case across functions. *Operationalizes:* PROSP-A’s Change Capacity.
-19. **Champion:** An internal supporter who prefers the vendor or solution and may advocate for it, with influence varying by authority and credibility. *Operationalizes:* PROSP-C’s Evidence Weight.
-20. **Internal Seller:** The actor who must persuade other stakeholders inside the account after vendor interaction. *Operationalizes:* PROSP-A’s Political Feasibility.
-21. **Blocker:** An actor whose incentives, fears, authority, or preferences obstruct progress. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-22. **Veto Actor:** An actor or function with sufficient formal or practical power to stop the buying motion. *Operationalizes:* PROSP-C’s Disconfirmation.
-23. **Gatekeeper:** An actor or function controlling access, process, compliance, documentation, procurement, security review, or legal review. *Operationalizes:* PROSP-B’s Procurement and Contract Governance.
-24. **Technical Evaluator:** The actor or group assessing feasibility, compatibility, security, architecture, implementation, or operational fit. *Operationalizes:* PROSP-C’s Alternative Hypothesis.
-25. **Procurement Controller:** The function enforcing sourcing rules, pricing pressure, preferred-vendor policy, contract structure, and approval workflow. *Operationalizes:* PROSP-B’s CFO Governance.
-26. **Consensus Carrier:** The actor who translates the case for change across stakeholder groups and stabilizes internal alignment. *Operationalizes:* PROSP-A’s Change Capacity.
-27. **Role-Level Threat:** The perceived loss of status, authority, discretion, budget, identity, headcount, or control created by a proposed change. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-28. **Stakeholder Incentive:** The reward, risk, political interest, metric, or career outcome shaping a stakeholder’s behavior. *Operationalizes:* PROSP-A’s Priority.
-29. **Hidden Buying Center:** The real influence network surrounding a purchase, including actors not visible in formal discovery or CRM records. *Operationalizes:* PROSP-C’s Hidden Commercial State.
-30. **Decision Friction:** Any structural, political, procedural, technical, financial, or psychological force slowing buying motion. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-31. **Authority Gap:** The mismatch between a supportive contact’s enthusiasm and their actual ability to secure budget, consensus, or approval. *Operationalizes:* PROSP-B’s Budget Legitimacy.
-32. **Consensus Debt:** Accumulated unresolved stakeholder disagreement that eventually slows, stalls, or collapses the buying motion. *Operationalizes:* PROSP-A’s Status Quo Gravity.
-33. **Political Cover:** The protection, legitimacy, and sponsorship needed for stakeholders to support change without excessive career risk. *Operationalizes:* PROSP-A’s Political Feasibility.
-34. **Internal Narrative:** The account’s own explanation of why the change matters, why now, why this path, and why the risks are acceptable. *Operationalizes:* PROSP-C’s Commercial Claim.
-35. **Account Map Confidence:** The confidence level assigned to the current model of the buyer-system based on evidence quality, source proximity, and validation. *Operationalizes:* PROSP-C’s Confidence Band.
+1. **Account Reality Model:** A structured representation of the formal authority, informal influence, role incentives, decision pathways, veto gates, budget routes, risk ownership, and political constraints that determine whether institutional demand can become a purchase. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s demand-state formation.
+2. **Buyer-System:** The localized network of roles, functions, authorities, incentives, risks, and decision pathways that forms around a commercial problem. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Active Demand.
+3. **Decision Ecosystem:** The broader organizational environment in which multiple buyer-systems can exist across departments, business units, geographies, and initiatives. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Latent Demand.
+4. **Formal Authority:** Visible decision power derived from title, reporting line, budget ownership, signing authority, committee membership, or governance role. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s CFO Governance.
+5. **Informal Influence:** Practical decision power derived from trust, expertise, tenure, political capital, founder access, implementation control, or internal reputation. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Political Feasibility.
+6. **Power Node:** A person, committee, function, or role cluster capable of accelerating, redirecting, blocking, or legitimizing a decision. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Priority.
+7. **Influence Path:** The route through which informal or formal influence travels across the organization. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Inference Chain.
+8. **Decision Pathway:** The sequence by which a buying decision moves from problem recognition to resolution. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Urgency.
+9. **Approval Pathway:** The formal sequence of sign-offs required to authorize purchase, implementation, or contract execution. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Budget Governance.
+10. **Budget Pathway:** The route by which funding is requested, justified, approved, released, and controlled. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Funding Constraint.
+11. **Veto Pathway:** The set of roles, committees, policies, or risk owners capable of preventing the purchase. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Disconfirmation.
+12. **Problem Owner:** The role or function accountable for the operational pain or business tension. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Business Tension.
+13. **Budget Owner:** The role or function controlling legitimate funding. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Budget Legitimacy Threshold.
+14. **Risk Owner:** The role or function accountable for legal, security, financial, operational, reputational, or compliance exposure. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s CFO Governance.
+15. **Implementation Owner:** The role or function accountable for deploying, integrating, administering, or maintaining the solution. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Change Capacity.
+16. **Economic Buyer:** The actor with authority to approve or sponsor economic commitment. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Capital Allocation Mandate.
+17. **Executive Sponsor:** The senior actor who attaches strategic legitimacy and political cover to the initiative. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Executive Mandate.
+18. **Mobilizer:** An internal actor capable of moving the organization toward change by building consensus, reframing the problem, and carrying the case across functions. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Change Capacity.
+19. **Champion:** An internal supporter who prefers the vendor or solution and may advocate for it, with influence varying by authority and credibility. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Evidence Weight.
+20. **Internal Seller:** The actor who must persuade other stakeholders inside the account after vendor interaction. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Political Feasibility.
+21. **Blocker:** An actor whose incentives, fears, authority, or preferences obstruct progress. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Status Quo Gravity.
+22. **Veto Actor:** An actor or function with sufficient formal or practical power to stop the buying motion. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Disconfirmation.
+23. **Gatekeeper:** An actor or function controlling access, process, compliance, documentation, procurement, security review, or legal review. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Procurement and Contract Governance.
+24. **Technical Evaluator:** The actor or group assessing feasibility, compatibility, security, architecture, implementation, or operational fit. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Alternative Hypothesis.
+25. **Procurement Controller:** The function enforcing sourcing rules, pricing pressure, preferred-vendor policy, contract structure, and approval workflow. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s CFO Governance.
+26. **Consensus Carrier:** The actor who translates the case for change across stakeholder groups and stabilizes internal alignment. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Change Capacity.
+27. **Role-Level Threat:** The perceived loss of status, authority, discretion, budget, identity, headcount, or control created by a proposed change. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Status Quo Gravity.
+28. **Stakeholder Incentive:** The reward, risk, political interest, metric, or career outcome shaping a stakeholder’s behavior. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Priority.
+29. **Hidden Buying Center:** The real influence network surrounding a purchase, including actors not visible in formal discovery or CRM records. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Hidden Commercial State.
+30. **Decision Friction:** Any structural, political, procedural, technical, financial, or psychological force slowing buying motion. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Status Quo Gravity.
+31. **Authority Gap:** The mismatch between a supportive contact’s enthusiasm and their actual ability to secure budget, consensus, or approval. *Operationalizes:* [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)’s Budget Legitimacy.
+32. **Consensus Debt:** Accumulated unresolved stakeholder disagreement that eventually slows, stalls, or collapses the buying motion. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Status Quo Gravity.
+33. **Political Cover:** The protection, legitimacy, and sponsorship needed for stakeholders to support change without excessive career risk. *Operationalizes:* [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)’s Political Feasibility.
+34. **Internal Narrative:** The account’s own explanation of why the change matters, why now, why this path, and why the risks are acceptable. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Commercial Claim.
+35. **Account Map Confidence:** The confidence level assigned to the current model of the buyer-system based on evidence quality, source proximity, and validation. *Operationalizes:* [PROSP-C](#c-signal-evidence-and-commercial-epistemology)’s Confidence Band.
 
 ## **Evidence and Confidence Map**
 
@@ -3270,15 +3266,15 @@ To operationalize PROSP-D inside CRM, RAG, and RevOps pipelines without losing i
 
 PROSP-D establishes the cartographical foundation for subsequent reports in the canon:
 
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems:** Connects buyer-system models to external public event monitoring, turning raw events into targeted account maps.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** Bridges the gap between raw signal detection and localized stakeholder pain points.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Details how to prioritize target accounts based on their estimated buyer-system readiness.
-* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics:** Explores how stakeholder incentive models influence individual buyer behavior.
-* **PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Explores tactics for resolving Consensus Debt and securing broad buy-in.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating final security, compliance, and legal gates.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** Delivers playbooks for writing tailored copy for specific stakeholder roles.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** Implements software structures to automate the transfer of account maps.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses and remediates broken opportunities, resolving stalled pathways.
+* **[PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) — Public Signals, Trigger Events, and Market Observation Systems:** Connects buyer-system models to external public event monitoring, turning raw events into targeted account maps.
+* **[PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) — Signal Interpretation, Pressure Detection, and Relevance Formation:** Bridges the gap between raw signal detection and localized stakeholder pain points.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization:** Details how to prioritize target accounts based on their estimated buyer-system readiness.
+* **[PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) — Buyer Psychology, Decision Economics, and Behavioral Dynamics:** Explores how stakeholder incentive models influence individual buyer behavior.
+* **[PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Explores tactics for resolving Consensus Debt and securing broad buy-in.
+* **[PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating final security, compliance, and legal gates.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics:** Delivers playbooks for writing tailored copy for specific stakeholder roles.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** Implements software structures to automate the transfer of account maps.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses and remediates broken opportunities, resolving stalled pathways.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -3465,7 +3461,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Multiple job postings for identical or adjacent roles in the same department within a 30-day window (role clustering).
 * **Confidence Weakers:** High volume of reposted listings with unchanged parameters, indicating evergreen recruitment or stale data.
 * **Decay Profile:** Critical half-life of 60 days; standard job postings are filled, frozen, or closed within this window, shifting the account back to baseline.
-* **Downstream Interpreter:** PROSP-F (Pressure Interpretation & Relevance Formulation).
+* **Downstream Interpreter:** [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) (Pressure Interpretation & Relevance Formulation).
 
 ### **Executive Movement (Event Class: EXEC_TRANS)**
 
@@ -3475,7 +3471,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** External hire (as opposed to internal promotion) combined with subsequent hiring of former direct reports.
 * **Confidence Weakers:** Internal succession planning where the new executive was heavily involved in the predecessor’s strategic decisions.
 * **Decay Profile:** 90-day window; strategic assessment occurs in the first 30 days, vendor evaluation from days 30–90, after which legacy decisions are locked.
-* **Downstream Interpreter:** PROSP-D (Buyer-System Mapping) and PROSP-F.
+* **Downstream Interpreter:** [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Buyer-System Mapping) and [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation).
 
 ### **Funding and Capital Events (Event Class: CAP_TRANS)**
 
@@ -3485,7 +3481,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Lead investor possesses a known track record of portfolio-wide software standardization or operational transformation.
 * **Confidence Weakers:** Funding round is structured primarily as debt refinancing, bridge funding, or flat/down valuation.
 * **Decay Profile:** 60-day window; capital allocations are locked into departmental budgets rapidly post-announcement.
-* **Downstream Interpreter:** PROSP-B (Capital Regime Analysis) and PROSP-G (Segment Prioritization).
+* **Downstream Interpreter:** [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay) (Capital Regime Analysis) and [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Segment Prioritization).
 
 ### **Procurement Notices (Event Class: PROC_SOLICIT)**
 
@@ -3495,7 +3491,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Draft solicitation released 6–18 months prior, or active pre-RFP discussions in public board transcripts.
 * **Confidence Weakers:** Solicitation matches the incumbent vendor's exact technical specifications, indicating a formal compliance process with a pre-selected winner.
 * **Decay Profile:** Extremely fast; typical bid response windows range from 15 to 45 days, after which the opportunity window closes.
-* **Downstream Interpreter:** PROSP-G and PROSP-F.
+* **Downstream Interpreter:** [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) and [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation).
 
 ## **5. Hiring Signals and Labor-Market Observation**
 
@@ -4154,9 +4150,9 @@ The design of a market observation system must balance the value of incoming sig
 
 This report establishes the observation layer of the demand-signal architecture, defining how public traces of organizational change are captured, normalized, resolved to corporate entities, and stored as structured evidence objects. This operational groundwork directly supports downstream processing and action in subsequent reports:
 
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
+* **[PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
 
 ## **19. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -4925,34 +4921,34 @@ Transitioning from an observation-only GTM motion to an abductive, pressure-dete
 
 This section defines the canonical primitives introduced in this report, establishing their interoperability with the broader demand-signal canon:
 
-* **Signal Interpretation:** The cognitive and computational process of translating normalized public traces of corporate change into structured commercial meaning. Governs: PROSP-E (Trigger Event Class), PROSP-C (Commercial Claim).
-* **Pressure Hypothesis:** A tentative abductive claim asserting the specific operational or strategic strain that best explains an observed signal cluster. Governs: PROSP-C (Alternative Hypothesis).
-* **Pressure Mechanism:** The causal pathway by which an external market force or internal organizational failure generates localized friction inside an account. Governs: PROSP-A (Environmental/Institutional Pressure).
-* **Pressure Domain:** A standardized taxonomy category classifying recurring B2B operational bottlenecks (e.g., Margin Defense, Tech-Debt, Regulatory Compliance). Governs: PROSP-A (Pain).
-* **Pressure Intensity:** The quantitative or qualitative severity of corporate strain, determining its capacity to overcome status quo gravity. Governs: PROSP-A (Status Quo Gravity).
-* **Pressure Specificity:** The degree of operational precision in a diagnosed strain, distinguishing vague strategic slogans from concrete process failures. Governs: PROSP-E (Public Trace).
-* **Pressure Proximity:** The directness of the link between observed evidence and the local operating environment of a target account. Governs: PROSP-E (Source Family).
-* **Pressure Maturity:** The evolutionary phase of a diagnosed strain, tracking its path from latent discomfort to funded executive mandate. Governs: PROSP-A (Latent/Active Demand).
+* **Signal Interpretation:** The cognitive and computational process of translating normalized public traces of corporate change into structured commercial meaning. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Trigger Event Class), [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Commercial Claim).
+* **Pressure Hypothesis:** A tentative abductive claim asserting the specific operational or strategic strain that best explains an observed signal cluster. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Alternative Hypothesis).
+* **Pressure Mechanism:** The causal pathway by which an external market force or internal organizational failure generates localized friction inside an account. Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Environmental/Institutional Pressure).
+* **Pressure Domain:** A standardized taxonomy category classifying recurring B2B operational bottlenecks (e.g., Margin Defense, Tech-Debt, Regulatory Compliance). Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Pain).
+* **Pressure Intensity:** The quantitative or qualitative severity of corporate strain, determining its capacity to overcome status quo gravity. Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Status Quo Gravity).
+* **Pressure Specificity:** The degree of operational precision in a diagnosed strain, distinguishing vague strategic slogans from concrete process failures. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Public Trace).
+* **Pressure Proximity:** The directness of the link between observed evidence and the local operating environment of a target account. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Source Family).
+* **Pressure Maturity:** The evolutionary phase of a diagnosed strain, tracking its path from latent discomfort to funded executive mandate. Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Latent/Active Demand).
 * **Pressure Direction:** The developmental vector of a diagnosed strain, indicating whether internal organizational friction is intensifying, plateauing, or resolving over time.
-* **Pressure Translation:** The process of converting technical, operational friction (felt by problem owners) into business-risk vocabulary that resonates with budget owners. Governs: PROSP-D (Role-Level Threat).
-* **Relevance Formation:** The systematic evaluation of fit between an account's diagnosed pressure and a vendor's targeted category intervention. Governs: PROSP-A (Commercial Relevance).
-* **Relevance Thesis:** The explicit, written argument connecting the vendor’s intervention to the account’s capital posture, affected functions, and expected business outcome. Governs: PROSP-C (Inference Chain).
-* **Intervention Fit:** The structural compatibility of a vendor’s capability with the existing technical and operational constraints of the target account. Governs: PROSP-E (Technographics).
-* **Functional Impact:** The localized operational department or process flow that absorbs the friction of a diagnosed pressure. Governs: PROSP-D (Problem Owner).
-* **Stakeholder Impact Map:** A structural matrix mapping diagnosed functional pressure to its corresponding buyers, blockers, risk owners, and budget authorities. Governs: PROSP-D (Buyer-System).
-* **Commercial Meaning:** The business implications of an environmental change, establishing whether an event translates into viable sales pipeline. Governs: PROSP-C (Commercial Claim).
-* **Account-Specific Hypothesis:** A contextualized abductive argument that explains a localized cluster of company signals and baseline operational variables. Governs: PROSP-C (Signal Cluster).
-* **Interpretive Confidence:** The mathematical or qualitative certainty score of a pressure hypothesis, adjusted for source reliability, evidence weight, and temporal decay. Governs: PROSP-C (Confidence Band).
-* **Signal Ambiguity:** The degree to which a single public trace supports multiple, divergent internal organizational realities. Governs: PROSP-E (Observation Confidence).
-* **Pressure Cluster:** A set of independent, corroborating evidence objects that converge on a single, coherent internal pressure mechanism. Governs: PROSP-C (Signal Cluster).
-* **Pressure Narrative:** The customer-centric story structure detailing how internal corporate strains will escalate if the status quo is maintained. *Governs: PROSP-K (Narrative Design).*
-* **Diagnostic Relevance:** The analytical verification that the vendor’s product category directly resolves the customer's identified operational bottleneck. *Governs: PROSP-G (Prioritization).*
-* **Situational Relevance:** The operational fit of an intervention with the account's immediate, temporary circumstances (e.g., PE integration, geographical move). *Governs: PROSP-G (Prioritization).*
-* **Strategic Relevance:** The alignment of an intervention with the long-term, high-visibility mandates set by the target's board or executive leadership. Governs: PROSP-A (Executive Mandate).
-* **Timing Relevance:** The alignment of an outbound intervention with critical internal or external corporate deadlines. Governs: PROSP-E (Freshness/Decay).
-* **Category Relevance:** The validation that the target account's buyer-system possesses a unified, accurate mental model of the vendor's product category, free of consensus debt. Governs: PROSP-D (Consensus Debt).
-* **Evidence-to-Message Bridge:** The tactical translation template that anchors an outbound message in a public signal and transitions seamlessly to a provable value claim. *Governs: PROSP-K (Message Engineering).*
-* **Reason to Engage:** The minimum logical justification required to initiate contact with an account, combining validated pressure, stakeholder impact, and capital compatibility. Governs: PROSP-G (Action Threshold).
+* **Pressure Translation:** The process of converting technical, operational friction (felt by problem owners) into business-risk vocabulary that resonates with budget owners. Governs: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Role-Level Threat).
+* **Relevance Formation:** The systematic evaluation of fit between an account's diagnosed pressure and a vendor's targeted category intervention. Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Commercial Relevance).
+* **Relevance Thesis:** The explicit, written argument connecting the vendor’s intervention to the account’s capital posture, affected functions, and expected business outcome. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Inference Chain).
+* **Intervention Fit:** The structural compatibility of a vendor’s capability with the existing technical and operational constraints of the target account. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Technographics).
+* **Functional Impact:** The localized operational department or process flow that absorbs the friction of a diagnosed pressure. Governs: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Problem Owner).
+* **Stakeholder Impact Map:** A structural matrix mapping diagnosed functional pressure to its corresponding buyers, blockers, risk owners, and budget authorities. Governs: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Buyer-System).
+* **Commercial Meaning:** The business implications of an environmental change, establishing whether an event translates into viable sales pipeline. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Commercial Claim).
+* **Account-Specific Hypothesis:** A contextualized abductive argument that explains a localized cluster of company signals and baseline operational variables. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Signal Cluster).
+* **Interpretive Confidence:** The mathematical or qualitative certainty score of a pressure hypothesis, adjusted for source reliability, evidence weight, and temporal decay. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Confidence Band).
+* **Signal Ambiguity:** The degree to which a single public trace supports multiple, divergent internal organizational realities. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Observation Confidence).
+* **Pressure Cluster:** A set of independent, corroborating evidence objects that converge on a single, coherent internal pressure mechanism. Governs: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Signal Cluster).
+* **Pressure Narrative:** The customer-centric story structure detailing how internal corporate strains will escalate if the status quo is maintained. *Governs: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Narrative Design).*
+* **Diagnostic Relevance:** The analytical verification that the vendor’s product category directly resolves the customer's identified operational bottleneck. *Governs: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Prioritization).*
+* **Situational Relevance:** The operational fit of an intervention with the account's immediate, temporary circumstances (e.g., PE integration, geographical move). *Governs: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Prioritization).*
+* **Strategic Relevance:** The alignment of an intervention with the long-term, high-visibility mandates set by the target's board or executive leadership. Governs: [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) (Executive Mandate).
+* **Timing Relevance:** The alignment of an outbound intervention with critical internal or external corporate deadlines. Governs: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Freshness/Decay).
+* **Category Relevance:** The validation that the target account's buyer-system possesses a unified, accurate mental model of the vendor's product category, free of consensus debt. Governs: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Consensus Debt).
+* **Evidence-to-Message Bridge:** The tactical translation template that anchors an outbound message in a public signal and transitions seamlessly to a provable value claim. *Governs: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering).*
+* **Reason to Engage:** The minimum logical justification required to initiate contact with an account, combining validated pressure, stakeholder impact, and capital compatibility. Governs: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Action Threshold).
 
 ## **16. Evidence and Confidence Map**
 
@@ -4971,11 +4967,11 @@ Applying disciplined epistemic hygiene requires sales strategists to distinguish
 
 The interpretive output of PROSP-F serves as the foundational data layer for subsequent stages of the demand-signal architecture canon:
 
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(H_p)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
-* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics & PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** PROSP-J will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-K will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
-* **PROSP-M through PROSP-P (Commercial Data Infrastructure, Epistemic Transfer, Conversion Systems, and Failure Modes):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
+* **[PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) — ICP Architecture, Segmentation Logic, and Market Prioritization:** Will ingest the structured **Pressure Interpretation Records** and **Relevance Thesis Records** produced in PROSP-F, utilizing their quantitative confidence scores (C(H_p)) and capital posture values to dynamically score, rank, and segment target accounts for campaign routing.
+* **[PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) — Buyer Psychology, Decision Economics, and Behavioral Dynamics & [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) — Stakeholder Cartography, Consensus Formation, and Political Navigation:** These reports will leverage the **Stakeholder Impact Maps** and **Pressure Translation** pathways defined in PROSP-F to guide sales reps through complex internal political structures, equipping them to convert line-of-business mobilizers into executive sponsors while neutralizing potential IT veto blockers.
+* **[PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) — Buyer Risk Mitigation & The Procurement Gauntlet:** [PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) will use the diagnosed capital postures and budget pathways of PROSP-F to pre-emptively construct evaluation playbooks, preparing sales teams for tight procurement hurdles, vendor compliance checks, and CFO payback audits.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics:** [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) will directly translate the **Evidence-to-Message Bridges** of PROSP-F into highly tailored outbound sequences and personalized executive communications, ensuring that every outreach remains anchored in verified customer-centric operational pressure rather than superficial personalization.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) through [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) (Commercial Data Infrastructure, Epistemic Transfer, Conversion Systems, and Failure Modes):** These final operational reports will leverage the structured JSON schemas defined in PROSP-F to maintain data continuity across the CRM-to-SDR-to-AE handoff pipeline, analyze signal attribution metrics, and diagnose systemic GTM pipeline blockages.
 
 ## **18. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -5183,9 +5179,9 @@ Every parameter in the fit model must be mapped to verifiable data fields, such 
 
 Dynamic priority is determined by combining three distinct vectors: Pressure, Relevance, and Readiness.
 
-* **Pressure Score (S_P)**: Measures the intensity, specificity, proximity, and urgency of organizational strain. It uses inputs from PROSP-F’s Pressure Interpretation Records, evaluating whether the target's operating environment is actively degrading performance or compliance.
-* **Relevance Score (S_R)**: Evaluates the alignment between the target's diagnosed pressure and the vendor’s product capabilities. It uses PROSP-F’s Relevance Thesis Records to verify that the vendor can deliver a highly contextualized, credible intervention.
-* **Readiness Score (S_RD)**: Assesses whether the buyer-system has the authority, budget pathway, and consensus capacity to act. It uses PROSP-D decision-ecosystem mapping to verify that key stakeholders (problem, budget, and risk owners) are identifiable and capable of executing a change.
+* **Pressure Score (S_P)**: Measures the intensity, specificity, proximity, and urgency of organizational strain. It uses inputs from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)’s Pressure Interpretation Records, evaluating whether the target's operating environment is actively degrading performance or compliance.
+* **Relevance Score (S_R)**: Evaluates the alignment between the target's diagnosed pressure and the vendor’s product capabilities. It uses [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)’s Relevance Thesis Records to verify that the vendor can deliver a highly contextualized, credible intervention.
+* **Readiness Score (S_RD)**: Assesses whether the buyer-system has the authority, budget pathway, and consensus capacity to act. It uses [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) decision-ecosystem mapping to verify that key stakeholders (problem, budget, and risk owners) are identifiable and capable of executing a change.
 
 Let S_DP represent the **Dynamic Priority Score**. It is calculated as follows:
 
@@ -5200,7 +5196,7 @@ The Confidence Adjustment factor (`C_A`, bounded to `[0, 1]`) scales down the pr
 C_A = min(1.0, C(H_p) * gamma_tri)
 ```
 
-Where `C(H_p)` is the interpretive confidence of the pressure hypothesis imported from PROSP-F (which already incorporates the `(1 - sigma_amb)` ambiguity penalty, avoiding double-penalization) and `gamma_tri` is the multi-source triangulation multiplier (e.g., `0.75` for single-source observation, `1.00` for dual-source corroboration, up to `1.15` for three or more independent corroborating families, capped at `C_A <= 1.0`).
+Where `C(H_p)` is the interpretive confidence of the pressure hypothesis imported from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) (which already incorporates the `(1 - sigma_amb)` ambiguity penalty, avoiding double-penalization) and `gamma_tri` is the multi-source triangulation multiplier (e.g., `0.75` for single-source observation, `1.00` for dual-source corroboration, up to `1.15` for three or more independent corroborating families, capped at `C_A <= 1.0`).
 If an account shows intense pressure but has a readiness score of zero (e.g., the budget pathway is blocked, or there is an unmanageable veto actor in the buying committee), the Dynamic Priority Score is heavily penalized, preventing the GTM system from initiating high-touch outbound plays prematurely.
 
 ## **8. Opportunity Economics**
@@ -5581,42 +5577,42 @@ Standard forecasting models rely on subjective sales stages and rep-reported opp
 
 The dynamic prioritization architecture introduces 36 operational primitives designed to align target selection with commercial execution:
 
-1. **ICP Architecture**: The layered optimization model assessing target accounts across structural, pressure, capital, readiness, timing, and economic dimensions. (Governs: *Account Reality Model* from PROSP-D).
-2. **Static Fit**: The structural compatibility of an account, calculated using slow-moving firmographic, technographic, and regulatory traits. (Governs: *Observation Surface* from PROSP-E).
-3. **Dynamic Priority**: The real-time action-worthiness of an account based on transient market signals, environmental pressures, and organizational events. (Governs: *Signal Interpretation* from PROSP-F).
+1. **ICP Architecture**: The layered optimization model assessing target accounts across structural, pressure, capital, readiness, timing, and economic dimensions. (Governs: *Account Reality Model* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+2. **Static Fit**: The structural compatibility of an account, calculated using slow-moving firmographic, technographic, and regulatory traits. (Governs: *Observation Surface* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+3. **Dynamic Priority**: The real-time action-worthiness of an account based on transient market signals, environmental pressures, and organizational events. (Governs: *Signal Interpretation* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
 4. **Pursuit Eligibility**: The binary gatekeeper assessing whether an account clears basic compliance, legal, and operational requirements. (Governs: *Eligibility Screen* in GTM workflow).
-5. **Segment Logic**: The strategic criteria and rules used to classify accounts into distinct operational cohorts based on shared buying behaviors. (Governs: *Market Observation System* from PROSP-E).
-6. **Segment Thesis**: The operational blueprint detailing why a segment is viable and exactly how the GTM system will target it. (Governs: *Relevance Thesis* from PROSP-F).
-7. **Market Segment**: A broad classification of target organizations based on macro-economic, vertical, or regulatory parameters. (Governs: *Environmental Pressure* from PROSP-A).
-8. **Account Segment**: A distinct cohort of target accounts that share common structural and technographic traits. (Governs: *Entity Resolution* from PROSP-E).
-9. **Priority Segment**: A dynamically calculated cohort of target accounts experiencing identical environmental pressures. (Governs: *Pressure Cluster* from PROSP-F).
-10. **Fit Score**: Let S_F represent the numerical compatibility rating of an account, reflecting its structural alignment with the ICP. (Governs: *Account Matching* from PROSP-E).
-11. **Pressure Score**: Let S_P represent the severity, specificity, and urgency of the operational strain experienced by an account. (Governs: *Pressure Intensity* from PROSP-F).
-12. **Relevance Score**: Let S_R represent the alignment between an account's diagnosed pressure and the vendor's product capabilities. (Governs: *Intervention Fit* from PROSP-F).
-13. **Readiness Score**: Let S_RD represent the structural capacity and pathway of the target's buying committee to act. (Governs: *Buyer-System* from PROSP-D).
-14. **Economic Score**: The expected commercial value rating of an opportunity, assessing expected contract yield against cost-to-serve. (Governs: *Budget Availability* from PROSP-A).
-15. **Confidence Adjustment**: Let C_A represent the mathematical scaling factor used to adjust priority scores based on signal quality and triangulation. (Governs: *Interpretive Confidence* from PROSP-F).
-16. **Opportunity Economics**: The financial evaluation framework assessing Expected Commercial Value against cost-to-win and cost-to-serve. (Governs: *Capital Posture* from PROSP-B).
-17. **Effort Allocation**: The resource allocation model determining the level of human and technical capital to deploy against an account. (Governs: *Signal Routing* from PROSP-E).
-18. **Strategic Exclusion**: The proactive practice of disqualifying accounts that appear viable but cannot produce profitable revenue. (Governs: *Disconfirmation* from PROSP-C).
-19. **Suppression Rule**: The automated CRM rules used to pause active marketing and sales outreach to an account. (Governs: *Evidence Preservation* from PROSP-C).
-20. **Watchlist Logic**: The automated tracking rules used to monitor high-value, highly compatible accounts that currently lack active triggers. (Governs: *Observation Queue* from PROSP-E).
-21. **Disqualification Logic**: The criteria and automated rules used to remove an account from active targeting lists permanently or temporarily. (Governs: *False Positive* detection from PROSP-C).
-22. **Pursuit Threshold**: The minimum fit and priority score required to authorize human sales outreach. (Governs: *Action Threshold* from PROSP-C).
-23. **Account Tier**: The operational classification dictating resource allocation, research depth, and outreach SLA. (Governs: *Decision Ecosystem* from PROSP-D).
-24. **Priority State**: The dynamic targeting status of an account (e.g., Strategic_Pursuit, Watchlist, Suppressed). (Governs: *Hidden Commercial State* from PROSP-C).
-25. **Priority Decay**: Let d(t) represent the mathematical decay model applied to dynamic priority scores as signals age. (Governs: *Evidence Freshness* from PROSP-E).
-26. **Implementation Burden**: Let C_IB represent the complexity and engineering overhead required to successfully onboard a customer. (Governs: *Implementation Owner* from PROSP-D).
-27. **Sales-Cycle Cost**: Let C_SC represent the fully loaded commercial cost required to secure a purchase decision. (Governs: *Decision Pathway* from PROSP-D).
-28. **Support Burden**: Let C_SB represent the post-sale engineering and support overhead required to service a customer. (Governs: *Role-Level Threat* from PROSP-D).
-29. **Expansion Potential**: Let P_E represent the probability and potential value of seat, usage, or cross-sell scaling within an account. (Governs: *Active Demand* from PROSP-A).
-30. **Retention Probability**: Let P_R represent the statistical likelihood that an account will renew its contract over the target horizon. (Governs: *Status Quo Gravity* from PROSP-A).
-31. **Strategic Account Value**: Let SAV represent the intangible strategic value of securing a specific logo. (Governs: *Commercial Relevance* from PROSP-A).
-32. **Territory Yield**: Let Y_T represent the expected commercial return from applying sales effort against a defined territory or segment. (Governs: *Market Force* from PROSP-A).
-33. **Segment Saturation**: Let S_sat represent the competitive density and outreach crowding within a target segment. (Governs: *Alternative Hypothesis* from PROSP-C).
+5. **Segment Logic**: The strategic criteria and rules used to classify accounts into distinct operational cohorts based on shared buying behaviors. (Governs: *Market Observation System* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+6. **Segment Thesis**: The operational blueprint detailing why a segment is viable and exactly how the GTM system will target it. (Governs: *Relevance Thesis* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
+7. **Market Segment**: A broad classification of target organizations based on macro-economic, vertical, or regulatory parameters. (Governs: *Environmental Pressure* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+8. **Account Segment**: A distinct cohort of target accounts that share common structural and technographic traits. (Governs: *Entity Resolution* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+9. **Priority Segment**: A dynamically calculated cohort of target accounts experiencing identical environmental pressures. (Governs: *Pressure Cluster* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
+10. **Fit Score**: Let S_F represent the numerical compatibility rating of an account, reflecting its structural alignment with the ICP. (Governs: *Account Matching* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+11. **Pressure Score**: Let S_P represent the severity, specificity, and urgency of the operational strain experienced by an account. (Governs: *Pressure Intensity* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
+12. **Relevance Score**: Let S_R represent the alignment between an account's diagnosed pressure and the vendor's product capabilities. (Governs: *Intervention Fit* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
+13. **Readiness Score**: Let S_RD represent the structural capacity and pathway of the target's buying committee to act. (Governs: *Buyer-System* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+14. **Economic Score**: The expected commercial value rating of an opportunity, assessing expected contract yield against cost-to-serve. (Governs: *Budget Availability* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+15. **Confidence Adjustment**: Let C_A represent the mathematical scaling factor used to adjust priority scores based on signal quality and triangulation. (Governs: *Interpretive Confidence* from [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).
+16. **Opportunity Economics**: The financial evaluation framework assessing Expected Commercial Value against cost-to-win and cost-to-serve. (Governs: *Capital Posture* from [PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)).
+17. **Effort Allocation**: The resource allocation model determining the level of human and technical capital to deploy against an account. (Governs: *Signal Routing* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+18. **Strategic Exclusion**: The proactive practice of disqualifying accounts that appear viable but cannot produce profitable revenue. (Governs: *Disconfirmation* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
+19. **Suppression Rule**: The automated CRM rules used to pause active marketing and sales outreach to an account. (Governs: *Evidence Preservation* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
+20. **Watchlist Logic**: The automated tracking rules used to monitor high-value, highly compatible accounts that currently lack active triggers. (Governs: *Observation Queue* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+21. **Disqualification Logic**: The criteria and automated rules used to remove an account from active targeting lists permanently or temporarily. (Governs: *False Positive* detection from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
+22. **Pursuit Threshold**: The minimum fit and priority score required to authorize human sales outreach. (Governs: *Action Threshold* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
+23. **Account Tier**: The operational classification dictating resource allocation, research depth, and outreach SLA. (Governs: *Decision Ecosystem* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+24. **Priority State**: The dynamic targeting status of an account (e.g., Strategic_Pursuit, Watchlist, Suppressed). (Governs: *Hidden Commercial State* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
+25. **Priority Decay**: Let d(t) represent the mathematical decay model applied to dynamic priority scores as signals age. (Governs: *Evidence Freshness* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+26. **Implementation Burden**: Let C_IB represent the complexity and engineering overhead required to successfully onboard a customer. (Governs: *Implementation Owner* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+27. **Sales-Cycle Cost**: Let C_SC represent the fully loaded commercial cost required to secure a purchase decision. (Governs: *Decision Pathway* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+28. **Support Burden**: Let C_SB represent the post-sale engineering and support overhead required to service a customer. (Governs: *Role-Level Threat* from [PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).
+29. **Expansion Potential**: Let P_E represent the probability and potential value of seat, usage, or cross-sell scaling within an account. (Governs: *Active Demand* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+30. **Retention Probability**: Let P_R represent the statistical likelihood that an account will renew its contract over the target horizon. (Governs: *Status Quo Gravity* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+31. **Strategic Account Value**: Let SAV represent the intangible strategic value of securing a specific logo. (Governs: *Commercial Relevance* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+32. **Territory Yield**: Let Y_T represent the expected commercial return from applying sales effort against a defined territory or segment. (Governs: *Market Force* from [PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).
+33. **Segment Saturation**: Let S_sat represent the competitive density and outreach crowding within a target segment. (Governs: *Alternative Hypothesis* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
 34. **Coverage Model**: The resource allocation strategy defining human and automated coverage across target accounts. (Governs: *SDR Sequencing* and *AE Assignment*).
-35. **Routing Rule**: The automated CRM rules used to assign an account to a specific sales, marketing, or partner pathway. (Governs: *Signal Routing* from PROSP-E).
-36. **Targeting Thesis**: The logical, evidence-backed argument justifying the allocation of sales and marketing capacity to an account. (Governs: *Commercial Claim* from PROSP-C).
+35. **Routing Rule**: The automated CRM rules used to assign an account to a specific sales, marketing, or partner pathway. (Governs: *Signal Routing* from [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).
+36. **Targeting Thesis**: The logical, evidence-backed argument justifying the allocation of sales and marketing capacity to an account. (Governs: *Commercial Claim* from [PROSP-C](#c-signal-evidence-and-commercial-epistemology)).
 
 ## **18. Evidence and Confidence Map**
 
@@ -5675,12 +5671,12 @@ This spectrum of certainty, along with its operational implications, is detailed
 
 The dynamic prioritization architecture established in PROSP-G provides the targeting and allocation layer that downstream reports rely on for execution:
 
-* **PROSP-H — Buyer Psychology, Decision Economics, and Behavioral Dynamics**: Translates the diagnosed pressure domains and dynamic priority states into a psychological blueprint, mapping how stakeholders within the buyer-system defend the status quo.
-* **PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation**: Leverages the readiness score and account maps to design multi-threaded navigation paths, guiding sales teams on how to manage veto actors and build internal consensus.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet**: Uses structural fit and opportunity economics data to prepare for procurement pathways, pre-empting security reviews and compliance friction before active selling begins.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics**: Converts the relevance thesis and dynamic trigger context into personalized email copy and sales playbooks.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture**: Converts the target tiers and routing rules into multi-channel campaigns, orchestrating physical, digital, and human touchpoints.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**: Uses Expected Commercial Value (ECV) and Territory Yield (Y_T) calculations to analyze conversion metrics, evaluate rep productivity, and optimize overall GTM efficiency.
+* **[PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) — Buyer Psychology, Decision Economics, and Behavioral Dynamics**: Translates the diagnosed pressure domains and dynamic priority states into a psychological blueprint, mapping how stakeholders within the buyer-system defend the status quo.
+* **[PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) — Stakeholder Cartography, Consensus Formation, and Political Navigation**: Leverages the readiness score and account maps to design multi-threaded navigation paths, guiding sales teams on how to manage veto actors and build internal consensus.
+* **[PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) — Buyer Risk Mitigation & The Procurement Gauntlet**: Uses structural fit and opportunity economics data to prepare for procurement pathways, pre-empting security reviews and compliance friction before active selling begins.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics**: Converts the relevance thesis and dynamic trigger context into personalized email copy and sales playbooks.
+* **[PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) — Prospecting Systems, Channel Strategy, and Sequence Architecture**: Converts the target tiers and routing rules into multi-channel campaigns, orchestrating physical, digital, and human touchpoints.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics**: Uses Expected Commercial Value (ECV) and Territory Yield (Y_T) calculations to analyze conversion metrics, evaluate rep productivity, and optimize overall GTM efficiency.
 
 ## **20. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -6227,37 +6223,37 @@ Opportunity reviews must scrutinize the level of indecision present in the deal.
 
 The PROSP-H framework establishes 31 core behavioral primitives that operate directly above and in coordination with the inherited demand-signal and buyer-system ontologies. To ensure absolute data interoperability across subsequent reports, these terms are defined as follows:
 
-* **Buyer Decision Economics**: The multi-variable evaluation process through which a B2B buying committee calculates the overall utility of a proposed change, balancing business gain, personal career upside, and proof quality against implementation burden, blame surface, ambiguity load, and cognitive friction. *Governs: ICP Architecture (PROSP-G), Budget Legitimacy Threshold (PROSP-B), and Active Demand (PROSP-A).*
-* **Perceived Risk**: The subjective evaluation of potential negative operational, financial, and reputational outcomes associated with a purchase decision. *Governs: Account Map Confidence (PROSP-D) and Evidence Weight (PROSP-C).*
-* **Loss Aversion**: The cognitive bias where the psychological pain of a potential failure or capital loss is twice as powerful as the pleasure of an equivalent gain. *Governs: Inert Pain (PROSP-A) and Alternative Hypothesis (PROSP-C).*
-* **Status Quo Bias**: The cognitive default state where the current operational state is treated as the baseline, framing any deviation as a potential loss. *Governs: Status Quo Gravity (PROSP-A) and Pursuit Eligibility (PROSP-G).*
-* **Defensible Inaction**: The buyer's ability to justify staying with the current state because action feels riskier, harder to explain, or more politically exposed than delay. *Governs: Latent Demand (PROSP-A) and Targeting Thesis (PROSP-G).*
-* **Blame Surface**: The degree to which supporting a change makes an individual stakeholder personally accountable for a negative outcome. *Governs: Veto Pathway (PROSP-D) and Role-Level Threat (PROSP-D).*
-* **Career Risk**: The threat of professional setback, loss of internal status, or termination resulting from a highly visible project failure. *Governs: Veto Actor (PROSP-D) and Stakeholder Incentive (PROSP-D).*
-* **Status Preservation**: The behavioral imperative of individual stakeholders to defend their existing authority, headcount, budget, and internal prestige. *Governs: Political Feasibility (PROSP-A) and Informal Influence (PROSP-D).*
-* **Cognitive Friction**: The mental effort required by the buyer-system to process, internally communicate, and defend a complex purchase decision. *Governs: Signal Ambiguity (PROSP-F) and Sales-Cycle Cost (PROSP-G).*
-* **Ambiguity Load**: The cognitive tax and anxiety generated by poorly defined implementation paths, shifting pricing models, or vague vendor capabilities. *Governs: Signal Routing (PROSP-E) and Relevance Thesis (PROSP-F).*
-* **Implementation Dread**: The fear of operational disruption, system downtime, and labor conflict during deployment. *Governs: Implementation Burden (PROSP-G) and Support Burden (PROSP-G).*
-* **Switching Anxiety**: The emotional friction and stress associated with migrating from a highly familiar, legacy tool to a new vendor platform. *Governs: Change Capacity (PROSP-A) and Pivot Logic.*
-* **Incumbent Comfort**: The psychological safety found in renewing existing vendor contracts, even when those vendors are underperforming, to avoid change. *Governs: Static Fit (PROSP-G) and Incumbent Defender.*
-* **Sunk Cost Defense**: The behavioral tendency to continue investing in underperforming systems to justify past allocations of capital and reputation. *Governs: Capital Posture (PROSP-B) and Escalation of Commitment.*
-* **Regret Avoidance**: The desire to delay a decision to escape the anticipated distress of making an active, incorrect choice. *Governs: Consensus Debt (PROSP-D) and Veto Actor (PROSP-D).*
-* **Decision Fatigue**: The cognitive decline and drop in decision quality that occurs when a buying committee is subjected to prolonged, complex evaluations. *Governs: Account Tier (PROSP-G) and Priority Decay (PROSP-G).*
-* **Choice Overload**: The paralysis that occurs when a buyer is presented with too many options, features, or configurations, leading to procrastination. *Governs: Intervention Fit (PROSP-F) and Strategic Exclusion (PROSP-G).*
-* **Proof Burden**: The volume and quality of empirical evidence required by the buyer-system to mitigate risk and clear the trust threshold. *Governs: Evidence Weight (PROSP-C) and Observation Confidence (PROSP-E).*
-* **Trust Threshold**: The point at which a buyer believes the vendor's claims enough to risk their reputation, attention, or advocacy. *Governs: Confidence Band (PROSP-C) and Action Threshold (PROSP-C).*
-* **Commitment Threshold**: The point where trust, urgency, and personal upside exceed the combined drag of perceived risk, implementation burden, and stakeholder friction. *Governs: Active Demand (PROSP-A) and Change Capacity (PROSP-A).*
-* **Consensus Safety**: The mitigation of individual blame achieved by requiring unanimous or broad multi-departmental approval for a purchase. *Governs: Consensus Debt (PROSP-D) and Veto Pathway (PROSP-D).*
-* **Personal Upside**: The career advancement, prestige, and political capital a sponsor stands to gain from a successful solution rollout. *Governs: Stakeholder Incentive (PROSP-D) and Initiative Ownership (PROSP-A).*
-* **Political Safety**: The degree to which a decision aligns with corporate power structures, executive mandates, and board priorities. *Governs: Political Feasibility (PROSP-A) and Executive Mandate (PROSP-A).*
-* **Risk Reversal**: Strategic mechanisms deployed by the vendor to absorb or eliminate the buyer's risk (e.g., performance SLAs, opt-out clauses). *Governs: Opportunity Economics (PROSP-G) and Intervention Fit (PROSP-F).*
-* **Reversibility**: The physical or contractual ease of unwinding a purchase decision without residual reputational or financial damage. *Governs: Action Threshold (PROSP-C) and Budget Pathway (PROSP-D).*
-* **Adoption Anxiety**: The fear that end users will refuse to adopt the new platform, resulting in wasted budget and public failure. *Governs: Implementation Owner (PROSP-D) and Stakeholder Impact Map (PROSP-F).*
-* **Identity Threat**: A solution that threatens a stakeholder’s self-worth, specialized knowledge, or internal professional identity. *Governs: Role-Level Threat (PROSP-D) and Blocker (PROSP-D).*
+* **Buyer Decision Economics**: The multi-variable evaluation process through which a B2B buying committee calculates the overall utility of a proposed change, balancing business gain, personal career upside, and proof quality against implementation burden, blame surface, ambiguity load, and cognitive friction. *Governs: ICP Architecture ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)), Budget Legitimacy Threshold ([PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)), and Active Demand ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).*
+* **Perceived Risk**: The subjective evaluation of potential negative operational, financial, and reputational outcomes associated with a purchase decision. *Governs: Account Map Confidence ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Evidence Weight ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)).*
+* **Loss Aversion**: The cognitive bias where the psychological pain of a potential failure or capital loss is twice as powerful as the pleasure of an equivalent gain. *Governs: Inert Pain ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Alternative Hypothesis ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)).*
+* **Status Quo Bias**: The cognitive default state where the current operational state is treated as the baseline, framing any deviation as a potential loss. *Governs: Status Quo Gravity ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Pursuit Eligibility ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Defensible Inaction**: The buyer's ability to justify staying with the current state because action feels riskier, harder to explain, or more politically exposed than delay. *Governs: Latent Demand ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Targeting Thesis ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Blame Surface**: The degree to which supporting a change makes an individual stakeholder personally accountable for a negative outcome. *Governs: Veto Pathway ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Role-Level Threat ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Career Risk**: The threat of professional setback, loss of internal status, or termination resulting from a highly visible project failure. *Governs: Veto Actor ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Stakeholder Incentive ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Status Preservation**: The behavioral imperative of individual stakeholders to defend their existing authority, headcount, budget, and internal prestige. *Governs: Political Feasibility ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Informal Influence ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Cognitive Friction**: The mental effort required by the buyer-system to process, internally communicate, and defend a complex purchase decision. *Governs: Signal Ambiguity ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)) and Sales-Cycle Cost ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Ambiguity Load**: The cognitive tax and anxiety generated by poorly defined implementation paths, shifting pricing models, or vague vendor capabilities. *Governs: Signal Routing ([PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)) and Relevance Thesis ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).*
+* **Implementation Dread**: The fear of operational disruption, system downtime, and labor conflict during deployment. *Governs: Implementation Burden ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)) and Support Burden ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Switching Anxiety**: The emotional friction and stress associated with migrating from a highly familiar, legacy tool to a new vendor platform. *Governs: Change Capacity ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Pivot Logic.*
+* **Incumbent Comfort**: The psychological safety found in renewing existing vendor contracts, even when those vendors are underperforming, to avoid change. *Governs: Static Fit ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)) and Incumbent Defender.*
+* **Sunk Cost Defense**: The behavioral tendency to continue investing in underperforming systems to justify past allocations of capital and reputation. *Governs: Capital Posture ([PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)) and Escalation of Commitment.*
+* **Regret Avoidance**: The desire to delay a decision to escape the anticipated distress of making an active, incorrect choice. *Governs: Consensus Debt ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Veto Actor ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Decision Fatigue**: The cognitive decline and drop in decision quality that occurs when a buying committee is subjected to prolonged, complex evaluations. *Governs: Account Tier ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)) and Priority Decay ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Choice Overload**: The paralysis that occurs when a buyer is presented with too many options, features, or configurations, leading to procrastination. *Governs: Intervention Fit ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)) and Strategic Exclusion ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Proof Burden**: The volume and quality of empirical evidence required by the buyer-system to mitigate risk and clear the trust threshold. *Governs: Evidence Weight ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)) and Observation Confidence ([PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)).*
+* **Trust Threshold**: The point at which a buyer believes the vendor's claims enough to risk their reputation, attention, or advocacy. *Governs: Confidence Band ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)) and Action Threshold ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)).*
+* **Commitment Threshold**: The point where trust, urgency, and personal upside exceed the combined drag of perceived risk, implementation burden, and stakeholder friction. *Governs: Active Demand ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Change Capacity ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).*
+* **Consensus Safety**: The mitigation of individual blame achieved by requiring unanimous or broad multi-departmental approval for a purchase. *Governs: Consensus Debt ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Veto Pathway ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Personal Upside**: The career advancement, prestige, and political capital a sponsor stands to gain from a successful solution rollout. *Governs: Stakeholder Incentive ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Initiative Ownership ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).*
+* **Political Safety**: The degree to which a decision aligns with corporate power structures, executive mandates, and board priorities. *Governs: Political Feasibility ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Executive Mandate ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).*
+* **Risk Reversal**: Strategic mechanisms deployed by the vendor to absorb or eliminate the buyer's risk (e.g., performance SLAs, opt-out clauses). *Governs: Opportunity Economics ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)) and Intervention Fit ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).*
+* **Reversibility**: The physical or contractual ease of unwinding a purchase decision without residual reputational or financial damage. *Governs: Action Threshold ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)) and Budget Pathway ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **Adoption Anxiety**: The fear that end users will refuse to adopt the new platform, resulting in wasted budget and public failure. *Governs: Implementation Owner ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Stakeholder Impact Map ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)).*
+* **Identity Threat**: A solution that threatens a stakeholder’s self-worth, specialized knowledge, or internal professional identity. *Governs: Role-Level Threat ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and Blocker ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
 * **Exposure Cost**: The reputational risk of admitting that past decisions, historical builds, or long-defended legacy workflows are now obsolete. *Governs: Sunk Cost Defense and Incumbent Defender.*
-* **Change Justification**: The structured logical and financial narrative required by the buying committee to defend the purchase to corporate governance. *Governs: Business Case and Internal Narrative (PROSP-D).*
-* **No-Decision Bias**: The behavioral default where a buyer delays or tables a purchase due to outcome uncertainty and fear of making a mistake. *Governs: Latent Demand (PROSP-A) and Priority State (PROSP-G).*
-* **Behavioral Status Quo Gravity**: The combined force of cognitive, social, and structural biases that anchor an organization to its current state. *Governs: Status Quo Gravity (PROSP-A) and Change Capacity (PROSP-A).*
+* **Change Justification**: The structured logical and financial narrative required by the buying committee to defend the purchase to corporate governance. *Governs: Business Case and Internal Narrative ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)).*
+* **No-Decision Bias**: The behavioral default where a buyer delays or tables a purchase due to outcome uncertainty and fear of making a mistake. *Governs: Latent Demand ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Priority State ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)).*
+* **Behavioral Status Quo Gravity**: The combined force of cognitive, social, and structural biases that anchor an organization to its current state. *Governs: Status Quo Gravity ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)) and Change Capacity ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)).*
 
 ## **16. Evidence and Confidence Map**
 
@@ -6276,14 +6272,14 @@ The structural design of the Prospecting Strategy & Demand-Signal Architecture C
 
 The completion of PROSP-H establishes the human behavioral foundation necessary to advance through the execution layers of Part III. The cognitive calculations, role-level fears, and decision-economics defined here provide the direct context for the upcoming reports:
 
-* **PROSP-I — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Translates individual buyer risk dynamics into a multi-threaded committee mapping playbook, showing how to orchestrate political alignment and navigate conflicting role incentives across the buyer-system.
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating formal gatekeepers—including Security, InfoSec, Legal, Compliance, and Procurement—to structurally neutralize bureaucratic risk aversion.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** Translates behavioral decision economics into evidence-backed message copy, attention hooks, and portable narratives that lower buyer cognitive friction.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Aligns multi-channel delivery cadence, pacing, and compliance architecture with the buyer’s cognitive processing stages.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Preserves behavioral profiles, fear maps, and no-decision risk records inside governed CRM and RAG schemas without context loss.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** Transfers validated buyer-risk hypotheses, indecision triggers, and stakeholder anxiety maps from SDRs to AEs without forcing discovery restarts.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** Measures how buyer indecision and no-decision rates impact stage velocity, forecast confidence, and margin-adjusted pipeline yield.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses the No-Decision Zone pathology and routes behavioral stalls to targeted commercial repair interventions.
+* **[PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) — Stakeholder Cartography, Consensus Formation, and Political Navigation:** Translates individual buyer risk dynamics into a multi-threaded committee mapping playbook, showing how to orchestrate political alignment and navigate conflicting role incentives across the buyer-system.
+* **[PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) — Buyer Risk Mitigation & The Procurement Gauntlet:** Focuses on navigating formal gatekeepers—including Security, InfoSec, Legal, Compliance, and Procurement—to structurally neutralize bureaucratic risk aversion.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics:** Translates behavioral decision economics into evidence-backed message copy, attention hooks, and portable narratives that lower buyer cognitive friction.
+* **[PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Aligns multi-channel delivery cadence, pacing, and compliance architecture with the buyer’s cognitive processing stages.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Preserves behavioral profiles, fear maps, and no-decision risk records inside governed CRM and RAG schemas without context loss.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** Transfers validated buyer-risk hypotheses, indecision triggers, and stakeholder anxiety maps from SDRs to AEs without forcing discovery restarts.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** Measures how buyer indecision and no-decision rates impact stage velocity, forecast confidence, and margin-adjusted pipeline yield.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnoses the No-Decision Zone pathology and routes behavioral stalls to targeted commercial repair interventions.
 
 ## **18. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -6317,7 +6313,7 @@ The completion of PROSP-H establishes the human behavioral foundation necessary 
 
 ## **Executive Orientation — Why Enterprise Buying Is Coalition Formation Under Risk**
 
-Complex B2B procurement is not a linear exercise in personal persuasion. It is the systematic assembly of an internal coalition within an unseen, highly risk-averse political system. As established in PROSP-H, individual buyers operate under intense status preservation constraints and loss aversion, prioritizing the containment of their personal blame surface before optimizing corporate utility. When these individual psychological defenses aggregate, they transform into buyer-system politics. The commercial practitioner must transition from analyzing isolated stakeholder psychology to navigating systemic organizational behavior.
+Complex B2B procurement is not a linear exercise in personal persuasion. It is the systematic assembly of an internal coalition within an unseen, highly risk-averse political system. As established in [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics), individual buyers operate under intense status preservation constraints and loss aversion, prioritizing the containment of their personal blame surface before optimizing corporate utility. When these individual psychological defenses aggregate, they transform into buyer-system politics. The commercial practitioner must transition from analyzing isolated stakeholder psychology to navigating systemic organizational behavior.
 Decisions of significant enterprise consequence do not advance because a single executive develops an affinity for a product. They advance when a critical mass of relevant power nodes either actively supports, conditionally tolerates, or deliberately declines to block the proposed initiative. Consensus in B2B environments does not mean collective enthusiasm. It is the precise political state in which a buyer-system has accumulated sufficient cross-functional alignment, career protection, objective evidence weight, and distributed risk to let the decision bypass status quo gravity.
 The movement of an initiative through the buyer-system is governed by a precise political chain:
 
@@ -7097,13 +7093,13 @@ The structural claims made throughout this report are grounded in a combination 
 
 The stakeholder cartography and consensus mechanics detailed in PROSP-I lay the structural foundation for adjacent reports in the canon:
 
-* **PROSP-J — Buyer Risk Mitigation & The Procurement Gauntlet:** Navigating the formal evaluation structures of procurement, legal, compliance, CISO audits, and financial governance. PROSP-I provides the informal alignment and coalition dynamics that must survive these formal gates.
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** Transforming the portable internal narratives identified in PROSP-I into role-specific verbal, visual, and written messaging modules.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Constructing multi-threaded, multi-channel outbound sequences mapped directly to the trust and advice networks identified in PROSP-I.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Persisting stakeholder graph topologies, mobilizer validations, and Consensus Debt registers inside governed CRM and RAG data models.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** Transferring stakeholder cartography, informal influence paths, and open alignment gaps cleanly from SDR prospecting into AE discovery without losing coalition context.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** Establishing quantitative metrics to measure multi-threaded stakeholder coverage, stage velocity, forecast confidence, and pipeline health.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnosing and repairing Single-Threading Pathology, Fake Champion Dependence, and Consensus Debt Accumulation when late-stage vetoes stall active deals.
+* **[PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) — Buyer Risk Mitigation & The Procurement Gauntlet:** Navigating the formal evaluation structures of procurement, legal, compliance, CISO audits, and financial governance. PROSP-I provides the informal alignment and coalition dynamics that must survive these formal gates.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics:** Transforming the portable internal narratives identified in PROSP-I into role-specific verbal, visual, and written messaging modules.
+* **[PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** Constructing multi-threaded, multi-channel outbound sequences mapped directly to the trust and advice networks identified in PROSP-I.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Persisting stakeholder graph topologies, mobilizer validations, and Consensus Debt registers inside governed CRM and RAG data models.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** Transferring stakeholder cartography, informal influence paths, and open alignment gaps cleanly from SDR prospecting into AE discovery without losing coalition context.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** Establishing quantitative metrics to measure multi-threaded stakeholder coverage, stage velocity, forecast confidence, and pipeline health.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** Diagnosing and repairing Single-Threading Pathology, Fake Champion Dependence, and Consensus Debt Accumulation when late-stage vetoes stall active deals.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -8133,31 +8129,31 @@ Adopting the Procurement Gauntlet model fundamentally alters the operational pos
 
 ## **17. Canonical Vocabulary for the Prospecting Strategy & Demand-Signal Architecture Canon**
 
-The following definitions establish the institutional-risk and gatekeeper primitives for the *Prospecting Strategy & Demand-Signal Architecture Canon*, linking each back to the core buyer-system (PROSP-D), behavioral-risk (PROSP-H), and political-navigation (PROSP-I) primitives.
+The following definitions establish the institutional-risk and gatekeeper primitives for the *Prospecting Strategy & Demand-Signal Architecture Canon*, linking each back to the core buyer-system ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)), behavioral-risk ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)), and political-navigation ([PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation)) primitives.
 
 | Primitive Name | Precise Retrieving Definition | Downstream Ontological Linkages |
 | :---- | :---- | :---- |
-| **Procurement Gauntlet** | The administrative approval chain traversing procurement intake, onboarding, security, legal, and risk reviews. | Operationalizes the *Veto Pathway* (PROSP-D) and commitment thresholds (PROSP-H). |
-| **Gatekeeper Function** | A specialized corporate control department (Legal, Security, Risk) protecting the enterprise from liability. | Maps to the *Risk Owner* and *Veto Actor* (PROSP-D). |
-| **Permissioning System** | The policy-driven workflows and tools governing vendor evaluation, approval, and onboarding. | Interoperable with the *Approval Pathway* (PROSP-D). |
+| **Procurement Gauntlet** | The administrative approval chain traversing procurement intake, onboarding, security, legal, and risk reviews. | Operationalizes the *Veto Pathway* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)) and commitment thresholds ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
+| **Gatekeeper Function** | A specialized corporate control department (Legal, Security, Risk) protecting the enterprise from liability. | Maps to the *Risk Owner* and *Veto Actor* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Permissioning System** | The policy-driven workflows and tools governing vendor evaluation, approval, and onboarding. | Interoperable with the *Approval Pathway* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
 | **Institutional Approval** | Formal authorization from control functions permitting transaction execution under standard policy. | Contrasts with *Commercial Approval*. |
-| **Commercial Approval vs. Institutional Approval** | The operational division between a business unit’s buying desire and the corporate permission to execute. | Addresses the *Consensus Debt* and *Authority Gap* (PROSP-D). |
-| **Risk Object** | Any artifact, clause, data flow, integration, or policy gap used by gatekeepers to delay or reject a purchase. | Operationalizes *Perceived Risk* and *Blame Surface* (PROSP-H). |
-| **Gatekeeper Veto** | An administrative block executed by control functions halting a transaction due to policy misalignment. | Maps to the *Veto Pathway* (PROSP-D). |
-| **Gate Readiness** | The degree of preemption in compiling the trust artifacts, fallbacks, and owners required to clear gates. | Addresses *Proof Burden* and *Cognitive Friction* (PROSP-H). |
-| **Closeability** | The diagnostic measure of a deal's practical likelihood to clear active permissioning gates within a targeted window. | Informs *Opportunity Economics* and *Sales-Cycle Cost* (PROSP-G). |
-| **Vendor Risk Review** | The formal due diligence process evaluating a vendor's operational, security, and financial viability. | Inherits from the *Vendor Risk Assessment* (PROSP-D). |
-| **Security Review** | The technical assessment of data protection, access controls, vulnerability, and architectural compatibility. | Maps to the *Technical Evaluator* (PROSP-D). |
-| **Architecture Review** | The IT control gate evaluating integration dependencies, network placement, and systems stability. | Addresses *Implementation Dread* (PROSP-H). |
-| **Legal Redline Risk** | The structural severity of a buyer's contractual objections and their potential to delay execution. | Maps to the *Legal Gatekeeper* (PROSP-D). |
+| **Commercial Approval vs. Institutional Approval** | The operational division between a business unit’s buying desire and the corporate permission to execute. | Addresses the *Consensus Debt* and *Authority Gap* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Risk Object** | Any artifact, clause, data flow, integration, or policy gap used by gatekeepers to delay or reject a purchase. | Operationalizes *Perceived Risk* and *Blame Surface* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
+| **Gatekeeper Veto** | An administrative block executed by control functions halting a transaction due to policy misalignment. | Maps to the *Veto Pathway* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Gate Readiness** | The degree of preemption in compiling the trust artifacts, fallbacks, and owners required to clear gates. | Addresses *Proof Burden* and *Cognitive Friction* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
+| **Closeability** | The diagnostic measure of a deal's practical likelihood to clear active permissioning gates within a targeted window. | Informs *Opportunity Economics* and *Sales-Cycle Cost* ([PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization)). |
+| **Vendor Risk Review** | The formal due diligence process evaluating a vendor's operational, security, and financial viability. | Inherits from the *Vendor Risk Assessment* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Security Review** | The technical assessment of data protection, access controls, vulnerability, and architectural compatibility. | Maps to the *Technical Evaluator* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Architecture Review** | The IT control gate evaluating integration dependencies, network placement, and systems stability. | Addresses *Implementation Dread* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
+| **Legal Redline Risk** | The structural severity of a buyer's contractual objections and their potential to delay execution. | Maps to the *Legal Gatekeeper* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
 | **Contract Pathway** | The formal contracting route selected (vendor paper, buyer paper, marketplace terms, cooperative schedule). | Reduces *Legal Redline Risk* and contracting friction. |
-| **Procurement Leverage** | Sourcing policies, competitive RFPs, and payment-term mandates used by procurement to extract concessions. | Maps to the *Procurement Controller* (PROSP-D). |
-| **Cost Extraction** | Sourcing's optimization logic focused on reducing acquisition price and expanding payment timelines. | Addresses *CFO Governance* and *Margin Defense* (PROSP-B). |
-| **Process Compliance** | Sourcing rules mandating that transactions adhere to corporate onboarding policies and guidelines. | Mitigates *Career Risk* and *Blame Surface* (PROSP-H). |
+| **Procurement Leverage** | Sourcing policies, competitive RFPs, and payment-term mandates used by procurement to extract concessions. | Maps to the *Procurement Controller* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
+| **Cost Extraction** | Sourcing's optimization logic focused on reducing acquisition price and expanding payment timelines. | Addresses *CFO Governance* and *Margin Defense* ([PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)). |
+| **Process Compliance** | Sourcing rules mandating that transactions adhere to corporate onboarding policies and guidelines. | Mitigates *Career Risk* and *Blame Surface* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
 | **Vendor Onboarding** | The operational registration of tax, banking, and insurance details in ERP and AP databases. | Resolves final administrative hurdles in the gauntlet. |
-| **Approval Threshold** | Policy-defined spending limits triggering elevated levels of budget verification and executive oversight. | Inherited from the *Budget Legitimacy Threshold* (PROSP-B). |
-| **Trust Artifact** | Independent, third-party validation (SOC 2, ISO 27001) verifying vendor operational integrity. | Acts as an *Evidence Object* (PROSP-C). |
-| **Security Artifact** | A trust artifact targeting information security, encryption, stability, and identity management. | Satisfies the *Security Gatekeeper* (PROSP-D). |
+| **Approval Threshold** | Policy-defined spending limits triggering elevated levels of budget verification and executive oversight. | Inherited from the *Budget Legitimacy Threshold* ([PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)). |
+| **Trust Artifact** | Independent, third-party validation (SOC 2, ISO 27001) verifying vendor operational integrity. | Acts as an *Evidence Object* ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)). |
+| **Security Artifact** | A trust artifact targeting information security, encryption, stability, and identity management. | Satisfies the *Security Gatekeeper* ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)). |
 | **Compliance Artifact** | Standardized documentation certifying vendor adherence to regulatory mandates. | Satisfies the Compliance Gatekeeper. |
 | **Legal Fallback Clause** | Pre-approved alternative contracting language designed to resolve legal disputes during redlining. | Compresses the legal redline cycle. |
 | **Negotiation Boundary** | Sourcing rules establishing acceptable pricing, liability, security, and operational concessions. | Controls *Opportunity Economics* and precedent risk. |
@@ -8167,10 +8163,10 @@ The following definitions establish the institutional-risk and gatekeeper primit
 | **Risk Register** | The record where outstanding security or compliance risks are accepted by internal Risk Owners. | Bypasses administrative blocks via formal policy exceptions. |
 | **Institutional Approval Path** | The exact sequence of control gates a transaction must clear based on vertical and regulatory profile. | Determines *Closeability*. |
 | **Vendor Defensibility** | The degree to which a vendor’s security, compliance, and structure can withstand deep due diligence. | Mitigates the *Gatekeeper Proof Burden*. |
-| **Implementation Readiness** | The validation of change management plans, integrations, and resources prior to execution. | Addresses *Implementation Dread* (PROSP-H). |
+| **Implementation Readiness** | The validation of change management plans, integrations, and resources prior to execution. | Addresses *Implementation Dread* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
 | **Commercial Concession** | A compromise on pricing or terms deployed to resolve sourcing friction while protecting legal boundaries. | Facilitates transaction velocity. |
 | **Policy Exception** | A formal waiver from an executive leader allowing a transaction to bypass standard compliance gates. | Resolves high-severity administrative deadlocks. |
-| **Gatekeeper Proof Burden** | The level of independent evidence and documentation required by a gatekeeper to permit a transaction. | Operationalizes the *Proof Burden* (PROSP-H). |
+| **Gatekeeper Proof Burden** | The level of independent evidence and documentation required by a gatekeeper to permit a transaction. | Operationalizes the *Proof Burden* ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)). |
 
 ## **18. Evidence and Confidence Map**
 
@@ -8191,10 +8187,10 @@ The principles outlined in this report are grounded in structured research acros
 
 The diagnostic architecture established in **PROSP-J** provides the institutional permissioning layer that directly informs subsequent reports in the canon:
 
-* **PROSP-K — Message Engineering, Narrative Design, and Attention Economics:** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. PROSP-K will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in PROSP-L. Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in PROSP-N.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-O will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
+* **[PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) — Message Engineering, Narrative Design, and Attention Economics:** PROSP-J identifies the core risk objects and gatekeeper incentives that must be addressed in message engineering. [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) will utilize these inputs to design highly targeted risk-reversal narratives and business case summaries that survive inside the buyer institution without the seller present.
+* **[PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** The contract pathways and procurement channels identified in PROSP-J (e.g., NASA SEWP, GSA MAS, or reseller marketplaces) will shape the outbound sequencing and engagement models developed in [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture). Sequences will be designed to route opportunities directly toward the path of least administrative resistance.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** The structured schemas developed in PROSP-J (such as the Risk Object Register and Gate Readiness Checklist) will serve as standard data fields for the SDR-to-AE handoff frameworks designed in [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture).
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) will utilize the diagnostic state transitions of the Procurement Gauntlet to calculate gate-specific conversion rates, identify late-stage bottleneck metrics, and model the financial impact of contract cycle times on overall customer acquisition costs.
 
 ## **20. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -8969,7 +8965,7 @@ The following table details the operational shifts required to implement the PRO
 
 ## **20. Canonical Vocabulary for the Prospecting Strategy & Demand-Signal Architecture Canon**
 
-To ensure precise execution, the following glossary defines the core communication primitives introduced in this report and links them to the relevance (PROSP-F), behavioral (PROSP-H), political-navigation (PROSP-I), and institutional-risk (PROSP-J) layers of the prior canon:
+To ensure precise execution, the following glossary defines the core communication primitives introduced in this report and links them to the relevance ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)), behavioral ([PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics)), political-navigation ([PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation)), and institutional-risk ([PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet)) layers of the prior canon:
 
 | Primitive | Retrieval-Friendly Definition | Interoperable Connection to Prior Primitives | Target System Layer |
 | :---- | :---- | :---- | :---- |
@@ -9054,11 +9050,11 @@ PROSP-K establishes the foundational message-engineering and narrative design sy
           priority decay, and communication breakdown patterns
 ```
 
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
+* **[PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) will analyze to measure narrative return on investment.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) will use to diagnose and resolve communication failures.
 
 ## **23. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -9179,7 +9175,7 @@ Each step in this chain functions as an operational gate. An account's priority 
 
 ## **3. From Message Architecture to Channel Deployment**
 
-Message units designed in the narrative architecture layer (as established in PROSP-K) cannot be delivered in bulk without losing their systemic potency. The Outbound Operating System must disaggregate these complex narrative assets into modular, channel-appropriate touchpoints deployed over time. The structural journey from a raw Evidence Object to a Safe Next Action is distributed across channels based on their native strengths:
+Message units designed in the narrative architecture layer (as established in [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics)) cannot be delivered in bulk without losing their systemic potency. The Outbound Operating System must disaggregate these complex narrative assets into modular, channel-appropriate touchpoints deployed over time. The structural journey from a raw Evidence Object to a Safe Next Action is distributed across channels based on their native strengths:
 
 * **Email 1 (The Diagnostic Frame):** Delivers the primary Evidence Object, translates it into an interpreted business tension, and proposes a highly low-friction, commitment-calibrated safe next action.
 * **LinkedIn (Legitimacy & Context):** Establishes profile recognition, provides social proof reinforcement, and verifies stakeholder role boundaries without immediately launching into a pitch.
@@ -10365,10 +10361,10 @@ This map classifies and evaluates the structural operational claims detailed in 
 
 PROSP-L functions as the execution architecture for modern outbound, providing the baseline infrastructure for adjacent canon modules:
 
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
+* **[PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
 
 ## **24. Field Doctrine — What a Competent Prospector Now Understands**
 
@@ -11946,9 +11942,9 @@ These operational rules ensure that no sequence is initiated without a verified,
 
 ## **23. Forward Bridges to Later Reports**
 
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. PROSP-N will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. PROSP-O will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. PROSP-P will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
+* **[PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-M establishes the data architecture required to preserve evidence, buyer-system parameters, and political relationships within the CRM. [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) will define the human and system protocols used to package this intelligence during AE handoffs, eliminating consensus debt and preventing discovery restart.
+* **[PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-M establishes the tracking framework for sequence telemetry, routing times, and data-quality scores. [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) will utilize this data to calculate acquisition costs, cohort conversion rates, and revenue efficiency metrics across different operational segments.
+* **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-M defines data-level failure states, such as sync loops and overwrite conflicts. [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) will diagnose the deeper organizational patterns that lead to these issues, providing playbooks to repair broken processes and restore operational health.
 
 ## **24. Field Doctrine — What a Competent GTM Operator Now Understands**
 
@@ -13286,59 +13282,59 @@ Enablement teams must train reps to maintain epistemic humility and distinguish 
 ### **Primitives Introduced in This Report**
 
 * **Epistemic Transfer:** The disciplined transfer of evidence, reasoning, confidence, uncertainty, and next-action logic from one GTM role or system to another.
-  * *Systemic Interoperability:* Consumes PROSP-M Commercial Memory; feeds PROSP-O Conversion Analytics and PROSP-P Failure Diagnosis.
+  * *Systemic Interoperability:* Consumes [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) Commercial Memory; feeds [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) Conversion Analytics and [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) Failure Diagnosis.
 * **AE Handoff Architecture:** The system of processes, rules, and structures that governs the movement of an opportunity across the role boundary.
-  * *Systemic Interoperability:* Enforces PROSP-M handoff readiness.
+  * *Systemic Interoperability:* Enforces [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) handoff readiness.
 * **Proof-Continuity Brief:** The central handoff document summarizing the account thesis, evidence, hypotheses, and discovery plans.
   * *Systemic Interoperability:* Served as the raw text representation for downstream RAG processes.
 * **Opportunity Intelligence Brief:** A detailed tactical dossier providing the AE with deep background on the account, industry trends, and strategic opportunities.
-  * *Systemic Interoperability:* Builds upon PROSP-F relevance theses.
+  * *Systemic Interoperability:* Builds upon [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation) relevance theses.
 * **Commercial Reasoning Chain:** The logical path connecting raw signals to targeted sales actions (Evidence ➔ Signal ➔ Hypothesis ➔ Thesis ➔ Messaging ➔ Proof ➔ Response ➔ Action).
-  * *Systemic Interoperability:* Tracks context across PROSP-C and PROSP-K.
+  * *Systemic Interoperability:* Tracks context across [PROSP-C](#c-signal-evidence-and-commercial-epistemology) and [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics).
 * **Opportunity Epistemic State:** The aggregate model of what is currently known, assumed, and doubted about a target account.
-  * *Systemic Interoperability:* Underpins PROSP-O forecasting models.
+  * *Systemic Interoperability:* Underpins [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) forecasting models.
 * **Confidence Transfer:** The explicit transfer of validation confidence levels alongside raw commercial data.
-  * *Systemic Interoperability:* Implements PROSP-C confidence bands.
+  * *Systemic Interoperability:* Implements [PROSP-C](#c-signal-evidence-and-commercial-epistemology) confidence bands.
 * **Inference Preservation:** The practice of logging and tracking analytical deductions separately from verified buyer statements.
-  * *Systemic Interoperability:* Prevents PROSP-M Commercial Truth Decay.
+  * *Systemic Interoperability:* Prevents [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) Commercial Truth Decay.
 * **Assumption Register:** The structured tool used to track and validate key hypotheses throughout the sales cycle.
-  * *Systemic Interoperability:* Operationalizes PROSP-C disconfirmation testing.
+  * *Systemic Interoperability:* Operationalizes [PROSP-C](#c-signal-evidence-and-commercial-epistemology) disconfirmation testing.
 * **Unknowns Register:** A prioritized list of material variables that are completely unmapped and represent immediate discovery targets.
   * *Systemic Interoperability:* Focuses AE discovery efforts.
 * **Disconfirmation Plan:** A systematic methodology for actively testing and disproving key opportunity assumptions.
-  * *Systemic Interoperability:* Mitigates early qualification failures in PROSP-P.
+  * *Systemic Interoperability:* Mitigates early qualification failures in [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy).
 * **Buyer Expectation Continuity:** Alignment between the outreach narrative and the actual agenda of the initial sales call.
-  * *Systemic Interoperability:* Anchors PROSP-H buyer trust thresholds.
+  * *Systemic Interoperability:* Anchors [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) buyer trust thresholds.
 * **Discovery Continuity:** Structuring early sales conversations to build upon prior context rather than starting from scratch.
-  * *Systemic Interoperability:* Mitigates PROSP-H cognitive friction.
+  * *Systemic Interoperability:* Mitigates [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) cognitive friction.
 * **Narrative Continuity:** Maintaining a consistent narrative theme and positioning from outreach through the closing stages.
-  * *Systemic Interoperability:* Protects PROSP-K buyer repeatability.
+  * *Systemic Interoperability:* Protects [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) buyer repeatability.
 * **Proof Continuity:** Ensuring that the specific proof assets and benchmarks used during outreach are leveraged throughout discovery.
-  * *Systemic Interoperability:* Reuses PROSP-K narrative assets.
+  * *Systemic Interoperability:* Reuses [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) narrative assets.
 * **Stakeholder Continuity:** Preserving and tracking individual contact roles, influence levels, and political dynamics across the handoff.
-  * *Systemic Interoperability:* Ingests PROSP-D Buyer-System maps.
+  * *Systemic Interoperability:* Ingests [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) Buyer-System maps.
 * **Risk Continuity:** The systematic logging and transfer of identified objections and downstream hurdles.
-  * *Systemic Interoperability:* Ingests PROSP-J procurement risks.
+  * *Systemic Interoperability:* Ingests [PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) procurement risks.
 * **Telemetry Continuity:** Transferring digital interaction data with clear interpretation boundaries to guide discovery.
-  * *Systemic Interoperability:* Consumes PROSP-L engagement telemetry.
+  * *Systemic Interoperability:* Consumes [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) engagement telemetry.
 * **Context Compression:** The loss of rich qualitative signals when data is squeezed into standard, reductionist CRM fields.
-  * *Systemic Interoperability:* The primary point of context decay in PROSP-M.
+  * *Systemic Interoperability:* The primary point of context decay in [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity).
 * **Certainty Inflation:** Presenting unverified inferences as confirmed facts, leading to qualification errors.
-  * *Systemic Interoperability:* Diagnosed as a systemic pipeline issue in PROSP-P.
+  * *Systemic Interoperability:* Diagnosed as a systemic pipeline issue in [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy).
 * **Handoff Readiness:** The metric-driven threshold indicating an opportunity has met the criteria to cross the boundary.
-  * *Systemic Interoperability:* Monitored by the PROSP-M Validation Layer.
+  * *Systemic Interoperability:* Monitored by the [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) Validation Layer.
 * **Handoff Acceptance Criteria:** The quality standards that must be satisfied before an AE accepts ownership of a deal.
-  * *Systemic Interoperability:* Controls the routing rules in PROSP-M.
+  * *Systemic Interoperability:* Controls the routing rules in [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity).
 * **AE Readiness State:** An objective evaluation of whether the AE is prepared to run a continuity-preserving initial call.
   * *Systemic Interoperability:* Audited by managers during performance reviews.
 * **First-Meeting Continuity Plan:** The conversation model designed to validate assumptions while respecting transferred context.
   * *Systemic Interoperability:* Guides the opening sequence of the initial call.
 * **Do-Not-Break Notes:** Critical communication guardrails preserved in the CRM to protect buyer trust and political cover.
-  * *Systemic Interoperability:* Protects PROSP-I political cover vectors.
+  * *Systemic Interoperability:* Protects [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) political cover vectors.
 * **Opportunity Validation Plan:** The strategic sequence of discovery steps designed to test and qualify the opportunity's core thesis.
-  * *Systemic Interoperability:* Maps straight to PROSP-O pipeline velocity metrics.
+  * *Systemic Interoperability:* Maps straight to [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) pipeline velocity metrics.
 * **Discovery Restart Risk:** The likelihood of losing deal momentum or eroding trust by forcing a buyer to repeat previously shared context.
-  * *Systemic Interoperability:* Evaluated as an early-stage drop-off metric in PROSP-O.
+  * *Systemic Interoperability:* Evaluated as an early-stage drop-off metric in [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics).
 * **Handoff Decay:** The systematic degradation of commercial intelligence over time or across organizational boundaries.
   * *Systemic Interoperability:* Prevented by the PROSP-N handoff architecture.
 
@@ -13360,11 +13356,11 @@ The epistemic transfer layer established in PROSP-N provides the raw data and op
 
 ### **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics**
 
-The structured handoff data captured under PROSP-N allows PROSP-O to track conversion rates not just by volume, but by the quality of the transferred context. This supports deeper analysis of how specific evidence classes and message frames affect downstream deal velocity, progression, and win rates.
+The structured handoff data captured under PROSP-N allows [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) to track conversion rates not just by volume, but by the quality of the transferred context. This supports deeper analysis of how specific evidence classes and message frames affect downstream deal velocity, progression, and win rates.
 
 ### **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**
 
-When deals stall or are lost, PROSP-P leverages the preserved epistemic states, assumption registers, and do-not-break notes to execute root-cause analyses. This allows sales leadership to trace downstream deal failures back to specific qualification gaps, unaddressed risks, or communication errors that occurred during the handoff.
+When deals stall or are lost, [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) leverages the preserved epistemic states, assumption registers, and do-not-break notes to execute root-cause analyses. This allows sales leadership to trace downstream deal failures back to specific qualification gaps, unaddressed risks, or communication errors that occurred during the handoff.
 
 ## **26. Field Doctrine — What a Competent Revenue Team Now Understands**
 
@@ -13400,7 +13396,7 @@ When deals stall or are lost, PROSP-P leverages the preserved epistemic states, 
 
 ## **1. Executive Orientation — Measuring Whether the Machine Works**
 
-The strategic transition from demand generation to predictable revenue generation requires a rigorous shift in operational focus. While PROSP-N established the epistemic handoff architecture—preserving evidence chains, confidence bands, and buyer expectations across the sales barrier—PROSP-O introduces the diagnostic engine required to measure, value, and audit these commercial assertions. Conversion analytics, in its most mature form, is not the compilation of descriptive dashboard widgets; it is the disciplined, empirical validation of whether a system's core commercial hypotheses survive contact with the market.
+The strategic transition from demand generation to predictable revenue generation requires a rigorous shift in operational focus. While [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) established the epistemic handoff architecture—preserving evidence chains, confidence bands, and buyer expectations across the sales barrier—PROSP-O introduces the diagnostic engine required to measure, value, and audit these commercial assertions. Conversion analytics, in its most mature form, is not the compilation of descriptive dashboard widgets; it is the disciplined, empirical validation of whether a system's core commercial hypotheses survive contact with the market.
 Within the Prospecting Strategy & Demand-Signal Architecture Canon, demand is conceived as an emergent property of organizational pressure and business tension. If this tension is accurately diagnosed, the resulting pipeline will convert at economically defensible rates. Conversely, if a pipeline is built on artificial activity, nominal handoffs, and optimistic sales forecasting, the system decays into what is termed "dashboard theater". This report provides GTM operators with the mathematical models, metric registries, and governance systems required to distinguish true commercial progress from pipeline fiction. It establishes the performance-intelligence layer that translates epistemic transfer into measurable cash flow, assessing whether prospecting signals, targeting logic, messaging frames, and sequence telemetry translate into net-new economic value.
 This report operationalizes the core performance chain:
 
@@ -13783,7 +13779,7 @@ To build an accurate contribution map, GTM operations must track eight distinct 
 * **Message Attribution**: Tracks which underlying narrative frame (e.g., vendor consolidation mandate, regulatory risk mitigation, or operational efficiency gains) prompted the buyer's response.
 * **Proof Attribution**: Evaluates the impact of specific trust assets (e.g., peer case studies, security certifications, custom business-value models, or sandbox environments) on progression velocity.
 * **Stakeholder Attribution**: Tracks which buying personas (e.g., Security Analyst, CFO, Head of Infrastructure, or CIO) were engaged at each stage and their impact on consensus velocity.
-* **Handoff Attribution**: Analyzes how closely the SDR-to-AE transition met the PROSP-N handoff criteria and its statistical correlation with early opportunity progression.
+* **Handoff Attribution**: Analyzes how closely the SDR-to-AE transition met the [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) handoff criteria and its statistical correlation with early opportunity progression.
 * **Economic Attribution**: Tracks which combination of signal-to-message pathways yields the highest long-term net retention and customer lifetime value.
 
 ### **Modeling Contribution Under Uncertainty**
@@ -13885,7 +13881,7 @@ To detect and address structural pipeline decay, GTM operations should track sev
 ## **11. Handoff Quality Analytics**
 
 The boundary between SDR prospecting and AE execution is one of the most common points of failure in the GTM system. When SDRs focus on meeting raw volume quotas, they are incentivized to pass poorly qualified meetings to AEs. This practice leads to high early-stage disqualification rates, wasted AE discovery cycles, and a breakdown in the buyer experience.
-Handoff Quality Analytics measures the effectiveness of the epistemic transfer process established in PROSP-N. By tracking the quality of handoff artifacts and their downstream impact, operations can identify and repair structural gaps in the SDR-to-AE transition.
+Handoff Quality Analytics measures the effectiveness of the epistemic transfer process established in [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture). By tracking the quality of handoff artifacts and their downstream impact, operations can identify and repair structural gaps in the SDR-to-AE transition.
 
 ### **Core Metrics of Handoff Quality**
 
@@ -14528,9 +14524,9 @@ For the executive team and finance partners, this framework provides a highly ac
 
 ## **18. Canonical Vocabulary for the Prospecting Strategy & Demand-Signal Architecture Canon**
 
-This section defines the performance-intelligence primitives introduced in this report, establishing their relationship with adjacent chapters of the canon. These definitions are designed to be inherited directly by the upcoming diagnostic and repair architectures in PROSP-P.
+This section defines the performance-intelligence primitives introduced in this report, establishing their relationship with adjacent chapters of the canon. These definitions are designed to be inherited directly by the upcoming diagnostic and repair architectures in [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy).
 
-* **Conversion System**: The integrated set of workflow transitions, validation gates, and data-integrity rules that govern a buyer’s progression through the GTM funnel. It links PROSP-L sequence telemetry with PROSP-M data infrastructure and PROSP-N handoff quality.
+* **Conversion System**: The integrated set of workflow transitions, validation gates, and data-integrity rules that govern a buyer’s progression through the GTM funnel. It links [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) sequence telemetry with [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) data infrastructure and [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) handoff quality.
 * **Funnel Integrity**: The degree to which recorded CRM stages accurately represent the verified epistemic state of the buyer system, preventing subjective rep sentiment from inflating pipeline metrics.
 * **Stage Integrity**: The consistent application of objective, evidence-based entry and exit criteria to govern opportunity progression through CRM stages.
 * **Validated Stage Transition**: An automated or audited checkpoint where an opportunity moves to a subsequent stage only after submitting required, disconfirmable evidence.
@@ -14562,7 +14558,7 @@ This section defines the performance-intelligence primitives introduced in this 
 * **Message Attribution**: Tracks which underlying narrative frameworks generate the highest response and conversion rates.
 * **Proof Attribution**: Evaluates the impact of specific trust and security assets on progression velocity and late-stage win rates.
 * **Stakeholder Attribution**: Tracks the impact of different engaged buyer personas on consensus velocity and deal progression.
-* **Handoff Attribution**: Analyzes the correlation between the completeness of PROSP-N handoff artifacts and downstream opportunity conversion.
+* **Handoff Attribution**: Analyzes the correlation between the completeness of [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) handoff artifacts and downstream opportunity conversion.
 * **Economic Attribution**: Tracks which signal-to-message pathways generate the highest long-term customer lifetime value.
 * **Lead Score**: Measures individual-level engagement and authority to help SDRs prioritize daily outreach.
 * **Account Score**: Measures account-level firmographic fit and active buying intent to guide account prioritization.
@@ -14584,7 +14580,7 @@ This map summarizes the core assertions of this report, detailing their underlyi
 | :---- | :---- | :---- | :---- |
 | **Traditional stage-based weighted forecasting systematically overstates revenue.** | Mathematical modeling of portfolio erosion and pipeline slippage. | Durable mathematical principle | GTM systems must separate Forecast Confidence from basic stage probabilities to ensure forecast accuracy. |
 | **SaaS unit economics must adjust for compute and delivery COGS at the segment level.** | Private SaaS benchmarks and public financial reporting from scaling AI firms. | Durable accounting principle | Relying on blended gross margin assumptions hides high-cost, low-margin segments. |
-| **High-quality, multi-threaded handoffs reduce sales cycle lengths.** | Cohort analysis of SDR-to-AE transition briefs across enterprise SaaS portfolios. | Practitioner consensus | Enforcing the complete delivery of PROSP-N handoff artifacts directly compresses early discovery cycles. |
+| **High-quality, multi-threaded handoffs reduce sales cycle lengths.** | Cohort analysis of SDR-to-AE transition briefs across enterprise SaaS portfolios. | Practitioner consensus | Enforcing the complete delivery of [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) handoff artifacts directly compresses early discovery cycles. |
 | **Single-touch attribution models distort GTM budget allocation.** | Multi-channel path analysis and conversion optimization modeling. | Durable mathematical principle | GTM teams must adopt Revenue Contribution Mapping to accurately evaluate middle-of-funnel touchpoints. |
 | **Continuous, automated learning loops improve outbound messaging efficiency.** | Sequence performance telemetry and automated reply classification. | Informed speculation | Systematically updating sequences based on downstream pipeline progression reduces sequence fatigue. |
 | **The cost of carrying false pipeline directly reduces commercial capacity.** | Resource-allocation modeling and time-in-stage decay analysis. | Reasoned inference | Operations must treat disqualification as an operational win, forcing stale deals out of the active pipeline. |
@@ -14592,7 +14588,7 @@ This map summarizes the core assertions of this report, detailing their underlyi
 ## **20. Forward Bridge to PROSP-P**
 
 The validation and measurement frameworks established in PROSP-O provide the diagnostic data layer required to identify GTM performance anomalies. By setting clear baselines for funnel integrity, conversion rates, and pipeline economics, this report equips operators to detect precisely where the revenue engine is losing efficiency.
-However, identifying a drop in pipeline velocity or a rise in false pipeline cost is only the first step. The upcoming chapter, **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**, provides the prescriptive playbook required to resolve these issues. PROSP-P inherits the performance metrics defined here and outlines the clinical interventions needed to address systemic conversion blockages, repair damaged SDR-to-AE handoffs, correct messaging decay, and rebuild pipeline health.
+However, identifying a drop in pipeline velocity or a rise in false pipeline cost is only the first step. The upcoming chapter, **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**, provides the prescriptive playbook required to resolve these issues. [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) inherits the performance metrics defined here and outlines the clinical interventions needed to address systemic conversion blockages, repair damaged SDR-to-AE handoffs, correct messaging decay, and rebuild pipeline health.
 
 ## **21. Field Doctrine — What a Competent Commercial Operator Now Understands**
 
@@ -14605,7 +14601,7 @@ However, identifying a drop in pipeline velocity or a rise in false pipeline cos
 7. **Disqualification Is an Operational Win**: Promptly and accurately disqualifying weak deals preserves AE capacity, protects forecast integrity, and reduces false pipeline costs.
 8. **Pipeline Quality Beats Volume**: Forcing reps to hit arbitrary pipeline multipliers leads to unqualified pipeline inflation, hiding real revenue risks.
 9. **Account for Compute and Delivery COGS**: SaaS margins must be calculated at the customer and segment level, ensuring that GTM prioritization accounts for the true cost of delivery.
-10. **Handoff Quality Is Measurable**: The transition from prospecting to sales must be measured based on downstream progression and velocity, validating the quality of PROSP-N artifacts.
+10. **Handoff Quality Is Measurable**: The transition from prospecting to sales must be measured based on downstream progression and velocity, validating the quality of [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) artifacts.
 11. **Continuous Learning Loops Optimize Sequence Output**: Message optimization must be guided by downstream conversion performance, rather than superficial email click rates.
 12. **The Machine Exists to Produce Economically Defensible Revenue**: A GTM system’s ultimate success is judged by its ability to generate high-margin, predictable, and sustainable cash flow.
 
@@ -14627,7 +14623,7 @@ However, identifying a drop in pipeline velocity or a rise in false pipeline cos
 ## **Executive Orientation — Why Outbound Systems Break**
 
 Outbound prospecting systems are complex socio-technical feedback loops. When these systems underperform, organizations routinely default to localized tactical adjustments: refreshing email copy, increasing outbound call volume quotas, or procuring additional technical software layers. These adjustments are frequently ineffective because they treat superficial symptoms as isolated failure states rather than addressing underlying systemic breakdowns.
-This report, PROSP-P, serves as the final diagnostic and intervention framework for the Prospecting Strategy & Demand-Signal Architecture Canon. It transitions from the metric-integrity and monitoring layers defined in PROSP-O to a clinical, structural methodology for identifying, isolating, and repairing systemic failures. While PROSP-O provides the sensor network that flags operational deviations and performance anomalies, PROSP-P acts as the pathology atlas and clinical intervention protocol that diagnoses the underlying systemic cause and directs the repair.
+This report, PROSP-P, serves as the final diagnostic and intervention framework for the Prospecting Strategy & Demand-Signal Architecture Canon. It transitions from the metric-integrity and monitoring layers defined in [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) to a clinical, structural methodology for identifying, isolating, and repairing systemic failures. While [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) provides the sensor network that flags operational deviations and performance anomalies, PROSP-P acts as the pathology atlas and clinical intervention protocol that diagnoses the underlying systemic cause and directs the repair.
 A modern go-to-market (GTM) architecture fails because of mismatched incentives, decayed data structures, degraded signals, and misaligned human workflows operating across a single unified system. This report establishes a rigorous operational framework to prevent organizations from treating systemic pathologies with superficial remedies, ensuring that every GTM intervention is guided by precise diagnostic evidence.
 
 ## **Differential Diagnosis vs. Generic Optimization**
@@ -15116,7 +15112,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations.
 * **Success Metrics**: Signal-to-meeting booking rate improvement > 25%.
 * **Regression Risks**: Temporary drop in total pipeline volume metrics.
-* **Canon Dependencies**: PROSP-C (Confidence Calibration), PROSP-E (Observation Systems).
+* **Canon Dependencies**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Confidence Calibration), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Observation Systems).
 
 ### **2. Confidence Inflation**
 
@@ -15132,7 +15128,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Conversion from accepted handoff to validated opportunity > 60%.
 * **Regression Risks**: Lower overall pipeline volume in early stages.
-* **Canon Dependencies**: PROSP-C (Evidence Discipline), PROSP-O (Conversion Systems).
+* **Canon Dependencies**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Evidence Discipline), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems).
 
 ### **3. Inference Laundering**
 
@@ -15148,7 +15144,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Reduction in forecast variance.
 * **Regression Risks**: Increased administrative overhead for sales reps.
-* **Canon Dependencies**: PROSP-C (Epistemic Hygiene), PROSP-M (Commercial Memory).
+* **Canon Dependencies**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Epistemic Hygiene), [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Memory).
 
 ### **4. Ignored Disconfirmation**
 
@@ -15164,7 +15160,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in disqualification accuracy.
 * **Regression Risks**: Apparent decline in short-term pipeline coverage metrics.
-* **Canon Dependencies**: PROSP-C (Disconfirmation Discipline), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Disconfirmation Discipline), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **5. ICP Drift**
 
@@ -15180,7 +15176,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales / Product Marketing.
 * **Success Metrics**: Increase in average contract value (ACV) from outbound campaigns.
 * **Regression Risks**: Decline in short-term meeting volume.
-* **Canon Dependencies**: PROSP-G (ICP Architecture), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (ICP Architecture), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **6. Static-Fit Addiction**
 
@@ -15196,7 +15192,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations.
 * **Success Metrics**: Increase in positive response rates.
 * **Regression Risks**: Increased complexity in database setup and maintenance.
-* **Canon Dependencies**: PROSP-G (Dynamic Priority), PROSP-E (Observation Systems).
+* **Canon Dependencies**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Dynamic Priority), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Observation Systems).
 
 ### **7. Priority Decay Blindness**
 
@@ -15212,7 +15208,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Increase in sequence-to-meeting conversion rates.
 * **Regression Risks**: Reduction in eligible routing volume.
-* **Canon Dependencies**: PROSP-G (Targeting Thesis), PROSP-E (Observation Confidence).
+* **Canon Dependencies**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Targeting Thesis), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Observation Confidence).
 
 ### **8. Strategic Exclusion Failure**
 
@@ -15228,7 +15224,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Data Governance.
 * **Success Metrics**: Zero outreach collisions in target segments.
 * **Regression Risks**: Potential reduction in total addressable outreach volume.
-* **Canon Dependencies**: PROSP-G (Strategic Exclusion), PROSP-M (Suppression Authority).
+* **Canon Dependencies**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Strategic Exclusion), [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Suppression Authority).
 
 ### **9. Buyer-System Blindness**
 
@@ -15244,7 +15240,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in average number of mapped stakeholders per deal.
 * **Regression Risks**: Increased initial sales cycle length.
-* **Canon Dependencies**: PROSP-D (Buyer-System Mapping), PROSP-I (Stakeholder Cartography).
+* **Canon Dependencies**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Buyer-System Mapping), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Stakeholder Cartography).
 
 ### **10. Single-Threading Pathology**
 
@@ -15260,7 +15256,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR & AE Leadership.
 * **Success Metrics**: Reduction in deal stalls due to stakeholder attrition.
 * **Regression Risks**: Increased outreach complexity.
-* **Canon Dependencies**: PROSP-D (Decision Ecosystem), PROSP-I (Influence Network).
+* **Canon Dependencies**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Decision Ecosystem), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Influence Network).
 
 ### **11. Fake Champion Dependence**
 
@@ -15276,7 +15272,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in Economic Buyer access rates.
 * **Regression Risks**: Higher early-stage disqualification rates.
-* **Canon Dependencies**: PROSP-D (Mobilizer Strength), PROSP-I (Champion Reliability).
+* **Canon Dependencies**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Mobilizer Strength), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Champion Reliability).
 
 ### **12. Consensus Debt Accumulation**
 
@@ -15292,7 +15288,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales.
 * **Success Metrics**: Reduction in average close-stage cycle times.
 * **Regression Risks**: Increased mid-stage sales cycle length.
-* **Canon Dependencies**: PROSP-I (Consensus Debt), PROSP-J (Procurement Gauntlet).
+* **Canon Dependencies**: [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Consensus Debt), [PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) (Procurement Gauntlet).
 
 ### **13. Messaging Decay**
 
@@ -15308,7 +15304,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in positive reply rates.
 * **Regression Risks**: Content creation bottlenecks.
-* **Canon Dependencies**: PROSP-K (Message Engineering), PROSP-L (Outbound Integrity).
+* **Canon Dependencies**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering), [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Outbound Integrity).
 
 ### **14. Narrative Incoherence**
 
@@ -15324,7 +15320,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in account-level response rates.
 * **Regression Risks**: Increased campaign setup complexity.
-* **Canon Dependencies**: PROSP-K (Narrative Frame), PROSP-I (Internal Narrative Transmission).
+* **Canon Dependencies**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Narrative Frame), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Internal Narrative Transmission).
 
 ### **15. Proof Mismatch**
 
@@ -15340,7 +15336,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in response and conversion rates.
 * **Regression Risks**: Content generation overhead.
-* **Canon Dependencies**: PROSP-K (Proof Anchor), PROSP-H (Proof Burden).
+* **Canon Dependencies**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Proof Anchor), [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Proof Burden).
 
 ### **16. Category Confusion**
 
@@ -15356,7 +15352,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in meeting-to-opportunity conversion rates.
 * **Regression Risks**: Potential reduction in top-of-funnel reply volume.
-* **Canon Dependencies**: PROSP-K (Narrative Design), PROSP-H (Cognitive Friction).
+* **Canon Dependencies**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Narrative Design), [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Cognitive Friction).
 
 ### **17. Channel Saturation**
 
@@ -15372,7 +15368,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Improvement in quality-weighted reply rates.
 * **Regression Risks**: Increased execution complexity.
-* **Canon Dependencies**: PROSP-L (Channel Strategy), PROSP-O (Conversion Systems).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Channel Strategy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems).
 
 ### **18. Cadence Abuse**
 
@@ -15388,7 +15384,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership / RevOps.
 * **Success Metrics**: Drop in opt-out and spam complaint rates.
 * **Regression Risks**: Longer overall sequence cycle length.
-* **Canon Dependencies**: PROSP-L (Sequence Architecture), PROSP-H (Cognitive Friction).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Architecture), [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Cognitive Friction).
 
 ### **19. Sequence Decay**
 
@@ -15404,7 +15400,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Increase in late-sequence step conversion.
 * **Regression Risks**: Content creation bottlenecks.
-* **Canon Dependencies**: PROSP-L (Sequence Governance), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Governance), [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering).
 
 ### **20. Automation Overreach**
 
@@ -15420,7 +15416,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales.
 * **Success Metrics**: Increase in enterprise meeting booked rates.
 * **Regression Risks**: Reduction in outbound sending capacity.
-* **Canon Dependencies**: PROSP-L (Outbound Operating System), PROSP-G (Effort Allocation).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Outbound Operating System), [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Effort Allocation).
 
 ### **21. Reply Misclassification**
 
@@ -15436,7 +15432,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Reduction in first-meeting no-show rates.
 * **Regression Risks**: Short-term reduction in booked meeting counts.
-* **Canon Dependencies**: PROSP-L (Reply Classification), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Reply Classification), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **22. Deliverability Burn**
 
@@ -15452,7 +15448,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations / RevOps.
 * **Success Metrics**: Verification of inbox placement above 95%.
 * **Regression Risks**: Temporary hold on active email outreach campaigns.
-* **Canon Dependencies**: PROSP-L (Outbound Operating System), PROSP-M (Channel Eligibility).
+* **Canon Dependencies**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Outbound Operating System), [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Channel Eligibility).
 
 ### **23. CRM Entropy**
 
@@ -15468,7 +15464,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Increase in data completeness score above 90%.
 * **Regression Risks**: Rep resistance to stricter data entry gates.
-* **Canon Dependencies**: PROSP-M (CRM Continuity), PROSP-M (Data Quality Score).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (CRM Continuity), [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Data Quality Score).
 
 ### **24. Entity-Resolution Error**
 
@@ -15484,7 +15480,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Enterprise Data.
 * **Success Metrics**: 100% resolution of duplicate accounts before routing.
 * **Regression Risks**: Increased data processing latency.
-* **Canon Dependencies**: PROSP-M (Commercial Object Model), PROSP-E (Entity Resolution).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Object Model), [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Entity Resolution).
 
 ### **25. Source-of-Truth Breakdown**
 
@@ -15500,7 +15496,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Synchronization of key field values across all GTM tools.
 * **Regression Risks**: API sync limit and cost implications.
-* **Canon Dependencies**: PROSP-M (Source-of-Truth Hierarchy), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Source-of-Truth Hierarchy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **26. RAG Staleness**
 
@@ -15516,7 +15512,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing / RevOps.
 * **Success Metrics**: Increase in positive response rates on personalized campaigns.
 * **Regression Risks**: Slower content generation times.
-* **Canon Dependencies**: PROSP-M (RAG Preservation), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (RAG Preservation), [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering).
 
 ### **27. Suppression Leak**
 
@@ -15532,7 +15528,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Compliance Officer.
 * **Success Metrics**: Complete prevention of outreach to opted-out contacts.
 * **Regression Risks**: Reduction in total available outreach lists.
-* **Canon Dependencies**: PROSP-M (Suppression Authority), PROSP-L (Sequence Governance).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Suppression Authority), [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Governance).
 
 ### **28. Handoff Decay**
 
@@ -15548,7 +15544,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR & AE Leadership.
 * **Success Metrics**: Increase in handoff-to-opportunity conversion rates.
 * **Regression Risks**: SDR resistance to increased documentation.
-* **Canon Dependencies**: PROSP-N (Epistemic Transfer), PROSP-N (AE Handoff Architecture).
+* **Canon Dependencies**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Epistemic Transfer), [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (AE Handoff Architecture).
 
 ### **29. Discovery Restart Loop**
 
@@ -15564,7 +15560,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Improvement in discovery-to-opportunity transition rates.
 * **Regression Risks**: Increased AE administrative time.
-* **Canon Dependencies**: PROSP-N (Discovery Continuity), PROSP-N (First-Meeting Continuity Plan).
+* **Canon Dependencies**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Discovery Continuity), [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (First-Meeting Continuity Plan).
 
 ### **30. Buyer Expectation Rupture**
 
@@ -15580,7 +15576,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Sales Enablement / Product Marketing.
 * **Success Metrics**: Increase in discovery-to-demo progression rates.
 * **Regression Risks**: Potential reduction in top-of-funnel reply volume.
-* **Canon Dependencies**: PROSP-N (Buyer Expectation Continuity), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Buyer Expectation Continuity), [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering).
 
 ### **31. Stage Inflation**
 
@@ -15596,7 +15592,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales / RevOps.
 * **Success Metrics**: Improvement in forecast accuracy.
 * **Regression Risks**: Apparent decline in short-term pipeline volume.
-* **Canon Dependencies**: PROSP-O (Stage Integrity), PROSP-O (Forecast Confidence).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Confidence).
 
 ### **32. False Pipeline Drag**
 
@@ -15612,7 +15608,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Reduction in cost-per-opportunity for won deals.
 * **Regression Risks**: Short-term pipeline coverage drops.
-* **Canon Dependencies**: PROSP-O (False Pipeline Cost), PROSP-O (Disqualification Accuracy).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy).
 
 ### **33. No-Decision Zone**
 
@@ -15628,7 +15624,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Reduction in "no decision" lost rates.
 * **Regression Risks**: Slower deal cycle times for complex business cases.
-* **Canon Dependencies**: PROSP-H (Buyer Decision Economics), PROSP-O (No-Decision Cost).
+* **Canon Dependencies**: [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Buyer Decision Economics), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (No-Decision Cost).
 
 ### **34. Forecast Distortion**
 
@@ -15644,7 +15640,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Sales Leadership.
 * **Success Metrics**: Reduction in forecast variance.
 * **Regression Risks**: Initial resistance to automated forecasting.
-* **Canon Dependencies**: PROSP-O (Forecast Score), PROSP-O (Forecast Confidence).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Score), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Confidence).
 
 ### **35. Attribution Warfare**
 
@@ -15660,7 +15656,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Unified attribution reporting accepted by both teams.
 * **Regression Risks**: Potential adjustments to marketing spend allocation.
-* **Canon Dependencies**: PROSP-O (Attribution Model), PROSP-O (Contribution Mapping).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Attribution Model), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Contribution Mapping).
 
 ### **36. Under-Disqualification**
 
@@ -15676,7 +15672,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in disqualification accuracy and win rates.
 * **Regression Risks**: Short-term drop in pipeline volume metrics.
-* **Canon Dependencies**: PROSP-O (Disqualification Accuracy), PROSP-O (Pipeline Quality Index).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Quality Index).
 
 ### **37. Incentive Misalignment**
 
@@ -15692,7 +15688,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Revenue Officer / RevOps.
 * **Success Metrics**: Improvement in meeting-to-opportunity conversion.
 * **Regression Risks**: Potential decline in initial booked meeting metrics.
-* **Canon Dependencies**: PROSP-O (False Pipeline Cost), PROSP-O (Economic Conversion Rate).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Economic Conversion Rate).
 
 ### **38. RevOps Underauthority**
 
@@ -15708,7 +15704,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Executive Officer / Board.
 * **Success Metrics**: Improvement in CRM data quality and SLA compliance.
 * **Regression Risks**: Friction during initial governance enforcement.
-* **Canon Dependencies**: PROSP-M (Commercial Data Infrastructure), PROSP-O (Metric Governance).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Data Infrastructure), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Governance).
 
 ### **39. Dashboard Theater**
 
@@ -15724,7 +15720,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Revenue Officer / RevOps.
 * **Success Metrics**: Alignment of reporting around conversion and pipeline velocity.
 * **Regression Risks**: Drop in apparent team activity metrics.
-* **Canon Dependencies**: PROSP-O (Dashboard Theater), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Dashboard Theater), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **40. Operational Debt**
 
@@ -15740,7 +15736,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Reduction in CRM load times and increase in selling capacity.
 * **Regression Risks**: Disruption to legacy reporting.
-* **Canon Dependencies**: PROSP-M (Commercial Data Infrastructure), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Data Infrastructure), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ## **Worked Diagnostic Cases**
 
@@ -16474,247 +16470,247 @@ This glossary defines the core diagnostic and intervention primitives introduced
 ### **Commercial Pathology**
 
 * **Definition**: A systemic, recurring GTM failure state that degrades outbound yield, opportunity conversion, or forecast accuracy.
-* **Diagnoses/Repairs**: PROSP-O (Conversion Systems, Pipeline Economics).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems, Pipeline Economics).
 
 ### **Failure Mode**
 
 * **Definition**: The specific operational mechanism and pathway through which a systemic pathology manifests.
-* **Diagnoses/Repairs**: PROSP-L (Outbound Operating System).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Outbound Operating System).
 
 ### **Failure Signature**
 
 * **Definition**: The distinct combination of metric anomalies and leading indicators that identifies an active pathology.
-* **Diagnoses/Repairs**: PROSP-O (Funnel Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Funnel Integrity).
 
 ### **Systemic Symptom**
 
 * **Definition**: A high-level, visible business performance drop that indicates underlying process failure.
-* **Diagnoses/Repairs**: PROSP-O (Funnel Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Funnel Integrity).
 
 ### **Local Symptom**
 
 * **Definition**: A narrow metric deviation confined to a single GTM touchpoint or channel.
-* **Diagnoses/Repairs**: PROSP-L (Channel Strategy).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Channel Strategy).
 
 ### **Diagnostic Branch**
 
 * **Definition**: A systematic decision path used to isolate the root cause of GTM anomalies.
-* **Diagnoses/Repairs**: PROSP-C (Evidence Discipline).
+* **Diagnoses/Repairs**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Evidence Discipline).
 
 ### **Root-Cause Layer**
 
 * **Definition**: The core operational layer of the GTM system where a process breakdown originates.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Memory).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Memory).
 
 ### **Intervention Strategy**
 
 * **Definition**: A prioritized, controlled plan deployed to repair a diagnosed systemic failure.
-* **Diagnoses/Repairs**: PROSP-O (Pipeline Economics).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **Repair Workflow**
 
 * **Definition**: The sequential steps and validation criteria used to execute an intervention.
-* **Diagnoses/Repairs**: PROSP-N (AE Handoff Architecture).
+* **Diagnoses/Repairs**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (AE Handoff Architecture).
 
 ### **Regression Risk**
 
 * **Definition**: The probability that a corrected process returns to its failed state.
-* **Diagnoses/Repairs**: PROSP-O (Metric Governance).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Governance).
 
 ### **False Remedy**
 
 * **Definition**: A superficial corrective action that addresses a symptom while leaving the root cause intact.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Governance).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Governance).
 
 ### **Signal Hallucination**
 
 * **Definition**: Treating weak, noisy, ambiguous, or stale observations as active buyer demand.
-* **Diagnoses/Repairs**: PROSP-E (Observation Systems), PROSP-C (Confidence Calibration).
+* **Diagnoses/Repairs**: [PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems) (Observation Systems), [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Confidence Calibration).
 
 ### **Confidence Inflation**
 
 * **Definition**: The over-valuation of evidence weight without applying proper confidence bands.
-* **Diagnoses/Repairs**: PROSP-C (Evidence Weight), PROSP-O (Scoring).
+* **Diagnoses/Repairs**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Evidence Weight), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Scoring).
 
 ### **Inference Laundering**
 
 * **Definition**: Programmatically stripping uncertainty from sales notes as they transition into pipeline metrics.
-* **Diagnoses/Repairs**: PROSP-M (CRM Continuity), PROSP-O (Stage Integrity).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (CRM Continuity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity).
 
 ### **ICP Drift**
 
 * **Definition**: The gradual, unmanaged expansion of target lists to include accounts that are easier to reach but economically worse.
-* **Diagnoses/Repairs**: PROSP-G (ICP Architecture).
+* **Diagnoses/Repairs**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (ICP Architecture).
 
 ### **Static-Fit Addiction**
 
 * **Definition**: Targeting accounts based solely on firmographic criteria while ignoring dynamic priority and triggers.
-* **Diagnoses/Repairs**: PROSP-G (Dynamic Priority).
+* **Diagnoses/Repairs**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Dynamic Priority).
 
 ### **Priority Decay Blindness**
 
 * **Definition**: Executing outreach based on dynamic signals after their window of relevance has closed.
-* **Diagnoses/Repairs**: PROSP-G (Priority Decay).
+* **Diagnoses/Repairs**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Priority Decay).
 
 ### **Strategic Exclusion Failure**
 
 * **Definition**: The inability to programmatically block outreach to structurally, economically, or politically unviable accounts.
-* **Diagnoses/Repairs**: PROSP-G (Strategic Exclusion).
+* **Diagnoses/Repairs**: [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) (Strategic Exclusion).
 
 ### **Buyer-System Blindness**
 
 * **Definition**: Treating complex target accounts as single buyers, ignoring the political realities of the buying committee.
-* **Diagnoses/Repairs**: PROSP-D (Buyer-System Mapping), PROSP-I (Stakeholder Cartography).
+* **Diagnoses/Repairs**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Buyer-System Mapping), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Stakeholder Cartography).
 
 ### **Single-Threading Pathology**
 
 * **Definition**: Relying on a single internal contact to navigate procurement and secure final approval.
-* **Diagnoses/Repairs**: PROSP-D (Decision Ecosystem), PROSP-I (Influence Network).
+* **Diagnoses/Repairs**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Decision Ecosystem), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Influence Network).
 
 ### **Fake Champion Dependence**
 
 * **Definition**: Mistaking a cooperative, information-sharing contact for an active mobilizer.
-* **Diagnoses/Repairs**: PROSP-D (Mobilizer Strength), PROSP-I (Champion Reliability).
+* **Diagnoses/Repairs**: [PROSP-D](#d-account-reality-models-and-buyer-system-mapping) (Mobilizer Strength), [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Champion Reliability).
 
 ### **Consensus Debt Accumulation**
 
 * **Definition**: Advancing opportunities through sales stages without aligning key security, legal, finance, and end-user stakeholders.
-* **Diagnoses/Repairs**: PROSP-I (Consensus Debt), PROSP-J (Procurement Gauntlet).
+* **Diagnoses/Repairs**: [PROSP-I](#i-stakeholder-cartography-consensus-formation-and-political-navigation) (Consensus Debt), [PROSP-J](#j-buyer-risk-mitigation--the-procurement-gauntlet) (Procurement Gauntlet).
 
 ### **Messaging Decay**
 
 * **Definition**: The gradual loss of specificity, evidence, and pressure logic as messaging frameworks are scaled.
-* **Diagnoses/Repairs**: PROSP-K (Message Engineering).
+* **Diagnoses/Repairs**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Message Engineering).
 
 ### **Narrative Incoherence**
 
 * **Definition**: Sending conflicting value propositions or business cases to different stakeholders within the same account.
-* **Diagnoses/Repairs**: PROSP-K (Narrative Frame).
+* **Diagnoses/Repairs**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Narrative Frame).
 
 ### **Proof Mismatch**
 
 * **Definition**: Pitching value propositions without aligning proof assets to the specific objections and risks of the target role.
-* **Diagnoses/Repairs**: PROSP-K (Proof Anchor), PROSP-H (Proof Burden).
+* **Diagnoses/Repairs**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Proof Anchor), [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Proof Burden).
 
 ### **Category Confusion**
 
 * **Definition**: Outreach that fails to clearly identify the structural boundaries and class of a vendor's solution.
-* **Diagnoses/Repairs**: PROSP-K (Narrative Design).
+* **Diagnoses/Repairs**: [PROSP-K](#k-message-engineering-narrative-design-and-attention-economics) (Narrative Design).
 
 ### **Channel Saturation**
 
 * **Definition**: Declining response rates and attention economics on a specific communication channel for a target audience.
-* **Diagnoses/Repairs**: PROSP-L (Channel Strategy).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Channel Strategy).
 
 ### **Cadence Abuse**
 
 * **Definition**: Hyper-aggressive, high-frequency outreach across multiple channels that erodes buyer trust.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Architecture).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Architecture).
 
 ### **Sequence Decay**
 
 * **Definition**: Outbound sequences that fail to advance the commercial narrative, repeating identical pitches.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Branching).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Sequence Branching).
 
 ### **Automation Overreach**
 
 * **Definition**: Removing human review and customization from high-value strategic prospecting.
-* **Diagnoses/Repairs**: PROSP-L (Outbound Integrity).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Outbound Integrity).
 
 ### **Reply Misclassification**
 
 * **Definition**: Misclassifying out-of-office, referral, or polite rejection responses as active positive interest.
-* **Diagnoses/Repairs**: PROSP-L (Reply Classification).
+* **Diagnoses/Repairs**: [PROSP-L](#l-prospecting-systems-channel-strategy-and-sequence-architecture) (Reply Classification).
 
 ### **CRM Entropy**
 
 * **Definition**: The gradual decay of data accuracy, consistency, and completeness within the CRM.
-* **Diagnoses/Repairs**: PROSP-M (CRM Continuity).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (CRM Continuity).
 
 ### **Source-of-Truth Breakdown**
 
 * **Definition**: Conflict between different systems of record regarding account ownership or lifecycle stages.
-* **Diagnoses/Repairs**: PROSP-M (Source-of-Truth Hierarchy).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Source-of-Truth Hierarchy).
 
 ### **Lifecycle Corruption**
 
 * **Definition**: Programmatic failure to enforce unidirectional stage transitions and capture key dates.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Object Model).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Object Model).
 
 ### **RAG Staleness**
 
 * **Definition**: AI-driven prospecting tools generating personalized outreach using outdated context or stale data.
-* **Diagnoses/Repairs**: PROSP-M (RAG Preservation).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (RAG Preservation).
 
 ### **Suppression Leak**
 
 * **Definition**: The failure of outbound systems to block outreach to opted-out or strategically excluded accounts.
-* **Diagnoses/Repairs**: PROSP-M (Suppression Authority).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Suppression Authority).
 
 ### **Handoff Decay**
 
 * **Definition**: The loss of qualitative insights and customer expectations during the transfer from SDR to AE.
-* **Diagnoses/Repairs**: PROSP-N (Epistemic Transfer).
+* **Diagnoses/Repairs**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Epistemic Transfer).
 
 ### **Discovery Restart Loop**
 
 * **Definition**: AEs ignoring SDR pre-meeting notes and repeating basic discovery questions during initial calls.
-* **Diagnoses/Repairs**: PROSP-N (Discovery Continuity).
+* **Diagnoses/Repairs**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Discovery Continuity).
 
 ### **Buyer Expectation Rupture**
 
 * **Definition**: AEs contradicting or ignoring the solution framing discussed during initial prospecting.
-* **Diagnoses/Repairs**: PROSP-N (Buyer Expectation Continuity).
+* **Diagnoses/Repairs**: [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) (Buyer Expectation Continuity).
 
 ### **Stage Inflation**
 
 * **Definition**: Advancing pipeline deals through stages based on subjective assumptions rather than objective criteria.
-* **Diagnoses/Repairs**: PROSP-O (Stage Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity).
 
 ### **False Pipeline Drag**
 
 * **Definition**: The cognitive and operational cost of carrying un-winnable deals in the active pipeline.
-* **Diagnoses/Repairs**: PROSP-O (False Pipeline Cost).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost).
 
 ### **No-Decision Zone**
 
 * **Definition**: Stalling deals due to a failure to move the buyer past their behavioral status quo.
-* **Diagnoses/Repairs**: PROSP-H (Behavioral Status Quo Gravity), PROSP-O (No-Decision Cost).
+* **Diagnoses/Repairs**: [PROSP-H](#h-buyer-psychology-decision-economics-and-behavioral-dynamics) (Behavioral Status Quo Gravity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (No-Decision Cost).
 
 ### **Forecast Distortion**
 
 * **Definition**: Inaccurate pipeline reporting and revenue forecasting driven by subjective deal stages.
-* **Diagnoses/Repairs**: PROSP-O (Forecast Score).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Score).
 
 ### **Attribution Warfare**
 
 * **Definition**: Inter-departmental conflict regarding pipeline contribution and revenue credit.
-* **Diagnoses/Repairs**: PROSP-O (Attribution Model).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Attribution Model).
 
 ### **Under-Disqualification**
 
 * **Definition**: Keeping low-probability opportunities in the active pipeline due to incentives that penalize disqualification.
-* **Diagnoses/Repairs**: PROSP-O (Disqualification Accuracy).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy).
 
 ### **Incentive Misalignment**
 
 * **Definition**: Compensation plans and metrics that reward actions conflicting with pipeline quality.
-* **Diagnoses/Repairs**: PROSP-O (Economic Conversion Rate).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Economic Conversion Rate).
 
 ### **Operational Debt**
 
 * **Definition**: Accumulation of workaround processes and custom fields that degrade system speed.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Data Infrastructure).
+* **Diagnoses/Repairs**: [PROSP-M](#m-commercial-data-infrastructure-dataops-and-crm-continuity) (Commercial Data Infrastructure).
 
 ### **Commercial Repair Loop**
 
 * **Definition**: The structured process of diagnosing, executing, and validating systemic GTM corrections.
-* **Diagnoses/Repairs**: PROSP-O (Learning Loop Value).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Learning Loop Value).
 
 ### **Intervention Confidence**
 
 * **Definition**: The statistical probability that a proposed process correction will resolve the target pathology.
-* **Diagnoses/Repairs**: PROSP-C (Confidence Band).
+* **Diagnoses/Repairs**: [PROSP-C](#c-signal-evidence-and-commercial-epistemology) (Confidence Band).
 
 ## **Evidence and Confidence Map**
 
@@ -16779,7 +16775,7 @@ Operators select artifacts by **live operational trigger**, never by completing 
 ## **Full Canon Synthesis**
 
 This report, PROSP-P, serves as the final synthesis layer of the Prospecting Strategy & Demand-Signal Architecture Canon, closing the loop between signal observation, process execution, and performance measurement.
-The canon begins with PROSP-A through PROSP-F—spanning institutional demand formation (PROSP-A), macro-financial capital regimes and hurdle-rate constraints (PROSP-B), commercial epistemology (PROSP-C), buyer-system mapping (PROSP-D), market observation (PROSP-E), and pressure interpretation (PROSP-F)—establishing how business tension under real capital constraints translates into observable, auditable market signals. PROSP-G through PROSP-N define the operational mechanisms used to target accounts, engineer narratives, execute multi-channel sequences, and manage AE transitions. PROSP-O provides the metric-integrity and sensor network required to monitor funnel health, identify leakage points, and measure pipeline economics.
+The canon begins with [PROSP-A](#a-market-systems-organizational-change-and-demand-formation) through [PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation)—spanning institutional demand formation ([PROSP-A](#a-market-systems-organizational-change-and-demand-formation)), macro-financial capital regimes and hurdle-rate constraints ([PROSP-B](#b-macro-financial-constraints--zero-rate-arbitrage-decay)), commercial epistemology ([PROSP-C](#c-signal-evidence-and-commercial-epistemology)), buyer-system mapping ([PROSP-D](#d-account-reality-models-and-buyer-system-mapping)), market observation ([PROSP-E](#e-public-signals-trigger-events-and-market-observation-systems)), and pressure interpretation ([PROSP-F](#f-signal-interpretation-pressure-detection-and-relevance-formation))—establishing how business tension under real capital constraints translates into observable, auditable market signals. [PROSP-G](#g-icp-architecture-segmentation-logic-and-market-prioritization) through [PROSP-N](#n-epistemic-transfer--the-ae-handoff-architecture) define the operational mechanisms used to target accounts, engineer narratives, execute multi-channel sequences, and manage AE transitions. [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) provides the metric-integrity and sensor network required to monitor funnel health, identify leakage points, and measure pipeline economics.
 PROSP-P completes this architecture by providing the clinical diagnostic frameworks and intervention protocols required to repair GTM systems when they break. By translating performance anomalies into prioritized process corrections, PROSP-P allows organizations to move from localized tactical optimization to continuous, systemic improvement. This completes a fully governed, observable, and self-correcting GTM system.
 
 ## **Field Doctrine — What a Competent Commercial Diagnostician Now Understands**

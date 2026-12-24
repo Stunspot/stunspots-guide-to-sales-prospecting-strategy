@@ -6,7 +6,8 @@
 
 **A model-facing canon for demand-signal architecture, buyer-system mapping, and AI/RAG prospecting reasoning.**
 
-![Status](https://img.shields.io/badge/status-canon_v1.1-darkgreen)
+![Status](https://img.shields.io/badge/status-canon_v1.2-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source Reports](https://img.shields.io/badge/source_reports-16-blue)
 ![Canon Artifacts](https://img.shields.io/badge/canon_artifacts-16-teal)
 ![Compiled Packs](https://img.shields.io/badge/compiled_packs-5-blueviolet)
@@ -56,7 +57,7 @@ Browse the full library:
 Pick the download path that matches how you work:
 
 - **No Git required (full bundle):** Download the [Latest Release archive](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/releases/latest) and extract the `knowledge-packs/` folder.
-- **Individual Markdown packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download only the volume `.md` files you need (`220–335 KB` each).
+- **Individual Markdown packs:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download only the volume `.md` files you need (`232–344 KB` each).
 - **Git clone:** Run `git clone https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy.git` for local search, citation, or custom RAG indexing.
 
 ### 2. Choose the Upload Tier
@@ -65,9 +66,9 @@ The canonical source reports live in [`knowledge-packs/by-report/`](./knowledge-
 
 | Format | Files | Verified Size | Location | Best Use |
 |---|---:|---|---|---|
-| **Compiled packs (Recommended default)** | 5 | 1.35 MB total (`220–335 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Recommended default for ChatGPT Projects, Claude Projects, NotebookLM, and multi-file RAG workspaces; preserves Volumes 1–5 cleanly. |
-| **Source reports (Canonical)** | 16 | 1.35 MB total (`65–135 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical A–P source units; best for granular RAG retrieval, selective single-stage uploads, citation, and editing. |
-| **Omnibus** | 1 | 1.35 MB | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, full-corpus search, or long-context platforms that handle a single `1.35 MB` file cleanly. |
+| **Compiled packs (Recommended default)** | 5 | 1.39 MB total (`232–344 KB` each) | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Recommended default for ChatGPT Projects, Claude Projects, NotebookLM, and multi-file RAG workspaces; preserves Volumes 1–5 cleanly. |
+| **Source reports (Canonical)** | 16 | 1.39 MB total (`69–149 KB` each) | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical A–P source units; best for granular RAG retrieval, selective single-stage uploads, citation, and editing. |
+| **Omnibus** | 1 | 1.39 MB | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, local archive, full-corpus search, or long-context platforms that handle a single `1.39 MB` file cleanly. |
 
 Check your platform's file-size, privacy, and retention rules before uploading. Avoid pasting unredacted customer PII, sensitive CRM exports, or confidential commercial data into unapproved cloud AI tools.
 
@@ -101,7 +102,7 @@ Ask this realistic RevOps/outbound prompt immediately after loading the corpus:
 
 ### 5. Quick Recovery
 
-- **Upload rejected or truncated:** Step down from `Omnibus` (`1.35 MB`, 1 file) → `Compiled Packs` (`220–335 KB` each, 5 files) → `Individual Source Reports` (`65–135 KB` each) for only the volume or stage your task requires.
+- **Upload rejected or truncated:** Step down from `Omnibus` (`1.39 MB`, 1 file) → `Compiled Packs` (`232–344 KB` each, 5 files) → `Individual Source Reports` (`69–149 KB` each) for only the volume or stage your task requires.
 - **Model ignores the canon or falls back to generic sales tips:** Narrow the uploaded files to 1–2 relevant volumes or reports and name the exact report or Canon IDs in your prompt (for example, `PROSP-C` `C-EPI` for signal validation or `PROSP-P` `P-DIA` for outbound failure diagnosis).
 - **Output turns into bureaucratic CRM paperwork:** Instruct the model to apply Report P's Anti-Bureaucracy Rule and Decision-Delta Test—activate only the 3–5 Tier 2 or Tier 3 lenses triggered by the live situation rather than populating all 16 artifacts at once.
 
@@ -109,10 +110,10 @@ Ask this realistic RevOps/outbound prompt immediately after loading the corpus:
 
 ## Corpus Shape
 
-- **16 source reports** (`A`–`P`, `1.35 MB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
+- **16 source reports** (`A`–`P`, `1.39 MB` total) in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
 - **16 unified operational Canon Artifact IDs** (`A-DEM` through `P-DIA`), defined in each owning report and unified in Report P's Registry and Lens-Trigger Routing Matrix
-- **5 compiled packs** (`Vol. 1`–`Vol. 5`, `1.35 MB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 complete omnibus** (`1.35 MB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+- **5 compiled packs** (`Vol. 1`–`Vol. 5`, `1.39 MB` total) in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
+- **1 complete omnibus** (`1.39 MB`) in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
 
 The 16 individual reports in `knowledge-packs/by-report/` are the canonical source authority. If a compiled pack or omnibus ever differs from a source report, the source report wins.
 
@@ -206,7 +207,7 @@ Human readers should expect dense canon prose, not a lightweight sales blog. The
 
 This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a `v1.1` reconciliation, citation-cleaning, and unification pass. That method enables broad structured synthesis across commercial economics, buyer systems, data operations, and failure diagnosis; it does not make every statistic, benchmark, platform threshold, or regulatory summary independently verified, permanently current, or universally applicable.
 
-The `v1.1` status guarantees structural and packaging completeness—all 16 canonical **A–P** reports and all 16 operational Canon Artifact IDs (`A-DEM` through `P-DIA`) are present, unified through Report P's Registry and Lens-Trigger Routing Matrix, and verbatim-compiled into the 5 volume packs and 1 omnibus without drift. It does **not** claim independently audited empirical accuracy on every passage, guaranteed pipeline lift, comparative model benchmarks, or regulatory compliance clearance.
+The `v1.2` status guarantees structural and packaging completeness—all 16 canonical **A–P** reports and all 16 operational Canon Artifact IDs (`A-DEM` through `P-DIA`) are present, unified through Report P's Registry and Lens-Trigger Routing Matrix, and verbatim-compiled into the 5 volume packs and 1 omnibus without drift. It does **not** claim independently audited empirical accuracy on every passage, guaranteed pipeline lift, comparative model benchmarks, or regulatory compliance clearance.
 
 **Reality wins:** treat the Guide as commercial reasoning doctrine and diagnostic reference, not as proof of account demand or guaranteed conversion economics. Verify high-impact claims, conversion assumptions, sender-deliverability rules, and commercial forecasts against live CRM telemetry, primary sources, and real market responses. Whenever verified reality contradicts the canon, reality wins and the canon should be corrected.
 
@@ -218,10 +219,14 @@ If you spot a factual error, stale regulatory or platform rule, broken link, or 
 
 ## Release Metadata, Citation, License, and Support
 
-- **Version:** `1.1` (released `2026-12-22`)
+- **Version:** `1.2` (released `2026-12-24`; v1.1 reconciliation `2026-12-22`)
 - **Author:** Sam “stunspot” Walker / [Collaborative Dynamics](https://www.collaborative-dynamics.com/)
 - **Archive DOI:** [10.5281/zenodo.21039256](https://doi.org/10.5281/zenodo.21039256)
 - **Surfaces:** [GitHub Repository](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy) · [GitHub Pages Site](https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/releases/latest)
 - **Citation:** Cite this repository using [`CITATION.cff`](./CITATION.cff). For reproducible citations, record the commit SHA or release tag, DOI, and access date.
 - **License:** Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker or Collaborative Dynamics.
 - **Support & Governance:** See [Support](./SUPPORT.md), [Contributing](./CONTRIBUTING.md), and [Security](./SECURITY.md) for corrections, contributions, and sensitive-issue handling.
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

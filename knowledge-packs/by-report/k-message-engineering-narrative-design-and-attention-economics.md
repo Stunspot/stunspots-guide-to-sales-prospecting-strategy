@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "K. Message Engineering, Narrative Design, and Attention Economics"
+description: "Evidence-to-language translation: how messages earn attention, lower cognitive friction, and remain defensible inside the buyer-system."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - message
+  - engineering
+  - narrative
+  - design
+  - k-msg
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-j-prg
+    resource: "/j-buyer-risk-mitigation-and-the-procurement-gauntlet.md"
+    title: "J. Buyer Risk Mitigation & The Procurement Gauntlet"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report K (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "K"
+x-cd-artifact-id: "K-MSG"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 3 (H–K): Buyer Navigation, Commercial Influence, and Risk Mitigation"
+---
 # K. Message Engineering, Narrative Design, and Attention Economics
 
 ## **1. Executive Orientation — Why the Canon Now Earns the Right to Speak**
@@ -741,7 +777,7 @@ The following table details the operational shifts required to implement the PRO
 
 ## **20. Canonical Vocabulary for the Prospecting Strategy & Demand-Signal Architecture Canon**
 
-To ensure precise execution, the following glossary defines the core communication primitives introduced in this report and links them to the relevance (PROSP-F), behavioral (PROSP-H), political-navigation (PROSP-I), and institutional-risk (PROSP-J) layers of the prior canon:
+To ensure precise execution, the following glossary defines the core communication primitives introduced in this report and links them to the relevance ([PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md)), behavioral ([PROSP-H](./h-buyer-psychology-decision-economics-and-behavioral-dynamics.md)), political-navigation ([PROSP-I](./i-stakeholder-cartography-consensus-formation-and-political-navigation.md)), and institutional-risk ([PROSP-J](./j-buyer-risk-mitigation-and-the-procurement-gauntlet.md)) layers of the prior canon:
 
 | Primitive | Retrieval-Friendly Definition | Interoperable Connection to Prior Primitives | Target System Layer |
 | :---- | :---- | :---- | :---- |
@@ -826,11 +862,11 @@ PROSP-K establishes the foundational message-engineering and narrative design sy
           priority decay, and communication breakdown patterns
 ```
 
-* **PROSP-L — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that PROSP-L will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that PROSP-O will analyze to measure narrative return on investment.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that PROSP-P will use to diagnose and resolve communication failures.
+* **[PROSP-L](./l-prospecting-systems-channel-strategy-and-sequence-architecture.md) — Prospecting Systems, Channel Strategy, and Sequence Architecture:** PROSP-K provides the modular messaging units and narrative blocks that [PROSP-L](./l-prospecting-systems-channel-strategy-and-sequence-architecture.md) will deploy across various communication channels (e.g., email, phone, social) and sequence structures.
+* **[PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-K's schema structures (e.g., Message Engineering Records) define the data fields, provenance tags, and classification parameters that must be built into CRM, RAG, and RevOps tech stacks.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-K's internal narrative assets and role-safe frames ensure that the strategic focus and consensus built during early outreach are preserved as the deal transitions to Account Executives.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-K defines the message performance metrics (e.g., forwarding rates, downstream gate success) that [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) will analyze to measure narrative return on investment.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-K outlines the structural boundaries of message-to-market fit, providing the baseline parameters that [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) will use to diagnose and resolve communication failures.
 
 ## **23. Field Doctrine — What a Competent Prospector Now Understands**
 

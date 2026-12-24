@@ -1,3 +1,42 @@
+---
+type: Reference
+title: "C. Signal, Evidence, and Commercial Epistemology"
+description: "The distinction between raw events, evidence objects, signal candidates, commercial claims, exponential decay, and action thresholds."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - signal
+  - evidence
+  - commercial
+  - epistemology
+  - c-epi
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-dem
+    resource: "/a-market-systems-organizational-change-and-demand-formation.md"
+    title: "A. Market Systems, Organizational Change, and Demand Formation"
+  - id: canon-b-cap
+    resource: "/b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md"
+    title: "B. Macro-Financial Constraints & Zero-Rate Arbitrage Decay"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-EPI"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 1 (A–D): Foundations of Commercial Reality and Signal"
+---
 # C. Signal, Evidence, and Commercial Epistemology
 
 ## **Executive Orientation — Why Evidence Discipline Determines Prospecting Quality**
@@ -6,8 +45,8 @@ The structural divergence between high-performing and failing go-to-market archi
 In this landscape of hidden-state reasoning, the central challenge is distinguishing genuine commercial opportunity from noise when observing only fragments of an organization's internal reality. The solution lies in a rigorous commercial epistemology that treats prospecting not as a sequence of opportunistic actions, but as a discipline of forming justified commercial beliefs under uncertainty.
 This report establishes the epistemic operating system of prospecting. It inherits and extends the foundational primitives of the commercial canon:
 
-* **PROSP-A (Market Systems, Organizational Change, and Demand Formation)**, which establishes that demand is an institutional state formed only when environmental and institutional pressures are recognized, prioritized, funded, politically protected, and mapped to a plausible path of execution.
-* **PROSP-B (Macro-Financial Constraints & Zero-Rate Arbitrage Decay)**, which establishes that the capital regime dictates what an organization is permitted to want. Priorities must survive CFO-led financial governance, heightened hurdle rates, and compressed payback requirements.
+* **[PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Market Systems, Organizational Change, and Demand Formation)**, which establishes that demand is an institutional state formed only when environmental and institutional pressures are recognized, prioritized, funded, politically protected, and mapped to a plausible path of execution.
+* **[PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Macro-Financial Constraints & Zero-Rate Arbitrage Decay)**, which establishes that the capital regime dictates what an organization is permitted to want. Priorities must survive CFO-led financial governance, heightened hurdle rates, and compressed payback requirements.
 
 Under the current macro regime, characterized by margin defense, spend suppression, and widespread vendor consolidation mandates, arbitrary software purchases are blocked. The average enterprise now manages 305 applications, but 61% of organizations have been forced to cut active projects due to unplanned software cost increases, leading 68% of tech leaders to plan vendor consolidation efforts.
 The commercial reality of an account is a hidden state. Internal priorities, political alignments, budget legitimacy thresholds, and change capacities cannot be directly observed from the outside. Instead, GTM systems must reconstruct these internal states from external traces: regulatory filings, public procurement databases, job postings, technographic changes, first-party web behavior, and third-party intent data.
@@ -830,37 +869,37 @@ By structuring CRM data in this manner, the GTM platform ensures that internal g
 
 To ensure structural durability and logical consistency across all foundational reports, the following epistemic primitives are formally defined:
 
-* **Commercial Epistemology:** The systematic discipline of forming justified commercial beliefs regarding an account's hidden states using incomplete, noisy, and time-sensitive external evidence. *Inherited By:* All subsequent reports. *Governs:* PROSP-A (Latent Demand, Active Demand).
-* **Observable Event:** A discrete, uninterpreted fact or occurrence visible from public, private, behavioral, or financial data streams. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Trigger Event).
-* **Evidence Object:** An observable event that has been structurally captured, timestamped, validated, and cataloged with source attribution. *Inherited By:* PROSP-M. *Governs:* PROSP-A (Signal-Bearing Event).
-* **Signal Candidate:** An evidence object that exhibits potential structural alignment with a hidden commercial state but has not been analyzed against context or base rates. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Commercial Relevance).
-* **Signal-Bearing Evidence:** Enriched evidence that actively changes the probability distribution of a commercially relevant hidden state. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Pain, Business Tension).
-* **Hidden Commercial State:** A commercially relevant condition inside an account—such as priority formation, executive alignment, or budget legitimacy—that cannot be directly observed but can be inferred probabilistically. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Priority, Initiative Ownership).
-* **Inference Chain:** The explicit, documented reasoning path connecting a raw observation to an inferred hidden state and a commercial claim. *Inherited By:* PROSP-N. *Governs:* PROSP-A (Status Quo Gravity).
-* **Commercial Claim:** A structured assertion regarding an account's active pressure, priority, budget, or buying motion. *Inherited By:* PROSP-N. *Governs:* PROSP-A (Active Demand).
-* **Claim Strength:** The logically warranted force of a commercial claim given the quality, proximity, and independence of its supporting evidence. *Inherited By:* PROSP-O. *Governs:* PROSP-A (Political Feasibility).
-* **Confidence Band:** The qualitative calibration tier (Low, Moderate, High, Very High) assigned to a commercial claim. *Inherited By:* PROSP-O. *Governs:* PROSP-B (Hurdle Rate).
-* **Evidence Weight:** The relative strength assigned to an evidence object based on source reliability, proximity, and recency. *Inherited By:* PROSP-M. *Governs:* PROSP-B (CFO Governance).
-* **Source Reliability:** The historical accuracy, authority, and verifiability of a specific reporting channel. *Inherited By:* PROSP-E. *Governs:* PROSP-B (CFO Governance).
-* **Source Proximity:** The direct distance of the reporting channel to the core buying system or decision-making unit. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Executive Mandate).
-* **Evidence Independence:** The degree to which separate evidence objects arise from entirely separate operational activities or causal pathways. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Change Capacity).
-* **Triangulation:** The programmatic process of increasing confidence in a hidden state by combining independent, multi-source evidence objects. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Active Demand).
-* **Corroboration:** Additional, supporting evidence that aligns with a primary hypothesis through compatible mechanisms. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Recognized Tension).
-* **Disconfirmation:** The systematic search for evidence that actively weakens, conflicts with, or falsifies a primary commercial hypothesis. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Status Quo Gravity).
-* **Alternative Hypothesis:** A competing, non-buying explanation that can logically account for the exact same observed events. *Inherited By:* PROSP-D. *Governs:* PROSP-A (Inert Pain).
-* **Base Rate:** The normal, historical frequency of an event or behavior within a designated sector, role, or account profile. *Inherited By:* PROSP-G. *Governs:* PROSP-B (Capital Regime).
-* **False Positive:** Treating an event as a buying signal when the inferred commercial state is entirely absent. *Inherited By:* PROSP-P. *Governs:* PROSP-B (Discretionary Spend Suppression).
-* **False Negative:** Failing to detect or underprioritizing a genuine commercial priority or buying motion. *Inherited By:* PROSP-P. *Governs:* PROSP-A (Active Demand).
-* **Causal Mechanism:** The logical, operational process connecting an observed event to an internal organizational state. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Environmental Pressure).
-* **Correlation Trap:** The error of treating simple association or temporal proximity as causal evidence of a buying state. *Inherited By:* PROSP-P. *Governs:* PROSP-B (Zero-Rate Arbitrage).
-* **Proxy Signal:** An indirect, observable metric that stands in for a harder-to-observe hidden commercial state. *Inherited By:* PROSP-E. *Governs:* PROSP-B (Capital Posture).
-* **Leading Indicator:** Evidence that tends to appear before a commercial state or buying priority becomes fully formed. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Priority Formation).
-* **Lagging Indicator:** Evidence that appears after an internal decision or buying motion has already been initiated or executed. *Inherited By:* PROSP-E. *Governs:* PROSP-A (Active Buying Motion).
-* **Stale Signal:** Enriched evidence whose predictive value has degraded below the action threshold due to time passage. *Inherited By:* PROSP-M. *Governs:* PROSP-B (Arbitrage Decay).
-* **Signal Cluster:** A structured set of independent evidence objects whose combined convergence supports a stronger inference than any single event. *Inherited By:* PROSP-F. *Governs:* PROSP-A (Demand Creation).
-* **Action Threshold:** The minimum confidence rating required to justify the economic cost of a specific GTM outreach action. *Inherited By:* PROSP-O. *Governs:* PROSP-B (Payback Compression).
-* **Epistemic Hygiene:** Disciplined GTM practices that actively preserve uncertainty, separate raw observations from inferences, and prevent unsupported claims. *Inherited By:* PROSP-N. *Governs:* PROSP-M (CRM Continuity).
-* **Evidence Preservation:** The practice of recording and retaining structured evidence objects, source metadata, and confidence parameters in the system of record. *Inherited By:* PROSP-M. *Governs:* PROSP-M (CRM Note Structure).
+* **Commercial Epistemology:** The systematic discipline of forming justified commercial beliefs regarding an account's hidden states using incomplete, noisy, and time-sensitive external evidence. *Inherited By:* All subsequent reports. *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Latent Demand, Active Demand).
+* **Observable Event:** A discrete, uninterpreted fact or occurrence visible from public, private, behavioral, or financial data streams. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Trigger Event).
+* **Evidence Object:** An observable event that has been structurally captured, timestamped, validated, and cataloged with source attribution. *Inherited By:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Signal-Bearing Event).
+* **Signal Candidate:** An evidence object that exhibits potential structural alignment with a hidden commercial state but has not been analyzed against context or base rates. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Commercial Relevance).
+* **Signal-Bearing Evidence:** Enriched evidence that actively changes the probability distribution of a commercially relevant hidden state. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Pain, Business Tension).
+* **Hidden Commercial State:** A commercially relevant condition inside an account—such as priority formation, executive alignment, or budget legitimacy—that cannot be directly observed but can be inferred probabilistically. *Inherited By:* [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Priority, Initiative Ownership).
+* **Inference Chain:** The explicit, documented reasoning path connecting a raw observation to an inferred hidden state and a commercial claim. *Inherited By:* [PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Status Quo Gravity).
+* **Commercial Claim:** A structured assertion regarding an account's active pressure, priority, budget, or buying motion. *Inherited By:* [PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Active Demand).
+* **Claim Strength:** The logically warranted force of a commercial claim given the quality, proximity, and independence of its supporting evidence. *Inherited By:* [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Political Feasibility).
+* **Confidence Band:** The qualitative calibration tier (Low, Moderate, High, Very High) assigned to a commercial claim. *Inherited By:* [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Hurdle Rate).
+* **Evidence Weight:** The relative strength assigned to an evidence object based on source reliability, proximity, and recency. *Inherited By:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (CFO Governance).
+* **Source Reliability:** The historical accuracy, authority, and verifiability of a specific reporting channel. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (CFO Governance).
+* **Source Proximity:** The direct distance of the reporting channel to the core buying system or decision-making unit. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Executive Mandate).
+* **Evidence Independence:** The degree to which separate evidence objects arise from entirely separate operational activities or causal pathways. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Change Capacity).
+* **Triangulation:** The programmatic process of increasing confidence in a hidden state by combining independent, multi-source evidence objects. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Active Demand).
+* **Corroboration:** Additional, supporting evidence that aligns with a primary hypothesis through compatible mechanisms. *Inherited By:* [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Recognized Tension).
+* **Disconfirmation:** The systematic search for evidence that actively weakens, conflicts with, or falsifies a primary commercial hypothesis. *Inherited By:* [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Status Quo Gravity).
+* **Alternative Hypothesis:** A competing, non-buying explanation that can logically account for the exact same observed events. *Inherited By:* [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Inert Pain).
+* **Base Rate:** The normal, historical frequency of an event or behavior within a designated sector, role, or account profile. *Inherited By:* [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Capital Regime).
+* **False Positive:** Treating an event as a buying signal when the inferred commercial state is entirely absent. *Inherited By:* [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Discretionary Spend Suppression).
+* **False Negative:** Failing to detect or underprioritizing a genuine commercial priority or buying motion. *Inherited By:* [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Active Demand).
+* **Causal Mechanism:** The logical, operational process connecting an observed event to an internal organizational state. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Environmental Pressure).
+* **Correlation Trap:** The error of treating simple association or temporal proximity as causal evidence of a buying state. *Inherited By:* [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Zero-Rate Arbitrage).
+* **Proxy Signal:** An indirect, observable metric that stands in for a harder-to-observe hidden commercial state. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Capital Posture).
+* **Leading Indicator:** Evidence that tends to appear before a commercial state or buying priority becomes fully formed. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Priority Formation).
+* **Lagging Indicator:** Evidence that appears after an internal decision or buying motion has already been initiated or executed. *Inherited By:* [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Active Buying Motion).
+* **Stale Signal:** Enriched evidence whose predictive value has degraded below the action threshold due to time passage. *Inherited By:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Arbitrage Decay).
+* **Signal Cluster:** A structured set of independent evidence objects whose combined convergence supports a stronger inference than any single event. *Inherited By:* [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md). *Governs:* [PROSP-A](./a-market-systems-organizational-change-and-demand-formation.md) (Demand Creation).
+* **Action Threshold:** The minimum confidence rating required to justify the economic cost of a specific GTM outreach action. *Inherited By:* [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md). *Governs:* [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Payback Compression).
+* **Epistemic Hygiene:** Disciplined GTM practices that actively preserve uncertainty, separate raw observations from inferences, and prevent unsupported claims. *Inherited By:* [PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md). *Governs:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (CRM Continuity).
+* **Evidence Preservation:** The practice of recording and retaining structured evidence objects, source metadata, and confidence parameters in the system of record. *Inherited By:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md). *Governs:* [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (CRM Note Structure).
 
 ## **Evidence and Confidence Map**
 
@@ -879,14 +918,14 @@ The table below maps the primary GTM claims, their supporting evidence, calibrat
 
 The epistemic engine established in **PROSP-C** provides the reasoning infrastructure for the subsequent operational manuals in this canon:
 
-* **PROSP-D — Account Reality Models and Buyer-System Mapping:** This report will translate inferred hidden commercial states into detailed internal org-charts, political node maps, and cross-functional buyer-committee matrices.
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems:** This manual will detail the technical data engineering workflows, API connections, and scraper architectures required to capture Level 1 Raw Observations at scale.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** This report will focus on the linguistic analysis of earnings calls, corporate filings, and executive interviews to detect early-stage priorities.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** This document will show GTM leaders how to build dynamic, signal-aware Ideal Customer Profiles that automatically shift based on macro capital posture changes.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** This manual will provide the complete database schemas, data pipeline designs, and identity resolution parameters required to implement automated signal triangulation.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** This report will establish the formal communication protocols, verification processes, and software interfaces required to transition validated claims from SDR to AE.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** This manual will map GTM conversion metrics across the calibrated confidence bands and analyze the ROI of GTM execution.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This document will analyze failure modes such as correlation traps, uncalibrated confidence cascades, and CRM database rot.
+* **[PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md) — Account Reality Models and Buyer-System Mapping:** This report will translate inferred hidden commercial states into detailed internal org-charts, political node maps, and cross-functional buyer-committee matrices.
+* **[PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) — Public Signals, Trigger Events, and Market Observation Systems:** This manual will detail the technical data engineering workflows, API connections, and scraper architectures required to capture Level 1 Raw Observations at scale.
+* **[PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) — Signal Interpretation, Pressure Detection, and Relevance Formation:** This report will focus on the linguistic analysis of earnings calls, corporate filings, and executive interviews to detect early-stage priorities.
+* **[PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) — ICP Architecture, Segmentation Logic, and Market Prioritization:** This document will show GTM leaders how to build dynamic, signal-aware Ideal Customer Profiles that automatically shift based on macro capital posture changes.
+* **[PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** This manual will provide the complete database schemas, data pipeline designs, and identity resolution parameters required to implement automated signal triangulation.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** This report will establish the formal communication protocols, verification processes, and software interfaces required to transition validated claims from SDR to AE.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics:** This manual will map GTM conversion metrics across the calibrated confidence bands and analyze the ROI of GTM execution.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** This document will analyze failure modes such as correlation traps, uncalibrated confidence cascades, and CRM database rot.
 
 ## **Field Doctrine — What a Competent Prospector Now Understands**
 

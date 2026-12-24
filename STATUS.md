@@ -1,10 +1,10 @@
 # Status
 
-Version: **1.1**
+Version: **1.2**
 
-Date: **2026-12-22**
+Date: **2026-12-24**
 
-Status: **v1.1 canon overhaul (local maintenance release prepared on `nova/canon-v1.1-overhaul`; awaiting publication review and merge to `main`)**
+Status: **v1.2 public release (OKF v0.3 conformant)**
 
 License: **Creative Commons Attribution 4.0 International (CC BY 4.0)**
 

@@ -1,3 +1,36 @@
+---
+type: Reference
+title: "A. Market Systems, Organizational Change, and Demand Formation"
+description: "Foundational ontology: demand as an institutional state, Category Entry Points, and budget legitimacy."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - market
+  - organizational
+  - change
+  - demand
+  - a-dem
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-DEM"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 1 (A–D): Foundations of Commercial Reality and Signal"
+---
 # A. Market Systems, Organizational Change, and Demand Formation
 *Use Note for RAG: This report is a foundational ontology for the corpus, not a tactical playbook.*
 
@@ -471,28 +504,28 @@ To optimize for Retrieval-Augmented Generation (RAG) ingestion and semantic pars
 
 | Canonical Primitive | Formal Definition | RAG Metadata & Interoperability |
 | :---- | :---- | :---- |
-| **Market Force** | An external, objective environmental condition (macroeconomic, regulatory, competitive, technological, or demographic) that alters the operating parameters of an entire industry sector. | Namespace: Force_External Inherited by: PROSP-B, PROSP-E |
-| **Environmental Pressure** | The physical transmission of an objective Market Force across an individual organization’s boundary, changing its resource volatility or operational throughput. | Namespace: Pressure_Boundary Inherited by: PROSP-C, PROSP-F |
-| **Institutional Pressure** | Environmental pressure that has escalated to strategic significance, registering as a material threat to the organization's historic performance levels. | Namespace: Pressure_Strategic Inherited by: PROSP-D, PROSP-F |
-| **Business Tension** | A formalized, quantified gap between an organization’s current operational state and its required strategic state. | Namespace: Tension_Operational Inherited by: PROSP-D, PROSP-G |
-| **Pain** | Localized, subjective friction, workflow inefficiency, or psychological stress experienced by individual operators or departments. | Namespace: Friction_Subjective Inherited by: PROSP-F, PROSP-G |
-| **Inert Pain** | Localized operational pain that is tolerated indefinitely because it is cushioned by organizational slack and has not been translated into an executive metric. | Namespace: Friction_Inert Inherited by: PROSP-C, PROSP-F |
-| **Priority** | A recognized Business Tension that has successfully competed against alternative projects to secure formal executive attention and resource allocation. | Namespace: Priority_Active Inherited by: PROSP-D, PROSP-G |
-| **Urgency** | The calculated, compounding financial or strategic cost of delaying the resolution of a prioritized business tension. | Namespace: Metric_Temporal_Cost Inherited by: PROSP-C, PROSP-F |
-| **Executive Mandate** | Top-down administrative authority officially attached to resolving a Priority or executing a strategic change within the firm. | Namespace: Authority_TopDown Inherited by: PROSP-D, PROSP-E |
-| **Initiative Ownership** | Operational accountability and formal resource authority assigned to a specific role, committee, or business unit to execute a Prioritized transition. | Namespace: Accountability_Operational Inherited by: PROSP-D, PROSP-F |
-| **Budget Availability** | The general existence of capital or operating funds within an organization's broad financial reserves. | Namespace: Capital_Available Inherited by: PROSP-B, PROSP-C |
-| **Budget Legitimacy** | The formal, CFO-validated authorization to deploy specific capital for a prioritized initiative under an approved investment rationale. | Namespace: Capital_Validated Inherited by: PROSP-B, PROSP-G |
-| **Political Feasibility** | The capacity of an organization's internal buying center to align competing stakeholder interests and resolve role-level threats. | Namespace: Alignment_Political Inherited by: PROSP-D, PROSP-F |
-| **Change Capacity** | The available managerial, technical, and cognitive bandwidth of an organization to absorb transition-related operational disruption. | Namespace: Capacity_Transitional Inherited by: PROSP-D, PROSP-G |
-| **Status Quo Gravity** | The systemic, structural inertia of an organization, encompassing legacy operational habits, contract lock-ins, and individual risk-aversion. | Namespace: Inertia_Systemic Inherited by: PROSP-C, PROSP-D |
-| **Latent Demand** | An institutional state where deep environmental pressure and operational pain exist, but the firm has not yet formalized the tension or initialized search. | Namespace: Demand_Latent Inherited by: PROSP-C, PROSP-F |
-| **Active Demand** | An institutional state where pressure, priority, initiative ownership, budget legitimacy, and search behavior have successfully converged. | Namespace: Demand_Active Inherited by: PROSP-C, PROSP-E |
-| **Demand Creation** | The strategic process of engaging out-of-market accounts to make latent environmental pressure legible, urgent, and aligned with a specific Category Entry Point. | Namespace: GTM_Creation Inherited by: PROSP-F, PROSP-G |
-| **Demand Capture** | The tactical process of identifying, engaging, and converting in-market buying groups who are already executing search and comparison behaviors. | Namespace: GTM_Capture Inherited by: PROSP-E, PROSP-G |
-| **Trigger Event** | An objective, observable occurrence within an account's environment (funding, hiring, restructurings) that may indicate changing conditions. | Namespace: Event_Raw_Observable Inherited by: PROSP-E, PROSP-F |
-| **Signal-Bearing Event** | A highly validated, clustered sequence of observable occurrences that provides high-confidence proof of organizational pressure, priority, or buying motion. | Namespace: Event_Signal_Cluster Inherited by: PROSP-C, PROSP-E |
-| **Commercial Relevance** | The precise alignment between a vendor's distinct operational intervention and the target organization's active pressure points and budget constraints. | Namespace: Fit_Strategic Inherited by: PROSP-F, PROSP-G |
+| **Market Force** | An external, objective environmental condition (macroeconomic, regulatory, competitive, technological, or demographic) that alters the operating parameters of an entire industry sector. | Namespace: Force_External Inherited by: [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md), [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) |
+| **Environmental Pressure** | The physical transmission of an objective Market Force across an individual organization’s boundary, changing its resource volatility or operational throughput. | Namespace: Pressure_Boundary Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Institutional Pressure** | Environmental pressure that has escalated to strategic significance, registering as a material threat to the organization's historic performance levels. | Namespace: Pressure_Strategic Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Business Tension** | A formalized, quantified gap between an organization’s current operational state and its required strategic state. | Namespace: Tension_Operational Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Pain** | Localized, subjective friction, workflow inefficiency, or psychological stress experienced by individual operators or departments. | Namespace: Friction_Subjective Inherited by: [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Inert Pain** | Localized operational pain that is tolerated indefinitely because it is cushioned by organizational slack and has not been translated into an executive metric. | Namespace: Friction_Inert Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Priority** | A recognized Business Tension that has successfully competed against alternative projects to secure formal executive attention and resource allocation. | Namespace: Priority_Active Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Urgency** | The calculated, compounding financial or strategic cost of delaying the resolution of a prioritized business tension. | Namespace: Metric_Temporal_Cost Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Executive Mandate** | Top-down administrative authority officially attached to resolving a Priority or executing a strategic change within the firm. | Namespace: Authority_TopDown Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) |
+| **Initiative Ownership** | Operational accountability and formal resource authority assigned to a specific role, committee, or business unit to execute a Prioritized transition. | Namespace: Accountability_Operational Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Budget Availability** | The general existence of capital or operating funds within an organization's broad financial reserves. | Namespace: Capital_Available Inherited by: [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md), [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md) |
+| **Budget Legitimacy** | The formal, CFO-validated authorization to deploy specific capital for a prioritized initiative under an approved investment rationale. | Namespace: Capital_Validated Inherited by: [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Political Feasibility** | The capacity of an organization's internal buying center to align competing stakeholder interests and resolve role-level threats. | Namespace: Alignment_Political Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Change Capacity** | The available managerial, technical, and cognitive bandwidth of an organization to absorb transition-related operational disruption. | Namespace: Capacity_Transitional Inherited by: [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Status Quo Gravity** | The systemic, structural inertia of an organization, encompassing legacy operational habits, contract lock-ins, and individual risk-aversion. | Namespace: Inertia_Systemic Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md) |
+| **Latent Demand** | An institutional state where deep environmental pressure and operational pain exist, but the firm has not yet formalized the tension or initialized search. | Namespace: Demand_Latent Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Active Demand** | An institutional state where pressure, priority, initiative ownership, budget legitimacy, and search behavior have successfully converged. | Namespace: Demand_Active Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) |
+| **Demand Creation** | The strategic process of engaging out-of-market accounts to make latent environmental pressure legible, urgent, and aligned with a specific Category Entry Point. | Namespace: GTM_Creation Inherited by: [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Demand Capture** | The tactical process of identifying, engaging, and converting in-market buying groups who are already executing search and comparison behaviors. | Namespace: GTM_Capture Inherited by: [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
+| **Trigger Event** | An objective, observable occurrence within an account's environment (funding, hiring, restructurings) that may indicate changing conditions. | Namespace: Event_Raw_Observable Inherited by: [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) |
+| **Signal-Bearing Event** | A highly validated, clustered sequence of observable occurrences that provides high-confidence proof of organizational pressure, priority, or buying motion. | Namespace: Event_Signal_Cluster Inherited by: [PROSP-C](./c-signal-evidence-and-commercial-epistemology.md), [PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) |
+| **Commercial Relevance** | The precise alignment between a vendor's distinct operational intervention and the target organization's active pressure points and budget constraints. | Namespace: Fit_Strategic Inherited by: [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md), [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) |
 
 ## **13. Evidence and Confidence Map**
 
@@ -539,12 +572,12 @@ To make PROSP-A's demand-formation ontology directly executable inside CRM, RAG,
 
 This foundation report provides the conceptual and ontological substrate for the subsequent manuals within the **Prospecting Strategy & Demand-Signal Architecture Canon**:
 
-* **PROSP-B — Macro-Financial Constraints & Zero-Rate Arbitrage Decay**: This manual will analyze how the structural transition away from zero-rate environments (ZIRP) alters corporate balance sheets, compresses SaaS amortization expectations, and redefines how CFOs govern discretionary software expenditures.
-* **PROSP-C — Signal, Evidence, and Commercial Epistemology**: This manual will formalize the computational logic required to ingest, clean, and interpret unstructured data streams, moving from raw events to captured, clustered, and verified signal-bearing events.
-* **PROSP-D — Account Reality Models and Buyer-System Mapping**: This manual will operationalize the structural mapping of complex buying centers, providing playbooks to navigate role-identity threat, identify functional influencers, and establish multi-threaded strategic consensus.
-* **PROSP-E — Public Signals, Trigger Events, and Market Observation Systems**: This manual will construct the technical architectures required to monitor, scrape, and filter public data repositories (regulatory filings, hiring platforms, API updates) for observable institutional changes.
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation**: This manual will detail the copywriting and message-engineering protocols required to translate detected operational pressures into high-conversion outreach copy aligned with specific Category Entry Points.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization**: This manual will detail the mathematical optimization models required to weight, score, and prioritize accounts based on dynamic, pressure-bearing attributes.
+* **[PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) — Macro-Financial Constraints & Zero-Rate Arbitrage Decay**: This manual will analyze how the structural transition away from zero-rate environments (ZIRP) alters corporate balance sheets, compresses SaaS amortization expectations, and redefines how CFOs govern discretionary software expenditures.
+* **[PROSP-C](./c-signal-evidence-and-commercial-epistemology.md) — Signal, Evidence, and Commercial Epistemology**: This manual will formalize the computational logic required to ingest, clean, and interpret unstructured data streams, moving from raw events to captured, clustered, and verified signal-bearing events.
+* **[PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md) — Account Reality Models and Buyer-System Mapping**: This manual will operationalize the structural mapping of complex buying centers, providing playbooks to navigate role-identity threat, identify functional influencers, and establish multi-threaded strategic consensus.
+* **[PROSP-E](./e-public-signals-trigger-events-and-market-observation-systems.md) — Public Signals, Trigger Events, and Market Observation Systems**: This manual will construct the technical architectures required to monitor, scrape, and filter public data repositories (regulatory filings, hiring platforms, API updates) for observable institutional changes.
+* **[PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) — Signal Interpretation, Pressure Detection, and Relevance Formation**: This manual will detail the copywriting and message-engineering protocols required to translate detected operational pressures into high-conversion outreach copy aligned with specific Category Entry Points.
+* **[PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) — ICP Architecture, Segmentation Logic, and Market Prioritization**: This manual will detail the mathematical optimization models required to weight, score, and prioritize accounts based on dynamic, pressure-bearing attributes.
 
 ## **15. Field Doctrine — What a Competent Prospector Now Understands**
 

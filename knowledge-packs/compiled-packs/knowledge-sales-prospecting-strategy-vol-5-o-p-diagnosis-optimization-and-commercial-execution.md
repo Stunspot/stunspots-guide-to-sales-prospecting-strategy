@@ -1,8 +1,6 @@
 # Stunspot's Guide to Sales Prospecting Strategy — Vol. 5 (O–P): Diagnosis, Optimization, and Commercial Execution
 
-> **Version:** v1.1 (2026-12-22) | **Author:** Sam Walker (stunspot), Collaborative Dynamics | **License:** CC BY 4.0
->
-> Compiled standalone knowledge pack covering Reports O through P — conversion systems, pipeline unit economics, performance analytics, failure-mode diagnostics, and the unified 16-artifact canon runtime.
+> **Version:** v1.2 (2026-12-24) | **Author:** Sam Walker (stunspot), Collaborative Dynamics | **License:** CC BY 4.0
 
 **Contents**
 
@@ -15,7 +13,7 @@
 
 ## **1. Executive Orientation — Measuring Whether the Machine Works**
 
-The strategic transition from demand generation to predictable revenue generation requires a rigorous shift in operational focus. While PROSP-N established the epistemic handoff architecture—preserving evidence chains, confidence bands, and buyer expectations across the sales barrier—PROSP-O introduces the diagnostic engine required to measure, value, and audit these commercial assertions. Conversion analytics, in its most mature form, is not the compilation of descriptive dashboard widgets; it is the disciplined, empirical validation of whether a system's core commercial hypotheses survive contact with the market.
+The strategic transition from demand generation to predictable revenue generation requires a rigorous shift in operational focus. While [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) established the epistemic handoff architecture—preserving evidence chains, confidence bands, and buyer expectations across the sales barrier—PROSP-O introduces the diagnostic engine required to measure, value, and audit these commercial assertions. Conversion analytics, in its most mature form, is not the compilation of descriptive dashboard widgets; it is the disciplined, empirical validation of whether a system's core commercial hypotheses survive contact with the market.
 Within the Prospecting Strategy & Demand-Signal Architecture Canon, demand is conceived as an emergent property of organizational pressure and business tension. If this tension is accurately diagnosed, the resulting pipeline will convert at economically defensible rates. Conversely, if a pipeline is built on artificial activity, nominal handoffs, and optimistic sales forecasting, the system decays into what is termed "dashboard theater". This report provides GTM operators with the mathematical models, metric registries, and governance systems required to distinguish true commercial progress from pipeline fiction. It establishes the performance-intelligence layer that translates epistemic transfer into measurable cash flow, assessing whether prospecting signals, targeting logic, messaging frames, and sequence telemetry translate into net-new economic value.
 This report operationalizes the core performance chain:
 
@@ -398,7 +396,7 @@ To build an accurate contribution map, GTM operations must track eight distinct 
 * **Message Attribution**: Tracks which underlying narrative frame (e.g., vendor consolidation mandate, regulatory risk mitigation, or operational efficiency gains) prompted the buyer's response.
 * **Proof Attribution**: Evaluates the impact of specific trust assets (e.g., peer case studies, security certifications, custom business-value models, or sandbox environments) on progression velocity.
 * **Stakeholder Attribution**: Tracks which buying personas (e.g., Security Analyst, CFO, Head of Infrastructure, or CIO) were engaged at each stage and their impact on consensus velocity.
-* **Handoff Attribution**: Analyzes how closely the SDR-to-AE transition met the PROSP-N handoff criteria and its statistical correlation with early opportunity progression.
+* **Handoff Attribution**: Analyzes how closely the SDR-to-AE transition met the [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) handoff criteria and its statistical correlation with early opportunity progression.
 * **Economic Attribution**: Tracks which combination of signal-to-message pathways yields the highest long-term net retention and customer lifetime value.
 
 ### **Modeling Contribution Under Uncertainty**
@@ -500,7 +498,7 @@ To detect and address structural pipeline decay, GTM operations should track sev
 ## **11. Handoff Quality Analytics**
 
 The boundary between SDR prospecting and AE execution is one of the most common points of failure in the GTM system. When SDRs focus on meeting raw volume quotas, they are incentivized to pass poorly qualified meetings to AEs. This practice leads to high early-stage disqualification rates, wasted AE discovery cycles, and a breakdown in the buyer experience.
-Handoff Quality Analytics measures the effectiveness of the epistemic transfer process established in PROSP-N. By tracking the quality of handoff artifacts and their downstream impact, operations can identify and repair structural gaps in the SDR-to-AE transition.
+Handoff Quality Analytics measures the effectiveness of the epistemic transfer process established in [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md). By tracking the quality of handoff artifacts and their downstream impact, operations can identify and repair structural gaps in the SDR-to-AE transition.
 
 ### **Core Metrics of Handoff Quality**
 
@@ -1143,9 +1141,9 @@ For the executive team and finance partners, this framework provides a highly ac
 
 ## **18. Canonical Vocabulary for the Prospecting Strategy & Demand-Signal Architecture Canon**
 
-This section defines the performance-intelligence primitives introduced in this report, establishing their relationship with adjacent chapters of the canon. These definitions are designed to be inherited directly by the upcoming diagnostic and repair architectures in PROSP-P.
+This section defines the performance-intelligence primitives introduced in this report, establishing their relationship with adjacent chapters of the canon. These definitions are designed to be inherited directly by the upcoming diagnostic and repair architectures in [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy).
 
-* **Conversion System**: The integrated set of workflow transitions, validation gates, and data-integrity rules that govern a buyer’s progression through the GTM funnel. It links PROSP-L sequence telemetry with PROSP-M data infrastructure and PROSP-N handoff quality.
+* **Conversion System**: The integrated set of workflow transitions, validation gates, and data-integrity rules that govern a buyer’s progression through the GTM funnel. It links [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) sequence telemetry with [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) data infrastructure and [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) handoff quality.
 * **Funnel Integrity**: The degree to which recorded CRM stages accurately represent the verified epistemic state of the buyer system, preventing subjective rep sentiment from inflating pipeline metrics.
 * **Stage Integrity**: The consistent application of objective, evidence-based entry and exit criteria to govern opportunity progression through CRM stages.
 * **Validated Stage Transition**: An automated or audited checkpoint where an opportunity moves to a subsequent stage only after submitting required, disconfirmable evidence.
@@ -1177,7 +1175,7 @@ This section defines the performance-intelligence primitives introduced in this 
 * **Message Attribution**: Tracks which underlying narrative frameworks generate the highest response and conversion rates.
 * **Proof Attribution**: Evaluates the impact of specific trust and security assets on progression velocity and late-stage win rates.
 * **Stakeholder Attribution**: Tracks the impact of different engaged buyer personas on consensus velocity and deal progression.
-* **Handoff Attribution**: Analyzes the correlation between the completeness of PROSP-N handoff artifacts and downstream opportunity conversion.
+* **Handoff Attribution**: Analyzes the correlation between the completeness of [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) handoff artifacts and downstream opportunity conversion.
 * **Economic Attribution**: Tracks which signal-to-message pathways generate the highest long-term customer lifetime value.
 * **Lead Score**: Measures individual-level engagement and authority to help SDRs prioritize daily outreach.
 * **Account Score**: Measures account-level firmographic fit and active buying intent to guide account prioritization.
@@ -1199,7 +1197,7 @@ This map summarizes the core assertions of this report, detailing their underlyi
 | :---- | :---- | :---- | :---- |
 | **Traditional stage-based weighted forecasting systematically overstates revenue.** | Mathematical modeling of portfolio erosion and pipeline slippage. | Durable mathematical principle | GTM systems must separate Forecast Confidence from basic stage probabilities to ensure forecast accuracy. |
 | **SaaS unit economics must adjust for compute and delivery COGS at the segment level.** | Private SaaS benchmarks and public financial reporting from scaling AI firms. | Durable accounting principle | Relying on blended gross margin assumptions hides high-cost, low-margin segments. |
-| **High-quality, multi-threaded handoffs reduce sales cycle lengths.** | Cohort analysis of SDR-to-AE transition briefs across enterprise SaaS portfolios. | Practitioner consensus | Enforcing the complete delivery of PROSP-N handoff artifacts directly compresses early discovery cycles. |
+| **High-quality, multi-threaded handoffs reduce sales cycle lengths.** | Cohort analysis of SDR-to-AE transition briefs across enterprise SaaS portfolios. | Practitioner consensus | Enforcing the complete delivery of [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) handoff artifacts directly compresses early discovery cycles. |
 | **Single-touch attribution models distort GTM budget allocation.** | Multi-channel path analysis and conversion optimization modeling. | Durable mathematical principle | GTM teams must adopt Revenue Contribution Mapping to accurately evaluate middle-of-funnel touchpoints. |
 | **Continuous, automated learning loops improve outbound messaging efficiency.** | Sequence performance telemetry and automated reply classification. | Informed speculation | Systematically updating sequences based on downstream pipeline progression reduces sequence fatigue. |
 | **The cost of carrying false pipeline directly reduces commercial capacity.** | Resource-allocation modeling and time-in-stage decay analysis. | Reasoned inference | Operations must treat disqualification as an operational win, forcing stale deals out of the active pipeline. |
@@ -1207,7 +1205,7 @@ This map summarizes the core assertions of this report, detailing their underlyi
 ## **20. Forward Bridge to PROSP-P**
 
 The validation and measurement frameworks established in PROSP-O provide the diagnostic data layer required to identify GTM performance anomalies. By setting clear baselines for funnel integrity, conversion rates, and pipeline economics, this report equips operators to detect precisely where the revenue engine is losing efficiency.
-However, identifying a drop in pipeline velocity or a rise in false pipeline cost is only the first step. The upcoming chapter, **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**, provides the prescriptive playbook required to resolve these issues. PROSP-P inherits the performance metrics defined here and outlines the clinical interventions needed to address systemic conversion blockages, repair damaged SDR-to-AE handoffs, correct messaging decay, and rebuild pipeline health.
+However, identifying a drop in pipeline velocity or a rise in false pipeline cost is only the first step. The upcoming chapter, **[PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy**, provides the prescriptive playbook required to resolve these issues. [PROSP-P](#p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy) inherits the performance metrics defined here and outlines the clinical interventions needed to address systemic conversion blockages, repair damaged SDR-to-AE handoffs, correct messaging decay, and rebuild pipeline health.
 
 ## **21. Field Doctrine — What a Competent Commercial Operator Now Understands**
 
@@ -1220,7 +1218,7 @@ However, identifying a drop in pipeline velocity or a rise in false pipeline cos
 7. **Disqualification Is an Operational Win**: Promptly and accurately disqualifying weak deals preserves AE capacity, protects forecast integrity, and reduces false pipeline costs.
 8. **Pipeline Quality Beats Volume**: Forcing reps to hit arbitrary pipeline multipliers leads to unqualified pipeline inflation, hiding real revenue risks.
 9. **Account for Compute and Delivery COGS**: SaaS margins must be calculated at the customer and segment level, ensuring that GTM prioritization accounts for the true cost of delivery.
-10. **Handoff Quality Is Measurable**: The transition from prospecting to sales must be measured based on downstream progression and velocity, validating the quality of PROSP-N artifacts.
+10. **Handoff Quality Is Measurable**: The transition from prospecting to sales must be measured based on downstream progression and velocity, validating the quality of [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) artifacts.
 11. **Continuous Learning Loops Optimize Sequence Output**: Message optimization must be guided by downstream conversion performance, rather than superficial email click rates.
 12. **The Machine Exists to Produce Economically Defensible Revenue**: A GTM system’s ultimate success is judged by its ability to generate high-margin, predictable, and sustainable cash flow.
 
@@ -1242,7 +1240,7 @@ However, identifying a drop in pipeline velocity or a rise in false pipeline cos
 ## **Executive Orientation — Why Outbound Systems Break**
 
 Outbound prospecting systems are complex socio-technical feedback loops. When these systems underperform, organizations routinely default to localized tactical adjustments: refreshing email copy, increasing outbound call volume quotas, or procuring additional technical software layers. These adjustments are frequently ineffective because they treat superficial symptoms as isolated failure states rather than addressing underlying systemic breakdowns.
-This report, PROSP-P, serves as the final diagnostic and intervention framework for the Prospecting Strategy & Demand-Signal Architecture Canon. It transitions from the metric-integrity and monitoring layers defined in PROSP-O to a clinical, structural methodology for identifying, isolating, and repairing systemic failures. While PROSP-O provides the sensor network that flags operational deviations and performance anomalies, PROSP-P acts as the pathology atlas and clinical intervention protocol that diagnoses the underlying systemic cause and directs the repair.
+This report, PROSP-P, serves as the final diagnostic and intervention framework for the Prospecting Strategy & Demand-Signal Architecture Canon. It transitions from the metric-integrity and monitoring layers defined in [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) to a clinical, structural methodology for identifying, isolating, and repairing systemic failures. While [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) provides the sensor network that flags operational deviations and performance anomalies, PROSP-P acts as the pathology atlas and clinical intervention protocol that diagnoses the underlying systemic cause and directs the repair.
 A modern go-to-market (GTM) architecture fails because of mismatched incentives, decayed data structures, degraded signals, and misaligned human workflows operating across a single unified system. This report establishes a rigorous operational framework to prevent organizations from treating systemic pathologies with superficial remedies, ensuring that every GTM intervention is guided by precise diagnostic evidence.
 
 ## **Differential Diagnosis vs. Generic Optimization**
@@ -1731,7 +1729,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations.
 * **Success Metrics**: Signal-to-meeting booking rate improvement > 25%.
 * **Regression Risks**: Temporary drop in total pipeline volume metrics.
-* **Canon Dependencies**: PROSP-C (Confidence Calibration), PROSP-E (Observation Systems).
+* **Canon Dependencies**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Confidence Calibration), [PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md) (Observation Systems).
 
 ### **2. Confidence Inflation**
 
@@ -1747,7 +1745,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Conversion from accepted handoff to validated opportunity > 60%.
 * **Regression Risks**: Lower overall pipeline volume in early stages.
-* **Canon Dependencies**: PROSP-C (Evidence Discipline), PROSP-O (Conversion Systems).
+* **Canon Dependencies**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Evidence Discipline), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems).
 
 ### **3. Inference Laundering**
 
@@ -1763,7 +1761,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Reduction in forecast variance.
 * **Regression Risks**: Increased administrative overhead for sales reps.
-* **Canon Dependencies**: PROSP-C (Epistemic Hygiene), PROSP-M (Commercial Memory).
+* **Canon Dependencies**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Epistemic Hygiene), [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Memory).
 
 ### **4. Ignored Disconfirmation**
 
@@ -1779,7 +1777,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in disqualification accuracy.
 * **Regression Risks**: Apparent decline in short-term pipeline coverage metrics.
-* **Canon Dependencies**: PROSP-C (Disconfirmation Discipline), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Disconfirmation Discipline), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **5. ICP Drift**
 
@@ -1795,7 +1793,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales / Product Marketing.
 * **Success Metrics**: Increase in average contract value (ACV) from outbound campaigns.
 * **Regression Risks**: Decline in short-term meeting volume.
-* **Canon Dependencies**: PROSP-G (ICP Architecture), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (ICP Architecture), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **6. Static-Fit Addiction**
 
@@ -1811,7 +1809,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations.
 * **Success Metrics**: Increase in positive response rates.
 * **Regression Risks**: Increased complexity in database setup and maintenance.
-* **Canon Dependencies**: PROSP-G (Dynamic Priority), PROSP-E (Observation Systems).
+* **Canon Dependencies**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Dynamic Priority), [PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md) (Observation Systems).
 
 ### **7. Priority Decay Blindness**
 
@@ -1827,7 +1825,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Increase in sequence-to-meeting conversion rates.
 * **Regression Risks**: Reduction in eligible routing volume.
-* **Canon Dependencies**: PROSP-G (Targeting Thesis), PROSP-E (Observation Confidence).
+* **Canon Dependencies**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Targeting Thesis), [PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md) (Observation Confidence).
 
 ### **8. Strategic Exclusion Failure**
 
@@ -1843,7 +1841,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Data Governance.
 * **Success Metrics**: Zero outreach collisions in target segments.
 * **Regression Risks**: Potential reduction in total addressable outreach volume.
-* **Canon Dependencies**: PROSP-G (Strategic Exclusion), PROSP-M (Suppression Authority).
+* **Canon Dependencies**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Strategic Exclusion), [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Suppression Authority).
 
 ### **9. Buyer-System Blindness**
 
@@ -1859,7 +1857,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in average number of mapped stakeholders per deal.
 * **Regression Risks**: Increased initial sales cycle length.
-* **Canon Dependencies**: PROSP-D (Buyer-System Mapping), PROSP-I (Stakeholder Cartography).
+* **Canon Dependencies**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Buyer-System Mapping), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Stakeholder Cartography).
 
 ### **10. Single-Threading Pathology**
 
@@ -1875,7 +1873,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR & AE Leadership.
 * **Success Metrics**: Reduction in deal stalls due to stakeholder attrition.
 * **Regression Risks**: Increased outreach complexity.
-* **Canon Dependencies**: PROSP-D (Decision Ecosystem), PROSP-I (Influence Network).
+* **Canon Dependencies**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Decision Ecosystem), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Influence Network).
 
 ### **11. Fake Champion Dependence**
 
@@ -1891,7 +1889,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in Economic Buyer access rates.
 * **Regression Risks**: Higher early-stage disqualification rates.
-* **Canon Dependencies**: PROSP-D (Mobilizer Strength), PROSP-I (Champion Reliability).
+* **Canon Dependencies**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Mobilizer Strength), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Champion Reliability).
 
 ### **12. Consensus Debt Accumulation**
 
@@ -1907,7 +1905,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales.
 * **Success Metrics**: Reduction in average close-stage cycle times.
 * **Regression Risks**: Increased mid-stage sales cycle length.
-* **Canon Dependencies**: PROSP-I (Consensus Debt), PROSP-J (Procurement Gauntlet).
+* **Canon Dependencies**: [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Consensus Debt), [PROSP-J](../by-report/j-buyer-risk-mitigation-and-the-procurement-gauntlet.md) (Procurement Gauntlet).
 
 ### **13. Messaging Decay**
 
@@ -1923,7 +1921,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in positive reply rates.
 * **Regression Risks**: Content creation bottlenecks.
-* **Canon Dependencies**: PROSP-K (Message Engineering), PROSP-L (Outbound Integrity).
+* **Canon Dependencies**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Message Engineering), [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Outbound Integrity).
 
 ### **14. Narrative Incoherence**
 
@@ -1939,7 +1937,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in account-level response rates.
 * **Regression Risks**: Increased campaign setup complexity.
-* **Canon Dependencies**: PROSP-K (Narrative Frame), PROSP-I (Internal Narrative Transmission).
+* **Canon Dependencies**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Narrative Frame), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Internal Narrative Transmission).
 
 ### **15. Proof Mismatch**
 
@@ -1955,7 +1953,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in response and conversion rates.
 * **Regression Risks**: Content generation overhead.
-* **Canon Dependencies**: PROSP-K (Proof Anchor), PROSP-H (Proof Burden).
+* **Canon Dependencies**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Proof Anchor), [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Proof Burden).
 
 ### **16. Category Confusion**
 
@@ -1971,7 +1969,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing.
 * **Success Metrics**: Increase in meeting-to-opportunity conversion rates.
 * **Regression Risks**: Potential reduction in top-of-funnel reply volume.
-* **Canon Dependencies**: PROSP-K (Narrative Design), PROSP-H (Cognitive Friction).
+* **Canon Dependencies**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Narrative Design), [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Cognitive Friction).
 
 ### **17. Channel Saturation**
 
@@ -1987,7 +1985,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Improvement in quality-weighted reply rates.
 * **Regression Risks**: Increased execution complexity.
-* **Canon Dependencies**: PROSP-L (Channel Strategy), PROSP-O (Conversion Systems).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Channel Strategy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems).
 
 ### **18. Cadence Abuse**
 
@@ -2003,7 +2001,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership / RevOps.
 * **Success Metrics**: Drop in opt-out and spam complaint rates.
 * **Regression Risks**: Longer overall sequence cycle length.
-* **Canon Dependencies**: PROSP-L (Sequence Architecture), PROSP-H (Cognitive Friction).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Architecture), [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Cognitive Friction).
 
 ### **19. Sequence Decay**
 
@@ -2019,7 +2017,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Increase in late-sequence step conversion.
 * **Regression Risks**: Content creation bottlenecks.
-* **Canon Dependencies**: PROSP-L (Sequence Governance), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Governance), [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Message Engineering).
 
 ### **20. Automation Overreach**
 
@@ -2035,7 +2033,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales.
 * **Success Metrics**: Increase in enterprise meeting booked rates.
 * **Regression Risks**: Reduction in outbound sending capacity.
-* **Canon Dependencies**: PROSP-L (Outbound Operating System), PROSP-G (Effort Allocation).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Outbound Operating System), [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Effort Allocation).
 
 ### **21. Reply Misclassification**
 
@@ -2051,7 +2049,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR Leadership.
 * **Success Metrics**: Reduction in first-meeting no-show rates.
 * **Regression Risks**: Short-term reduction in booked meeting counts.
-* **Canon Dependencies**: PROSP-L (Reply Classification), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Reply Classification), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **22. Deliverability Burn**
 
@@ -2067,7 +2065,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Marketing Operations / RevOps.
 * **Success Metrics**: Verification of inbox placement above 95%.
 * **Regression Risks**: Temporary hold on active email outreach campaigns.
-* **Canon Dependencies**: PROSP-L (Outbound Operating System), PROSP-M (Channel Eligibility).
+* **Canon Dependencies**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Outbound Operating System), [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Channel Eligibility).
 
 ### **23. CRM Entropy**
 
@@ -2083,7 +2081,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Increase in data completeness score above 90%.
 * **Regression Risks**: Rep resistance to stricter data entry gates.
-* **Canon Dependencies**: PROSP-M (CRM Continuity), PROSP-M (Data Quality Score).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (CRM Continuity), [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Data Quality Score).
 
 ### **24. Entity-Resolution Error**
 
@@ -2099,7 +2097,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Enterprise Data.
 * **Success Metrics**: 100% resolution of duplicate accounts before routing.
 * **Regression Risks**: Increased data processing latency.
-* **Canon Dependencies**: PROSP-M (Commercial Object Model), PROSP-E (Entity Resolution).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Object Model), [PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md) (Entity Resolution).
 
 ### **25. Source-of-Truth Breakdown**
 
@@ -2115,7 +2113,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Synchronization of key field values across all GTM tools.
 * **Regression Risks**: API sync limit and cost implications.
-* **Canon Dependencies**: PROSP-M (Source-of-Truth Hierarchy), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Source-of-Truth Hierarchy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **26. RAG Staleness**
 
@@ -2131,7 +2129,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Product Marketing / RevOps.
 * **Success Metrics**: Increase in positive response rates on personalized campaigns.
 * **Regression Risks**: Slower content generation times.
-* **Canon Dependencies**: PROSP-M (RAG Preservation), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (RAG Preservation), [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Message Engineering).
 
 ### **27. Suppression Leak**
 
@@ -2147,7 +2145,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Compliance Officer.
 * **Success Metrics**: Complete prevention of outreach to opted-out contacts.
 * **Regression Risks**: Reduction in total available outreach lists.
-* **Canon Dependencies**: PROSP-M (Suppression Authority), PROSP-L (Sequence Governance).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Suppression Authority), [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Governance).
 
 ### **28. Handoff Decay**
 
@@ -2163,7 +2161,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: SDR & AE Leadership.
 * **Success Metrics**: Increase in handoff-to-opportunity conversion rates.
 * **Regression Risks**: SDR resistance to increased documentation.
-* **Canon Dependencies**: PROSP-N (Epistemic Transfer), PROSP-N (AE Handoff Architecture).
+* **Canon Dependencies**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Epistemic Transfer), [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (AE Handoff Architecture).
 
 ### **29. Discovery Restart Loop**
 
@@ -2179,7 +2177,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Improvement in discovery-to-opportunity transition rates.
 * **Regression Risks**: Increased AE administrative time.
-* **Canon Dependencies**: PROSP-N (Discovery Continuity), PROSP-N (First-Meeting Continuity Plan).
+* **Canon Dependencies**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Discovery Continuity), [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (First-Meeting Continuity Plan).
 
 ### **30. Buyer Expectation Rupture**
 
@@ -2195,7 +2193,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Sales Enablement / Product Marketing.
 * **Success Metrics**: Increase in discovery-to-demo progression rates.
 * **Regression Risks**: Potential reduction in top-of-funnel reply volume.
-* **Canon Dependencies**: PROSP-N (Buyer Expectation Continuity), PROSP-K (Message Engineering).
+* **Canon Dependencies**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Buyer Expectation Continuity), [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Message Engineering).
 
 ### **31. Stage Inflation**
 
@@ -2211,7 +2209,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: VP of Sales / RevOps.
 * **Success Metrics**: Improvement in forecast accuracy.
 * **Regression Risks**: Apparent decline in short-term pipeline volume.
-* **Canon Dependencies**: PROSP-O (Stage Integrity), PROSP-O (Forecast Confidence).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Confidence).
 
 ### **32. False Pipeline Drag**
 
@@ -2227,7 +2225,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Reduction in cost-per-opportunity for won deals.
 * **Regression Risks**: Short-term pipeline coverage drops.
-* **Canon Dependencies**: PROSP-O (False Pipeline Cost), PROSP-O (Disqualification Accuracy).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy).
 
 ### **33. No-Decision Zone**
 
@@ -2243,7 +2241,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Reduction in "no decision" lost rates.
 * **Regression Risks**: Slower deal cycle times for complex business cases.
-* **Canon Dependencies**: PROSP-H (Buyer Decision Economics), PROSP-O (No-Decision Cost).
+* **Canon Dependencies**: [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Buyer Decision Economics), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (No-Decision Cost).
 
 ### **34. Forecast Distortion**
 
@@ -2259,7 +2257,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps / Sales Leadership.
 * **Success Metrics**: Reduction in forecast variance.
 * **Regression Risks**: Initial resistance to automated forecasting.
-* **Canon Dependencies**: PROSP-O (Forecast Score), PROSP-O (Forecast Confidence).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Score), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Confidence).
 
 ### **35. Attribution Warfare**
 
@@ -2275,7 +2273,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Unified attribution reporting accepted by both teams.
 * **Regression Risks**: Potential adjustments to marketing spend allocation.
-* **Canon Dependencies**: PROSP-O (Attribution Model), PROSP-O (Contribution Mapping).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Attribution Model), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Contribution Mapping).
 
 ### **36. Under-Disqualification**
 
@@ -2291,7 +2289,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: AE Leadership.
 * **Success Metrics**: Increase in disqualification accuracy and win rates.
 * **Regression Risks**: Short-term drop in pipeline volume metrics.
-* **Canon Dependencies**: PROSP-O (Disqualification Accuracy), PROSP-O (Pipeline Quality Index).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Quality Index).
 
 ### **37. Incentive Misalignment**
 
@@ -2307,7 +2305,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Revenue Officer / RevOps.
 * **Success Metrics**: Improvement in meeting-to-opportunity conversion.
 * **Regression Risks**: Potential decline in initial booked meeting metrics.
-* **Canon Dependencies**: PROSP-O (False Pipeline Cost), PROSP-O (Economic Conversion Rate).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Economic Conversion Rate).
 
 ### **38. RevOps Underauthority**
 
@@ -2323,7 +2321,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Executive Officer / Board.
 * **Success Metrics**: Improvement in CRM data quality and SLA compliance.
 * **Regression Risks**: Friction during initial governance enforcement.
-* **Canon Dependencies**: PROSP-M (Commercial Data Infrastructure), PROSP-O (Metric Governance).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Data Infrastructure), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Governance).
 
 ### **39. Dashboard Theater**
 
@@ -2339,7 +2337,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: Chief Revenue Officer / RevOps.
 * **Success Metrics**: Alignment of reporting around conversion and pipeline velocity.
 * **Regression Risks**: Drop in apparent team activity metrics.
-* **Canon Dependencies**: PROSP-O (Dashboard Theater), PROSP-O (Metric Integrity).
+* **Canon Dependencies**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Dashboard Theater), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Integrity).
 
 ### **40. Operational Debt**
 
@@ -2355,7 +2353,7 @@ This section provides standardized, operational indices for forty critical prosp
 * **Owner**: RevOps.
 * **Success Metrics**: Reduction in CRM load times and increase in selling capacity.
 * **Regression Risks**: Disruption to legacy reporting.
-* **Canon Dependencies**: PROSP-M (Commercial Data Infrastructure), PROSP-O (Pipeline Economics).
+* **Canon Dependencies**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Data Infrastructure), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ## **Worked Diagnostic Cases**
 
@@ -3089,247 +3087,247 @@ This glossary defines the core diagnostic and intervention primitives introduced
 ### **Commercial Pathology**
 
 * **Definition**: A systemic, recurring GTM failure state that degrades outbound yield, opportunity conversion, or forecast accuracy.
-* **Diagnoses/Repairs**: PROSP-O (Conversion Systems, Pipeline Economics).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Conversion Systems, Pipeline Economics).
 
 ### **Failure Mode**
 
 * **Definition**: The specific operational mechanism and pathway through which a systemic pathology manifests.
-* **Diagnoses/Repairs**: PROSP-L (Outbound Operating System).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Outbound Operating System).
 
 ### **Failure Signature**
 
 * **Definition**: The distinct combination of metric anomalies and leading indicators that identifies an active pathology.
-* **Diagnoses/Repairs**: PROSP-O (Funnel Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Funnel Integrity).
 
 ### **Systemic Symptom**
 
 * **Definition**: A high-level, visible business performance drop that indicates underlying process failure.
-* **Diagnoses/Repairs**: PROSP-O (Funnel Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Funnel Integrity).
 
 ### **Local Symptom**
 
 * **Definition**: A narrow metric deviation confined to a single GTM touchpoint or channel.
-* **Diagnoses/Repairs**: PROSP-L (Channel Strategy).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Channel Strategy).
 
 ### **Diagnostic Branch**
 
 * **Definition**: A systematic decision path used to isolate the root cause of GTM anomalies.
-* **Diagnoses/Repairs**: PROSP-C (Evidence Discipline).
+* **Diagnoses/Repairs**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Evidence Discipline).
 
 ### **Root-Cause Layer**
 
 * **Definition**: The core operational layer of the GTM system where a process breakdown originates.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Memory).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Memory).
 
 ### **Intervention Strategy**
 
 * **Definition**: A prioritized, controlled plan deployed to repair a diagnosed systemic failure.
-* **Diagnoses/Repairs**: PROSP-O (Pipeline Economics).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Pipeline Economics).
 
 ### **Repair Workflow**
 
 * **Definition**: The sequential steps and validation criteria used to execute an intervention.
-* **Diagnoses/Repairs**: PROSP-N (AE Handoff Architecture).
+* **Diagnoses/Repairs**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (AE Handoff Architecture).
 
 ### **Regression Risk**
 
 * **Definition**: The probability that a corrected process returns to its failed state.
-* **Diagnoses/Repairs**: PROSP-O (Metric Governance).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Metric Governance).
 
 ### **False Remedy**
 
 * **Definition**: A superficial corrective action that addresses a symptom while leaving the root cause intact.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Governance).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Governance).
 
 ### **Signal Hallucination**
 
 * **Definition**: Treating weak, noisy, ambiguous, or stale observations as active buyer demand.
-* **Diagnoses/Repairs**: PROSP-E (Observation Systems), PROSP-C (Confidence Calibration).
+* **Diagnoses/Repairs**: [PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md) (Observation Systems), [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Confidence Calibration).
 
 ### **Confidence Inflation**
 
 * **Definition**: The over-valuation of evidence weight without applying proper confidence bands.
-* **Diagnoses/Repairs**: PROSP-C (Evidence Weight), PROSP-O (Scoring).
+* **Diagnoses/Repairs**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Evidence Weight), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Scoring).
 
 ### **Inference Laundering**
 
 * **Definition**: Programmatically stripping uncertainty from sales notes as they transition into pipeline metrics.
-* **Diagnoses/Repairs**: PROSP-M (CRM Continuity), PROSP-O (Stage Integrity).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (CRM Continuity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity).
 
 ### **ICP Drift**
 
 * **Definition**: The gradual, unmanaged expansion of target lists to include accounts that are easier to reach but economically worse.
-* **Diagnoses/Repairs**: PROSP-G (ICP Architecture).
+* **Diagnoses/Repairs**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (ICP Architecture).
 
 ### **Static-Fit Addiction**
 
 * **Definition**: Targeting accounts based solely on firmographic criteria while ignoring dynamic priority and triggers.
-* **Diagnoses/Repairs**: PROSP-G (Dynamic Priority).
+* **Diagnoses/Repairs**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Dynamic Priority).
 
 ### **Priority Decay Blindness**
 
 * **Definition**: Executing outreach based on dynamic signals after their window of relevance has closed.
-* **Diagnoses/Repairs**: PROSP-G (Priority Decay).
+* **Diagnoses/Repairs**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Priority Decay).
 
 ### **Strategic Exclusion Failure**
 
 * **Definition**: The inability to programmatically block outreach to structurally, economically, or politically unviable accounts.
-* **Diagnoses/Repairs**: PROSP-G (Strategic Exclusion).
+* **Diagnoses/Repairs**: [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Strategic Exclusion).
 
 ### **Buyer-System Blindness**
 
 * **Definition**: Treating complex target accounts as single buyers, ignoring the political realities of the buying committee.
-* **Diagnoses/Repairs**: PROSP-D (Buyer-System Mapping), PROSP-I (Stakeholder Cartography).
+* **Diagnoses/Repairs**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Buyer-System Mapping), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Stakeholder Cartography).
 
 ### **Single-Threading Pathology**
 
 * **Definition**: Relying on a single internal contact to navigate procurement and secure final approval.
-* **Diagnoses/Repairs**: PROSP-D (Decision Ecosystem), PROSP-I (Influence Network).
+* **Diagnoses/Repairs**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Decision Ecosystem), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Influence Network).
 
 ### **Fake Champion Dependence**
 
 * **Definition**: Mistaking a cooperative, information-sharing contact for an active mobilizer.
-* **Diagnoses/Repairs**: PROSP-D (Mobilizer Strength), PROSP-I (Champion Reliability).
+* **Diagnoses/Repairs**: [PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md) (Mobilizer Strength), [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Champion Reliability).
 
 ### **Consensus Debt Accumulation**
 
 * **Definition**: Advancing opportunities through sales stages without aligning key security, legal, finance, and end-user stakeholders.
-* **Diagnoses/Repairs**: PROSP-I (Consensus Debt), PROSP-J (Procurement Gauntlet).
+* **Diagnoses/Repairs**: [PROSP-I](../by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md) (Consensus Debt), [PROSP-J](../by-report/j-buyer-risk-mitigation-and-the-procurement-gauntlet.md) (Procurement Gauntlet).
 
 ### **Messaging Decay**
 
 * **Definition**: The gradual loss of specificity, evidence, and pressure logic as messaging frameworks are scaled.
-* **Diagnoses/Repairs**: PROSP-K (Message Engineering).
+* **Diagnoses/Repairs**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Message Engineering).
 
 ### **Narrative Incoherence**
 
 * **Definition**: Sending conflicting value propositions or business cases to different stakeholders within the same account.
-* **Diagnoses/Repairs**: PROSP-K (Narrative Frame).
+* **Diagnoses/Repairs**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Narrative Frame).
 
 ### **Proof Mismatch**
 
 * **Definition**: Pitching value propositions without aligning proof assets to the specific objections and risks of the target role.
-* **Diagnoses/Repairs**: PROSP-K (Proof Anchor), PROSP-H (Proof Burden).
+* **Diagnoses/Repairs**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Proof Anchor), [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Proof Burden).
 
 ### **Category Confusion**
 
 * **Definition**: Outreach that fails to clearly identify the structural boundaries and class of a vendor's solution.
-* **Diagnoses/Repairs**: PROSP-K (Narrative Design).
+* **Diagnoses/Repairs**: [PROSP-K](../by-report/k-message-engineering-narrative-design-and-attention-economics.md) (Narrative Design).
 
 ### **Channel Saturation**
 
 * **Definition**: Declining response rates and attention economics on a specific communication channel for a target audience.
-* **Diagnoses/Repairs**: PROSP-L (Channel Strategy).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Channel Strategy).
 
 ### **Cadence Abuse**
 
 * **Definition**: Hyper-aggressive, high-frequency outreach across multiple channels that erodes buyer trust.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Architecture).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Architecture).
 
 ### **Sequence Decay**
 
 * **Definition**: Outbound sequences that fail to advance the commercial narrative, repeating identical pitches.
-* **Diagnoses/Repairs**: PROSP-L (Sequence Branching).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Sequence Branching).
 
 ### **Automation Overreach**
 
 * **Definition**: Removing human review and customization from high-value strategic prospecting.
-* **Diagnoses/Repairs**: PROSP-L (Outbound Integrity).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Outbound Integrity).
 
 ### **Reply Misclassification**
 
 * **Definition**: Misclassifying out-of-office, referral, or polite rejection responses as active positive interest.
-* **Diagnoses/Repairs**: PROSP-L (Reply Classification).
+* **Diagnoses/Repairs**: [PROSP-L](../by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md) (Reply Classification).
 
 ### **CRM Entropy**
 
 * **Definition**: The gradual decay of data accuracy, consistency, and completeness within the CRM.
-* **Diagnoses/Repairs**: PROSP-M (CRM Continuity).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (CRM Continuity).
 
 ### **Source-of-Truth Breakdown**
 
 * **Definition**: Conflict between different systems of record regarding account ownership or lifecycle stages.
-* **Diagnoses/Repairs**: PROSP-M (Source-of-Truth Hierarchy).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Source-of-Truth Hierarchy).
 
 ### **Lifecycle Corruption**
 
 * **Definition**: Programmatic failure to enforce unidirectional stage transitions and capture key dates.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Object Model).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Object Model).
 
 ### **RAG Staleness**
 
 * **Definition**: AI-driven prospecting tools generating personalized outreach using outdated context or stale data.
-* **Diagnoses/Repairs**: PROSP-M (RAG Preservation).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (RAG Preservation).
 
 ### **Suppression Leak**
 
 * **Definition**: The failure of outbound systems to block outreach to opted-out or strategically excluded accounts.
-* **Diagnoses/Repairs**: PROSP-M (Suppression Authority).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Suppression Authority).
 
 ### **Handoff Decay**
 
 * **Definition**: The loss of qualitative insights and customer expectations during the transfer from SDR to AE.
-* **Diagnoses/Repairs**: PROSP-N (Epistemic Transfer).
+* **Diagnoses/Repairs**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Epistemic Transfer).
 
 ### **Discovery Restart Loop**
 
 * **Definition**: AEs ignoring SDR pre-meeting notes and repeating basic discovery questions during initial calls.
-* **Diagnoses/Repairs**: PROSP-N (Discovery Continuity).
+* **Diagnoses/Repairs**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Discovery Continuity).
 
 ### **Buyer Expectation Rupture**
 
 * **Definition**: AEs contradicting or ignoring the solution framing discussed during initial prospecting.
-* **Diagnoses/Repairs**: PROSP-N (Buyer Expectation Continuity).
+* **Diagnoses/Repairs**: [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) (Buyer Expectation Continuity).
 
 ### **Stage Inflation**
 
 * **Definition**: Advancing pipeline deals through stages based on subjective assumptions rather than objective criteria.
-* **Diagnoses/Repairs**: PROSP-O (Stage Integrity).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Stage Integrity).
 
 ### **False Pipeline Drag**
 
 * **Definition**: The cognitive and operational cost of carrying un-winnable deals in the active pipeline.
-* **Diagnoses/Repairs**: PROSP-O (False Pipeline Cost).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (False Pipeline Cost).
 
 ### **No-Decision Zone**
 
 * **Definition**: Stalling deals due to a failure to move the buyer past their behavioral status quo.
-* **Diagnoses/Repairs**: PROSP-H (Behavioral Status Quo Gravity), PROSP-O (No-Decision Cost).
+* **Diagnoses/Repairs**: [PROSP-H](../by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md) (Behavioral Status Quo Gravity), [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (No-Decision Cost).
 
 ### **Forecast Distortion**
 
 * **Definition**: Inaccurate pipeline reporting and revenue forecasting driven by subjective deal stages.
-* **Diagnoses/Repairs**: PROSP-O (Forecast Score).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Forecast Score).
 
 ### **Attribution Warfare**
 
 * **Definition**: Inter-departmental conflict regarding pipeline contribution and revenue credit.
-* **Diagnoses/Repairs**: PROSP-O (Attribution Model).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Attribution Model).
 
 ### **Under-Disqualification**
 
 * **Definition**: Keeping low-probability opportunities in the active pipeline due to incentives that penalize disqualification.
-* **Diagnoses/Repairs**: PROSP-O (Disqualification Accuracy).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Disqualification Accuracy).
 
 ### **Incentive Misalignment**
 
 * **Definition**: Compensation plans and metrics that reward actions conflicting with pipeline quality.
-* **Diagnoses/Repairs**: PROSP-O (Economic Conversion Rate).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Economic Conversion Rate).
 
 ### **Operational Debt**
 
 * **Definition**: Accumulation of workaround processes and custom fields that degrade system speed.
-* **Diagnoses/Repairs**: PROSP-M (Commercial Data Infrastructure).
+* **Diagnoses/Repairs**: [PROSP-M](../by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md) (Commercial Data Infrastructure).
 
 ### **Commercial Repair Loop**
 
 * **Definition**: The structured process of diagnosing, executing, and validating systemic GTM corrections.
-* **Diagnoses/Repairs**: PROSP-O (Learning Loop Value).
+* **Diagnoses/Repairs**: [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) (Learning Loop Value).
 
 ### **Intervention Confidence**
 
 * **Definition**: The statistical probability that a proposed process correction will resolve the target pathology.
-* **Diagnoses/Repairs**: PROSP-C (Confidence Band).
+* **Diagnoses/Repairs**: [PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md) (Confidence Band).
 
 ## **Evidence and Confidence Map**
 
@@ -3394,7 +3392,7 @@ Operators select artifacts by **live operational trigger**, never by completing 
 ## **Full Canon Synthesis**
 
 This report, PROSP-P, serves as the final synthesis layer of the Prospecting Strategy & Demand-Signal Architecture Canon, closing the loop between signal observation, process execution, and performance measurement.
-The canon begins with PROSP-A through PROSP-F—spanning institutional demand formation (PROSP-A), macro-financial capital regimes and hurdle-rate constraints (PROSP-B), commercial epistemology (PROSP-C), buyer-system mapping (PROSP-D), market observation (PROSP-E), and pressure interpretation (PROSP-F)—establishing how business tension under real capital constraints translates into observable, auditable market signals. PROSP-G through PROSP-N define the operational mechanisms used to target accounts, engineer narratives, execute multi-channel sequences, and manage AE transitions. PROSP-O provides the metric-integrity and sensor network required to monitor funnel health, identify leakage points, and measure pipeline economics.
+The canon begins with [PROSP-A](../by-report/a-market-systems-organizational-change-and-demand-formation.md) through [PROSP-F](../by-report/f-signal-interpretation-pressure-detection-and-relevance-formation.md)—spanning institutional demand formation ([PROSP-A](../by-report/a-market-systems-organizational-change-and-demand-formation.md)), macro-financial capital regimes and hurdle-rate constraints ([PROSP-B](../by-report/b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md)), commercial epistemology ([PROSP-C](../by-report/c-signal-evidence-and-commercial-epistemology.md)), buyer-system mapping ([PROSP-D](../by-report/d-account-reality-models-and-buyer-system-mapping.md)), market observation ([PROSP-E](../by-report/e-public-signals-trigger-events-and-market-observation-systems.md)), and pressure interpretation ([PROSP-F](../by-report/f-signal-interpretation-pressure-detection-and-relevance-formation.md))—establishing how business tension under real capital constraints translates into observable, auditable market signals. [PROSP-G](../by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md) through [PROSP-N](../by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md) define the operational mechanisms used to target accounts, engineer narratives, execute multi-channel sequences, and manage AE transitions. [PROSP-O](#o-conversion-systems-funnel-economics-and-performance-analytics) provides the metric-integrity and sensor network required to monitor funnel health, identify leakage points, and measure pipeline economics.
 PROSP-P completes this architecture by providing the clinical diagnostic frameworks and intervention protocols required to repair GTM systems when they break. By translating performance anomalies into prioritized process corrections, PROSP-P allows organizations to move from localized tactical optimization to continuous, systemic improvement. This completes a fully governed, observable, and self-correcting GTM system.
 
 ## **Field Doctrine — What a Competent Commercial Diagnostician Now Understands**

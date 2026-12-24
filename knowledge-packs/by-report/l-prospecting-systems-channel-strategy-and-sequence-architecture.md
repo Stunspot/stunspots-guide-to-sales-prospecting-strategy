@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "L. Prospecting Systems, Channel Strategy, and Sequence Architecture"
+description: "Outbound operating design, channel selection, sequencing, domain authentication, and CAN-SPAM/TCPA/GDPR-ePrivacy compliance."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - prospecting
+  - channel
+  - strategy
+  - sequence
+  - l-seq
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-k-msg
+    resource: "/k-message-engineering-narrative-design-and-attention-economics.md"
+    title: "K. Message Engineering, Narrative Design, and Attention Economics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (12 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-SEQ"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 4 (L–N): Pipeline Systems, Outbound Operations, and Epistemic Transfer"
+---
 # L. Prospecting Systems, Channel Strategy, and Sequence Architecture
 
 ## **1. Executive Orientation — Why Prospecting Is an Operating System, Not a Cadence**
@@ -87,7 +123,7 @@ Each step in this chain functions as an operational gate. An account's priority 
 
 ## **3. From Message Architecture to Channel Deployment**
 
-Message units designed in the narrative architecture layer (as established in PROSP-K) cannot be delivered in bulk without losing their systemic potency. The Outbound Operating System must disaggregate these complex narrative assets into modular, channel-appropriate touchpoints deployed over time. The structural journey from a raw Evidence Object to a Safe Next Action is distributed across channels based on their native strengths:
+Message units designed in the narrative architecture layer (as established in [PROSP-K](./k-message-engineering-narrative-design-and-attention-economics.md)) cannot be delivered in bulk without losing their systemic potency. The Outbound Operating System must disaggregate these complex narrative assets into modular, channel-appropriate touchpoints deployed over time. The structural journey from a raw Evidence Object to a Safe Next Action is distributed across channels based on their native strengths:
 
 * **Email 1 (The Diagnostic Frame):** Delivers the primary Evidence Object, translates it into an interpreted business tension, and proposes a highly low-friction, commitment-calibrated safe next action.
 * **LinkedIn (Legitimacy & Context):** Establishes profile recognition, provides social proof reinforcement, and verifies stakeholder role boundaries without immediately launching into a pitch.
@@ -1273,10 +1309,10 @@ This map classifies and evaluates the structural operational claims detailed in 
 
 PROSP-L functions as the execution architecture for modern outbound, providing the baseline infrastructure for adjacent canon modules:
 
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). PROSP-M will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
-* **PROSP-N — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. PROSP-N will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
-* **PROSP-O — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. PROSP-O will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
-* **PROSP-P — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. PROSP-P will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
+* **[PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** PROSP-L establishes the operational requirements for data routing (e.g., waterfall enrichment, CRM mapping, schemas, and suppression triggers). [PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) will define the physical database designs, API integrations, and system sync architectures needed to support these operations.
+* **[PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) — Epistemic Transfer & The AE Handoff Architecture:** PROSP-L manages the collection of early-stage buyer telemetry, referral trails, and validated business tension data. [PROSP-N](./n-epistemic-transfer-and-the-ae-handoff-architecture.md) will define the transition protocols, handoff schemas, and "proof-continuity brief" architectures required to ensure AEs step into sales conversations without losing momentum.
+* **[PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) — Conversion Systems, Funnel Economics, and Performance Analytics:** PROSP-L establishes quality-weighted metrics like meeting-to-opportunity conversion. [PROSP-O](./o-conversion-systems-funnel-economics-and-performance-analytics.md) will model the overall cost-of-acquisition (CAC), unit economics, SDR quota structures, and GTM budget models built upon this output.
+* **[PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) — Failure Modes, Prospecting Pathologies, and Commercial Intervention Strategy:** PROSP-L establishes sequence governance, deliverability bounds, and compliance baselines. [PROSP-P](./p-failure-modes-prospecting-pathologies-and-commercial-intervention-strategy.md) will diagnose the root causes of systemic sequence decay, high bounce rates, blacklisting events, and coordination breakdowns.
 
 ## **24. Field Doctrine — What a Competent Prospector Now Understands**
 

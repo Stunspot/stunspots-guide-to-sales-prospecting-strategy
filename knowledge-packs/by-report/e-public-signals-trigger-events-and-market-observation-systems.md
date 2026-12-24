@@ -1,3 +1,39 @@
+---
+type: Reference
+title: "E. Public Signals, Trigger Events, and Market Observation Systems"
+description: "Public and semi-public evidence sources, entity resolution, compliance boundaries, and signal decay cadences."
+tags:
+  - sales-prospecting
+  - gtm-systems
+  - public
+  - signals
+  - trigger
+  - events
+  - e-obs
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-d-buy
+    resource: "/d-account-reality-models-and-buyer-system-mapping.md"
+    title: "D. Account Reality Models and Buyer-System Mapping"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039256"
+    title: "Stunspot's Guide to Sales Prospecting Strategy (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Sales Prospecting Strategy"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-OBS"
+x-cd-volume: "Stunspot's Guide to Sales Prospecting Strategy — Vol. 2 (E–G): Demand Signal Intelligence and Opportunity Discovery"
+---
 # E. Public Signals, Trigger Events, and Market Observation Systems
 
 ## **1. Executive Orientation — Why Market Observation Determines Opportunity Discovery**
@@ -133,7 +169,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Multiple job postings for identical or adjacent roles in the same department within a 30-day window (role clustering).
 * **Confidence Weakers:** High volume of reposted listings with unchanged parameters, indicating evergreen recruitment or stale data.
 * **Decay Profile:** Critical half-life of 60 days; standard job postings are filled, frozen, or closed within this window, shifting the account back to baseline.
-* **Downstream Interpreter:** PROSP-F (Pressure Interpretation & Relevance Formulation).
+* **Downstream Interpreter:** [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) (Pressure Interpretation & Relevance Formulation).
 
 ### **Executive Movement (Event Class: EXEC_TRANS)**
 
@@ -143,7 +179,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** External hire (as opposed to internal promotion) combined with subsequent hiring of former direct reports.
 * **Confidence Weakers:** Internal succession planning where the new executive was heavily involved in the predecessor’s strategic decisions.
 * **Decay Profile:** 90-day window; strategic assessment occurs in the first 30 days, vendor evaluation from days 30–90, after which legacy decisions are locked.
-* **Downstream Interpreter:** PROSP-D (Buyer-System Mapping) and PROSP-F.
+* **Downstream Interpreter:** [PROSP-D](./d-account-reality-models-and-buyer-system-mapping.md) (Buyer-System Mapping) and [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md).
 
 ### **Funding and Capital Events (Event Class: CAP_TRANS)**
 
@@ -153,7 +189,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Lead investor possesses a known track record of portfolio-wide software standardization or operational transformation.
 * **Confidence Weakers:** Funding round is structured primarily as debt refinancing, bridge funding, or flat/down valuation.
 * **Decay Profile:** 60-day window; capital allocations are locked into departmental budgets rapidly post-announcement.
-* **Downstream Interpreter:** PROSP-B (Capital Regime Analysis) and PROSP-G (Segment Prioritization).
+* **Downstream Interpreter:** [PROSP-B](./b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md) (Capital Regime Analysis) and [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) (Segment Prioritization).
 
 ### **Procurement Notices (Event Class: PROC_SOLICIT)**
 
@@ -163,7 +199,7 @@ A trigger event is not self-interpreting intent; it is a physical indicator of a
 * **Confidence Enhancers:** Draft solicitation released 6–18 months prior, or active pre-RFP discussions in public board transcripts.
 * **Confidence Weakers:** Solicitation matches the incumbent vendor's exact technical specifications, indicating a formal compliance process with a pre-selected winner.
 * **Decay Profile:** Extremely fast; typical bid response windows range from 15 to 45 days, after which the opportunity window closes.
-* **Downstream Interpreter:** PROSP-G and PROSP-F.
+* **Downstream Interpreter:** [PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) and [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md).
 
 ## **5. Hiring Signals and Labor-Market Observation**
 
@@ -822,9 +858,9 @@ The design of a market observation system must balance the value of incoming sig
 
 This report establishes the observation layer of the demand-signal architecture, defining how public traces of organizational change are captured, normalized, resolved to corporate entities, and stored as structured evidence objects. This operational groundwork directly supports downstream processing and action in subsequent reports:
 
-* **PROSP-F — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), PROSP-F applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
-* **PROSP-G — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
-* **PROSP-M — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
+* **[PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) — Signal Interpretation, Pressure Detection, and Relevance Formation:** While PROSP-E captures and structures the raw public trace (e.g., a CISO hire), [PROSP-F](./f-signal-interpretation-pressure-detection-and-relevance-formation.md) applies semantic models to translate that evidence into verified organizational friction, budget pathways, and commercial relevance.
+* **[PROSP-G](./g-icp-architecture-segmentation-logic-and-market-prioritization.md) — ICP Architecture, Segmentation Logic, and Market Prioritization:** Uses the resolved evidence objects and dynamic decay metrics from PROSP-E to build automated account scoring models, prioritizing target market segments in real time.
+* **[PROSP-M](./m-commercial-data-infrastructure-dataops-and-crm-continuity.md) — Commercial Data Infrastructure, DataOps, and CRM Continuity:** Translates the entity resolution rules, normalization schemas, and routing logic defined in PROSP-E into production-grade database systems, maintaining sync across the CRM, data lake, and GTM applications.
 
 ## **19. Field Doctrine — What a Competent Prospector Now Understands**
 
