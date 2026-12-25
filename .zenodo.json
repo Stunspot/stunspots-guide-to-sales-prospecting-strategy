@@ -1,0 +1,39 @@
+{
+  "title": "Stunspot's Guide to Sales Prospecting Strategy",
+  "description": "A model-facing canon for demand-signal architecture, buyer-system mapping, and AI/RAG prospecting reasoning.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Walker, Sam",
+      "affiliation": "Collaborative Dynamics"
+    }
+  ],
+  "keywords": [
+    "sales-prospecting",
+    "demand-signal-architecture",
+    "buyer-system-mapping",
+    "commercial-epistemology",
+    "outbound-strategy",
+    "gtm-strategy",
+    "revenue-operations",
+    "rag",
+    "ai-knowledge-systems",
+    "open-knowledge-format",
+    "okf",
+    "llms-txt"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Stunspot/stunspots-guides",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

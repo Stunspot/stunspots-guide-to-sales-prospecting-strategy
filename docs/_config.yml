@@ -8,3 +8,6 @@ defaults:
       layout: default
 url: "https://stunspot.github.io"
 baseurl: "/stunspots-guide-to-sales-prospecting-strategy"
+
+plugins:
+  - jekyll-sitemap

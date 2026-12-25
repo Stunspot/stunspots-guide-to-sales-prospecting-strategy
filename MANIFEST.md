@@ -28,7 +28,7 @@ The repository is human-readable, but it is primarily intended to be consumed by
 
 ## Counts
 
-- Tracked repository files: 55
+- Tracked repository files: 64
 - Source reports: 16
 - Operational Canon Artifact IDs: 16 (`A-DEM` through `P-DIA`)
 - Compiled packs: 5
@@ -47,7 +47,10 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 - `.github/ISSUE_TEMPLATE/typo-or-clarity-fix.yml`
 - `.github/pull_request_template.md`
 - `.github/workflows/line-ending-policy.yml`
+- `.github/workflows/verify-canon.yml`
 - `.gitignore`
+- `.zenodo.json`
+- `AGENTS.md`
 - `CHANGELOG.md`
 - `CITATION.cff`
 - `CONTRIBUTING.md`
@@ -57,6 +60,7 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 - `SECURITY.md`
 - `STATUS.md`
 - `SUPPORT.md`
+- `context7.json`
 - `docs/_config.yml`
 - `docs/_layouts/default.html`
 - `docs/assets/brand/coldwire-bg.jpg`
@@ -70,6 +74,8 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 - `docs/how-to-use-this-canon.md`
 - `docs/index.md`
 - `docs/knowledge-packs.md`
+- `docs/llms.txt`
+- `docs/robots.txt`
 - `knowledge-packs/README.md`
 - `knowledge-packs/by-report/a-market-systems-organizational-change-and-demand-formation.md`
 - `knowledge-packs/by-report/b-macro-financial-constraints-and-zero-rate-arbitrage-decay.md`
@@ -80,9 +86,11 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 - `knowledge-packs/by-report/g-icp-architecture-segmentation-logic-and-market-prioritization.md`
 - `knowledge-packs/by-report/h-buyer-psychology-decision-economics-and-behavioral-dynamics.md`
 - `knowledge-packs/by-report/i-stakeholder-cartography-consensus-formation-and-political-navigation.md`
+- `knowledge-packs/by-report/index.md`
 - `knowledge-packs/by-report/j-buyer-risk-mitigation-and-the-procurement-gauntlet.md`
 - `knowledge-packs/by-report/k-message-engineering-narrative-design-and-attention-economics.md`
 - `knowledge-packs/by-report/l-prospecting-systems-channel-strategy-and-sequence-architecture.md`
+- `knowledge-packs/by-report/log.md`
 - `knowledge-packs/by-report/m-commercial-data-infrastructure-dataops-and-crm-continuity.md`
 - `knowledge-packs/by-report/n-epistemic-transfer-and-the-ae-handoff-architecture.md`
 - `knowledge-packs/by-report/o-conversion-systems-funnel-economics-and-performance-analytics.md`
@@ -94,6 +102,7 @@ Every tracked file in this repository (`git ls-files`) is listed in this invento
 - `knowledge-packs/compiled-packs/knowledge-sales-prospecting-strategy-vol-5-o-p-diagnosis-optimization-and-commercial-execution.md`
 - `knowledge-packs/omnibus/knowledge-sales-prospecting-strategy-omnibus.md`
 - `manifest.json`
+- `scripts/build_and_verify.py`
 
 ## Source Reports & Canon Artifact IDs
 
