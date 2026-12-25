@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="text/plain" title="LLM Index (llms.txt)" href="{{ '/llms.txt' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 
   <!-- Social Preview / Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Stunspot's Guide to Sales Prospecting Strategy">
-  <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
-  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:url" content="https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy{{ page.url | replace: 'index.html', '' }}">
   <meta property="og:image" content="https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/assets/brand/social-preview.png">
   <meta property="og:image:secure_url" content="https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/assets/brand/social-preview.png">
@@ -20,9 +22,82 @@
 
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}">
-  <meta name="twitter:description" content="{{ page.description | default: site.description }}">
+  <meta name="twitter:title" content="{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
   <meta name="twitter:image" content="https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/assets/brand/social-preview.png">
+  <!-- Structured Data (Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Stunspot's Guide to Sales Prospecting Strategy",
+    "description": "A model-facing canon for demand-signal architecture, buyer-system mapping, and AI/RAG prospecting reasoning.",
+    "url": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/",
+    "sameAs": [
+      "https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy",
+      "https://doi.org/10.5281/zenodo.21039256"
+    ],
+    "version": "1.2",
+    "dateModified": "2026-12-24",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "creator": {
+      "@type": "Person",
+      "name": "Sam \"stunspot\" Walker",
+      "alternateName": "stunspot",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Collaborative Dynamics",
+        "url": "https://www.collaborative-dynamics.com/"
+      }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Collaborative Dynamics",
+      "url": "https://www.collaborative-dynamics.com/"
+    },
+    "isPartOf": {
+      "@type": "DataCatalog",
+      "name": "Stunspot's Guides",
+      "url": "https://stunspot.github.io/stunspots-guides/"
+    },
+    "keywords": [
+      "sales-prospecting",
+      "demand-signal-architecture",
+      "buyer-system-mapping",
+      "commercial-epistemology",
+      "outbound-strategy",
+      "gtm-strategy",
+      "revenue-operations",
+      "rag",
+      "ai-knowledge-systems",
+      "open-knowledge-format",
+      "okf"
+    ],
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "name": "LLM Index (llms.txt)",
+        "encodingFormat": "text/plain",
+        "contentUrl": "https://stunspot.github.io/stunspots-guide-to-sales-prospecting-strategy/llms.txt"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Machine-Readable Manifest (manifest.json)",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/main/manifest.json"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "OKF v0.3 Bundle Index (index.md)",
+        "encodingFormat": "text/markdown",
+        "contentUrl": "https://raw.githubusercontent.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/main/knowledge-packs/by-report/index.md"
+      }
+    ],
+    "identifier": "https://doi.org/10.5281/zenodo.21039256"
+  }
+  </script>
 </head>
 
 <body>
@@ -54,6 +129,7 @@
         <a href="https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/blob/main/LICENSE.md">License</a>
         <a href="https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/blob/main/SUPPORT.md">Support</a>
         <a href="https://github.com/Stunspot/stunspots-guide-to-sales-prospecting-strategy/security/policy">Security</a>
+        <a href="{{ '/llms.txt' | relative_url }}">llms.txt</a>
       </nav>
     </footer>
   </div>
